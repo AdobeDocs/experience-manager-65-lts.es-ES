@@ -22,9 +22,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: dc085d8f240ae633d82c0b03e8e30ccb82a92008
+source-git-commit: 5bc7e1ae18a7ee667241c2c82b55d3f32e71ce41
 workflow-type: tm+mt
-source-wordcount: '7820'
+source-wordcount: '7863'
 ht-degree: 20%
 ---
 
@@ -382,6 +382,8 @@ Para instalar AEM Forms 6.5 LTS SP3 en JEE, complete estos pasos en orden:
 
 #### Problemas conocidos {#forms-known-issues-65-lts-sp3}
 
+* En **AEM Forms 6.5 LTS SP3 en JEE y OSGi en Windows**, PDF Generator (PDFG) se bloquea al exportar un documento de PDF existente a otro formato de archivo compatible. La operación de exportación no se completa y no se devuelve el archivo de salida convertido. (FORMS-29849)
+
 * En **AEM Forms en JEE 6.5 LTS SP3**, se produce un error al convertir los archivos **PostScript (PS), EPS y PRN a PDF**. El proceso nativo `PsToPdfSvc` puede finalizar inesperadamente, lo que provoca que el trabajo de conversión falle con errores como `ALC-PDG-003-011` y `ALC-PDG-001-028`. Póngase en contacto con Asistencia al cliente de Adobe para obtener ayuda. (FORMS-28152)
 
 * En **AEM Forms en JEE 6.5 LTS SP3**, la carga de un PDF firmado digitalmente en una tarea de AEM Forms JEE Workspace falla o se bloquea. Como resultado, no se pueden agregar archivos adjuntos de PDF firmados de mayor tamaño a la tarea. Este problema se corrigió en una versión posterior. Para obtener una revisión de la versión actual, póngase en contacto con el Soporte técnico de Adobe. (FORMS-28517)
@@ -674,7 +676,7 @@ La compactación en línea puede dañar el repositorio JCR con un `SegmentNotFou
 
 1. Instale la [revisión](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq660/hotfixes/granite-74457/cq-6.5.lts.3-hotfix-GRANITE-74457-1.0.zip) desde la distribución de software. Incluye un paquete `oak-segment-tar` de bajo nivel, por lo que la instancia se reinicia después de la instalación; planifique el tiempo de inactividad.
 1. Establezca la propiedad del sistema `oak.segment.cleanup.skipDanglingFutureReclaim=true` al iniciar AEM. Este indicador es necesario al iniciar AEM, no mientras se ejecuta la compactación sin conexión.
-1. Para cualquier operación de `oak-run`, use el jar [`oak-run` 2.4.1-B002 &#x200B;](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq660/hotfixes/granite-74457/oak-run-2.4.1-B002.jar) coincidente de la distribución de software.
+1. Para cualquier operación de `oak-run`, use el jar [`oak-run` 2.4.1-B002 ](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq660/hotfixes/granite-74457/oak-run-2.4.1-B002.jar) coincidente de la distribución de software.
 
 ### AEM Forms
 
@@ -706,7 +708,7 @@ Para utilizar las siguientes características, instale el paquete `cq-dam-cfm-in
 Descargue el paquete de índice [cq-dam-cfm-indices](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=%2Fcontent%2Fsoftware-distribution%2Fen%2Fdetails.html%2Fcontent%2Fdam%2Faem%2Fpublic%2Fcq-dam-cfm-indices-1.1.5.zip) del portal de distribución de software de Adobe.
 
 
-&#x200B;###
+###
 
 ### Error de conexión de Dispatcher con la función solo SSL (corregido en AEM 6.5 LTS SP1 y posterior){#ssl-only-feature}
 
