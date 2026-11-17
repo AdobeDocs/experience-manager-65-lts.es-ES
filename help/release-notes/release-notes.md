@@ -22,9 +22,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: dc085d8f240ae633d82c0b03e8e30ccb82a92008
+source-git-commit: 5bc7e1ae18a7ee667241c2c82b55d3f32e71ce41
 workflow-type: tm+mt
-source-wordcount: '7820'
+source-wordcount: '7863'
 ht-degree: 20%
 ---
 
@@ -381,6 +381,8 @@ Para instalar AEM Forms 6.5 LTS SP3 en JEE, complete estos pasos en orden:
 1. Si su proyecto utiliza la biblioteca de cliente de SDK `adobe-livecycle-client.jar`, actualícela en la ruta de clase del proyecto. La versión más reciente está disponible en `<AEM_Forms_Installation_dir>/sdk/client-libs/common/adobe-livecycle-client.jar`.
 
 #### Problemas conocidos {#forms-known-issues-65-lts-sp3}
+
+* En **AEM Forms 6.5 LTS SP3 en JEE y OSGi en Windows**, PDF Generator (PDFG) se bloquea al exportar un documento de PDF existente a otro formato de archivo compatible. La operación de exportación no se completa y no se devuelve el archivo de salida convertido. (FORMS-29849)
 
 * En **AEM Forms en JEE 6.5 LTS SP3**, se produce un error al convertir los archivos **PostScript (PS), EPS y PRN a PDF**. El proceso nativo `PsToPdfSvc` puede finalizar inesperadamente, lo que provoca que el trabajo de conversión falle con errores como `ALC-PDG-003-011` y `ALC-PDG-001-028`. Póngase en contacto con Asistencia al cliente de Adobe para obtener ayuda. (FORMS-28152)
 
