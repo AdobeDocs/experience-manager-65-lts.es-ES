@@ -21,9 +21,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: adca0a252dc42816ac61dd402c9102796ad47ead
 workflow-type: tm+mt
-source-wordcount: '10238'
+source-wordcount: '10248'
 ht-degree: 3%
 ---
 # Administración de recursos digitales {#manage-digital-assets}
@@ -35,11 +35,11 @@ ht-degree: 3%
 
 En [!DNL Adobe Experience Manager Assets], puede hacer más que almacenar y administrar sus recursos. [!DNL Experience Manager] ofrece capacidades de administración de recursos de nivel empresarial. Puede editar y compartir recursos, ejecutar búsquedas avanzadas y crear varias representaciones de decenas de formatos de archivo compatibles. También puede administrar versiones y derechos digitales, automatizar el procesamiento de recursos, administrar y administrar metadatos, colaborar mediante anotaciones y mucho más.
 
-Este artículo describe las tareas básicas de administración de recursos, como crear o cargar; actualizaciones de metadatos; copiar, mover y eliminar; publicar, cancelar la publicación y buscar recursos. Para comprender la interfaz de usuario, consulte [Introducción a la interfaz de usuario de recursos](/help/sites-authoring/basic-handling.md). Para administrar fragmentos de contenido, consulte [administrar fragmentos de contenido](/help/assets/content-fragments/content-fragments-managing.md) recursos.
+Este artículo describe tareas básicas de administración de recursos: crear, cargar, actualizar metadatos, copiar, mover, eliminar, publicar, cancelar la publicación y buscar. Para comprender la interfaz de usuario, consulte [Introducción a la interfaz de usuario de recursos](/help/sites-authoring/basic-handling.md). Para administrar fragmentos de contenido, consulte [administrar fragmentos de contenido](/help/assets/content-fragments/content-fragments-managing.md) recursos.
 
 ## Crear carpetas {#creating-folders}
 
-Al organizar una colección de recursos (por ejemplo, todas las `Nature` imágenes), puede crear carpetas para mantenerlas juntas. Puede utilizar carpetas para categorizar y organizar los recursos. [!DNL Experience Manager Assets] no requiere que organice los recursos en carpetas para funcionar mejor.
+Para mantener una colección de recursos, como `Nature` imágenes, juntos, cree carpetas. Puede utilizar carpetas para categorizar y organizar los recursos. [!DNL Experience Manager Assets] no requiere que organice los recursos en carpetas para funcionar mejor.
 
 >[!NOTE]
 >
@@ -65,7 +65,7 @@ Move this section into a new article. CQDOC-14874 ticket is created for this.
 In this complete article, replace emphasis with UICONTROL where appropriate.
 -->
 
-Puede cargar varios tipos de recursos (incluidas imágenes, archivos PDF, archivos RAW, etc.) desde la carpeta local o desde una unidad de red a [!DNL Experience Manager Assets].
+Puede cargar varios recursos (incluidas imágenes, PDF y archivos RAW) desde la carpeta local o desde una unidad de red a [!DNL Experience Manager Assets].
 
 >[!NOTE]
 >
@@ -75,7 +75,7 @@ Puede cargar varios tipos de recursos (incluidas imágenes, archivos PDF, archiv
 >
 >Assets que cargue en Experience Manager y que tenga un nombre de archivo de más de 100 caracteres, tendrá un nombre abreviado cuando se utilicen en Dynamic Media.
 >
->Los 100 primeros caracteres del nombre de archivo se utilizan tal cual; los caracteres restantes se sustituyen por una cadena alfanumérica. Este método de cambio de nombre garantiza un nombre único cuando el recurso se utiliza en Dynamic Media. También está diseñado para dar cabida a la longitud máxima de nombre de archivo de recursos permitida en Dynamic Media.
+>[!DNL Experience Manager] usa los primeros 100 caracteres del nombre de archivo tal cual y reemplaza los caracteres restantes por una cadena alfanumérica. Este método de cambio de nombre garantiza un nombre único cuando el recurso se utiliza en Dynamic Media. También está diseñado para dar cabida a la longitud máxima de nombre de archivo de recursos permitida en Dynamic Media.
 
 Puede elegir cargar recursos en carpetas con o sin un perfil de procesamiento asignado a ellos.
 
@@ -97,7 +97,7 @@ Antes de cargar un recurso, asegúrese de que esté en un [formato](/help/assets
 
    ![Barra de progreso de carga de recursos](assets/upload-progress-bar.png)
 
-El tamaño por encima del cual un recurso se considera un recurso grande es configurable. Por ejemplo, puede configurar el sistema para que considere los recursos superiores a 1000 MB (en lugar de los 500 MB) como recursos grandes. En este caso, **[!UICONTROL Pausa]** aparece en la barra de progreso cuando se cargan recursos de tamaño superior a 1000 MB.
+El tamaño por encima del cual un recurso se considera un recurso grande es configurable. Para considerar los recursos superiores a 1000 MB (en lugar de los 500 MB) como grandes, configure el sistema. En este caso, **[!UICONTROL Pausa]** aparece en la barra de progreso cuando se cargan recursos de tamaño superior a 1000 MB.
 
 La opción [!UICONTROL Pause] no muestra si se ha cargado un archivo de más de 1000 MB con un archivo de menos de 1000 MB. Sin embargo, si cancela la carga de menos de 1000 MB, aparecerá la opción **[!UICONTROL Pausar]**.
 
@@ -581,7 +581,11 @@ Para eliminar recursos, un usuario necesita permisos de eliminación en `dam/ass
 
 Para resolver o quitar las referencias entrantes de otras páginas, actualice las referencias relevantes antes de eliminar un recurso. Para impedir que los usuarios eliminen los recursos a los que se hace referencia y los vínculos rotos, desactive la opción Forzar eliminación con una superposición.
 
-Para eliminar un recurso o una carpeta que contenga un recurso:
+>[!IMPORTANT]
+>
+>Cuando el modo Dynamic Media - Scene7 está activado, al eliminar un recurso en Experience Manager también se elimina de forma permanente de Dynamic Media. El recurso no se mueve a la carpeta Papelera de Dynamic Media, por lo que no puede restaurarlo desde Dynamic Media.
+
+**Para eliminar el recurso:**
 
 1. Vaya a la ubicación del recurso o a la carpeta que desee eliminar.
 
