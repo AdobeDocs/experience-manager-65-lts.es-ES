@@ -183,7 +183,7 @@ Las funciones de cualquier proyecto individual varían, pero las importantes que
 
 #### Administrador {#administrator}
 
-El administrador es responsable de la configuración y configuración base de su sistema. Por ejemplo, el administrador configura su organización dentro del sistema de Adobe User Management, denominado Identity Management System (IMS). El administrador es el primer usuario de la organización que recibe una invitación por correo electrónico de Adobe una vez que su organización ha sido creada por Adobe dentro de IMS. El administrador puede iniciar sesión en IMS y agregar usuarios de otras personas.
+El administrador es responsable de la configuración y configuración base de su sistema. Por ejemplo, el administrador configura su organización dentro del sistema de Adobe User Management, denominado sistema de administración de identidades (IMS). El administrador es el primer usuario de la organización que recibe una invitación por correo electrónico de Adobe una vez que su organización ha sido creada por Adobe dentro de IMS. El administrador puede iniciar sesión en IMS y agregar usuarios de otras personas.
 
 Una vez que el administrador configura los usuarios, se les conceden los permisos para acceder a todos los recursos de AEM y realizar su trabajo como colaboradores para ofrecer la aplicación de experiencia mediante AEM Headless.
 
