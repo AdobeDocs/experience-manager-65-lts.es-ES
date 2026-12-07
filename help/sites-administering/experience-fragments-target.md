@@ -57,7 +57,7 @@ Los fragmentos de experiencias de AEM se pueden exportar al espacio de trabajo p
 >Para obtener más información, consulte:
 >
 >* [Desarrollo de Adobe Target](https://developers.adobetarget.com/)
->* [Componentes principales: fragmentos de experiencias](https://experienceleague.adobe.com/docs/experience-manager-core-components/using/wcm-components/experience-fragment.html)
+>* [Componentes principales: fragmentos de experiencias](https://experienceleague.adobe.com/docs/experience-manager-core-components/using/wcm-components/experience-fragment.html?lang=es)
 >
 
 ## Requisitos previos {#prerequisites}
@@ -109,7 +109,7 @@ Las opciones requeridas se pueden seleccionar en **Propiedades de página** de l
    >
    >Consulte el componente principal:
    >
-   >[Componentes principales: fragmentos de experiencias](https://experienceleague.adobe.com/docs/experience-manager-core-components/using/wcm-components/experience-fragment.html)
+   >[Componentes principales: fragmentos de experiencias](https://experienceleague.adobe.com/docs/experience-manager-core-components/using/wcm-components/experience-fragment.html?lang=es)
 
    En **Adobe Target** seleccione:
 
