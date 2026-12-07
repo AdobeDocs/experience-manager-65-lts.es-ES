@@ -21,9 +21,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 3c24f3a201b510aadb216accab6307a3fcefeb2b
+source-git-commit: 4567a05a92313308b8277329e8dd89e99bc96ff0
 workflow-type: tm+mt
-source-wordcount: '1531'
+source-wordcount: '1520'
 ht-degree: 10%
 ---
 # Revisiones de Adobe Experience Manager Forms 6.5 LTS{#aem-form-hotfix}
@@ -31,7 +31,7 @@ ht-degree: 10%
 Este artículo enumera las correcciones esenciales implementadas para solucionar problemas conocidos, mejorar la estabilidad del sistema y mejorar el rendimiento general de AEM Forms 6.5 LTS.
 
 
-Este artículo se aplica a AEM Forms 6.5 LTS. Para implementaciones de AEM 6.5 (no LTS), consulte [Revisiones de Adobe Experience Manager Forms](https://experienceleague.adobe.com/es/docs/experience-manager-65/content/release-notes/aem-forms-hotfix).
+Este artículo se aplica a AEM Forms 6.5 LTS. Para implementaciones de AEM 6.5 (no LTS), consulte [Revisiones de Adobe Experience Manager Forms](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/release-notes/aem-forms-hotfix).
 
 >[!NOTE]
 >
@@ -54,13 +54,13 @@ Este artículo se aplica a AEM Forms 6.5 LTS. Para implementaciones de AEM 6.5 (
       <em>Se aplica a:</em> implementaciones JEE del paquete de servicio 3 de AEM Forms 6.5 LTS<br>
     </td>
     <td>
+      <p><strong>AEM Forms en JEE</strong></p>
       <ul>
         <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-lts-sp3-hotfix-forms-jee/WebSphere/Linux/ADOBE-AEM-FORMS-JEE-HOTFIX-6.5.LTS.3-LINUX-WEBSPHERE.TAR.GZ">Revisión para AEM Forms 6.5 LTS SP3 en Linux para el servidor WebSphere JEE</a></li>
         <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-lts-sp3-hotfix-forms-jee/WebSphere/Win/ADOBE-AEM-FORMS-JEE-HOTFIX-6.5.LTS.3-WIN-WEBSPHERE.ZIP">Revisión para AEM Forms 6.5 LTS SP3 en el servidor JEE de Windows para WebSphere</a></li>
         <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-lts-sp3-hotfix-forms-jee/JBoss/Linux/ADOBE-AEM-FORMS-JEE-HOTFIX-6.5.LTS.3-LINUX-JBOSS.TAR.GZ">Revisión para AEM Forms 6.5 LTS SP3 en Linux para el servidor JEE de JBoss</a></li>
         <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-lts-sp3-hotfix-forms-jee/JBoss/Win/ADOBE-AEM-FORMS-JEE-HOTFIX-6.5.LTS.3-WIN-JBOSS.ZIP">Revisión para AEM Forms 6.5 LTS SP3 en Windows para el servidor JEE de JBoss</a></li>
       </ul>
-      <p>Los requisitos previos y las instrucciones de instalación de la revisión JEE del SP3 se añadirán después de la confirmación de ingeniería.</p>
     </td>
     <td>
       <ul>
