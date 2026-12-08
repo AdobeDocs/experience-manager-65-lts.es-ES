@@ -46,9 +46,9 @@ Cuando cree usuarios, puede agregarlos a grupos y asignarles funciones.
 1. (Opcional) Para agregar el usuario a un grupo, haga clic en **[!UICONTROL Buscar grupos]** y realice las siguientes tareas:
 
    * En el cuadro **[!UICONTROL Buscar]**, escriba todo o parte del nombre del grupo.
-   * Seleccione el dominio que desea buscar, seleccione el número de elementos que desea mostrar y haga clic en **[!UICONTROL Buscar]**.
+   * Select el dominio en el que buscar, selecciona el número de elementos que se mostrarán y haz clic en **[!UICONTROL Buscar]**.
    * (Opcional) Para ver los detalles del grupo, seleccione el nombre del grupo y haga clic en **[!UICONTROL Aceptar]** para volver a la página de resultados de la búsqueda.
-   * Seleccione la casilla de verificación del grupo y haga clic en **[!UICONTROL Aceptar]**.
+   * Select activó la casilla de verificación del grupo y hizo clic en **[!UICONTROL Aceptar]**.
    * Haga clic en **[!UICONTROL Siguiente]**.
 
 1. (Opcional) Para asignar roles al usuario, haga clic en **[!UICONTROL Buscar roles]**, active la casilla de los roles que desea asignar y, a continuación, haga clic en **[!UICONTROL Aceptar]**.
@@ -58,7 +58,7 @@ Cuando cree usuarios, puede agregarlos a grupos y asignarles funciones.
 
 Especifique la siguiente configuración cuando cree o edite un usuario.
 
-**Nombre canónico:** (obligatorio) Identificador único del usuario. Cada usuario y grupo de un dominio debe tener un nombre canónico único. Seleccione la casilla de verificación Generado por el sistema para permitir que la Administración de usuarios asigne un valor único o desmarque la casilla de verificación y especifique un valor personalizado para el Nombre canónico.
+**Nombre canónico:** (obligatorio) Identificador único del usuario. Cada usuario y grupo de un dominio debe tener un nombre canónico único. Select la casilla de verificación Generado por el sistema para permitir que la Administración de usuarios asigne un valor único o desmarque la casilla de verificación y especifique un valor personalizado para el Nombre canónico.
 
 Evite utilizar caracteres de subrayado (_) en nombres canónicos, por ejemplo, `sample_user`. Cuando busca usuarios en función de su nombre canónico, no se devuelven los que contienen caracteres de guion bajo.
 
@@ -135,7 +135,7 @@ Evite crear nombres de usuario que comiencen con un signo de número (#). Al rea
    * En el cuadro **[!UICONTROL Buscar]**, escriba los criterios de búsqueda.
    * En la lista **[!UICONTROL Usando]**, seleccione **[!UICONTROL Nombre]**, **[!UICONTROL Correo electrónico]** o **[!UICONTROL ID de usuario]**.
    * En la **[!UICONTROL lista]**, seleccione **[!UICONTROL Usuarios]**.
-   * Seleccione el dominio, seleccione el número de elementos que desea mostrar y, a continuación, haga clic en **[!UICONTROL Buscar]**.
+   * Select el dominio, selecciona el número de elementos que deseas mostrar y luego haz clic en **[!UICONTROL Buscar]**.
 
 1. Haga clic en el usuario para editarlo.
 1. Para un usuario que forma parte de un dominio local o híbrido, en la ficha **[!UICONTROL Detalle]**, edite la **[!UICONTROL Configuración general]** y la **[!UICONTROL Configuración de inicio de sesión]**, y haga clic en **[!UICONTROL Guardar]**. Para obtener más información sobre la configuración, consulte [Configuración de usuario](adding-configuring-users.md#user-settings). No puede editar la configuración general y de inicio de sesión de un usuario que pertenece a un dominio de empresa.
@@ -164,9 +164,9 @@ Evite crear nombres de usuario que comiencen con un signo de número (#). Al rea
    * En el cuadro **[!UICONTROL Buscar]**, escriba los criterios de búsqueda.
    * En la lista **[!UICONTROL Usando]**, seleccione **[!UICONTROL Nombre]**, **[!UICONTROL Correo electrónico]** o **[!UICONTROL ID de usuario]**.
    * En la **[!UICONTROL lista]**, seleccione **[!UICONTROL Usuarios]**.
-   * Seleccione el dominio, seleccione el número de elementos que desea mostrar y, a continuación, haga clic en **[!UICONTROL Buscar]**.
+   * Select el dominio, selecciona el número de elementos que deseas mostrar y luego haz clic en **[!UICONTROL Buscar]**.
 
-1. Seleccione la casilla de verificación del usuario, haga clic en **[!UICONTROL Eliminar]** y, a continuación, haga clic en **[!UICONTROL Aceptar]**.
+1. Select activó la casilla de verificación del usuario, hizo clic en **[!UICONTROL Eliminar]** y, a continuación, en **[!UICONTROL Aceptar]**.
 
 >[!NOTE]
 >
@@ -179,7 +179,7 @@ Si un usuario sin los formularios AEM Forms y los permisos CQ necesarios intenta
 * Solución de Administración de correspondencia
 * AEM forms Workspace
 
-  ***nota &#x200B;**: Flex Workspace está obsoleto para la versión de formularios AEM.*
+  ***nota **: Flex Workspace está obsoleto para la versión de formularios AEM.*
 
 * administrador de formularios
 * Informes de procesos
