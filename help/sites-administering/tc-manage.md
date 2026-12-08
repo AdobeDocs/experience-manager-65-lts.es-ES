@@ -395,7 +395,7 @@ Para comparar las copias de idioma con el idioma principal:
 1. En la consola **Sites**, vaya a la copia de idioma que desee comparar.
 1. Abra el panel **[Referencias](/help/sites-authoring/basic-handling.md#references)**.
 1. En el encabezado **Copias**, seleccione **Copias de idioma.**
-1. Select la copia de idioma específica y, a continuación, puede hacer clic en **Comparar con maestro **o **Comparar con anterior **si corresponde.
+1. Select la copia de idioma específica y, a continuación, puede hacer clic en **Comparar con maestro &#x200B;** o **Comparar con anterior &#x200B;** si corresponde.
 
    ![chlimage_1-37](assets/chlimage_1-37.jpeg)
 
