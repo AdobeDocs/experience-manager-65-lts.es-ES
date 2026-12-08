@@ -19,9 +19,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: e8b99d031b211169bc0ef9e41a6df192d4e9ceff
 workflow-type: tm+mt
-source-wordcount: '3546'
+source-wordcount: '3617'
 ht-degree: 42%
 ---
 # Administración de proyectos de traducción{#managing-translation-projects}
@@ -99,11 +99,11 @@ Después de traducir, puede [revisar la traducción](#reviewing-and-promoting-up
 
    ![chlimage_1-241](assets/chlimage_1-241.png)
 
-1. Seleccione Copias de idioma y, a continuación, las copias de idioma para las que está traduciendo las páginas de origen.
+1. Copias de idioma de Select y, a continuación, seleccione las copias de idioma para las que está traduciendo las páginas de origen.
 1. Haga clic en Crear y traducir y, a continuación, configure el trabajo de traducción:
 
    * Utilice la lista desplegable Idiomas para seleccionar la copia de idioma que desea traducir. Seleccione otros idiomas según sea necesario. Los idiomas que aparecen en la lista se corresponden con las [raíces de idioma que ha creado](/help/sites-administering/tc-prep.md#creating-a-language-root).
-   * Para traducir la página seleccionada y todas las secundarias, seleccione Seleccionar todas las páginas secundarias. Para traducir solo la página que ha seleccionado, desactive la opción.
+   * Para traducir la página seleccionada y todas las secundarias, seleccione Select All Sub-Pages. Para traducir solo la página que ha seleccionado, desactive la opción.
    * En Proyecto, seleccione Crear nuevo proyecto de traducción.
    * Escriba un nombre para el proyecto.
 
@@ -121,10 +121,10 @@ Después de traducir, puede [revisar la traducción](#reviewing-and-promoting-up
 
    ![chlimage_1-243](assets/chlimage_1-243.png)
 
-1. Seleccione Copias de idioma y, a continuación, las copias de idioma para las que está traduciendo las páginas de origen.
+1. Copias de idioma de Select y, a continuación, seleccione las copias de idioma para las que está traduciendo las páginas de origen.
 1. Haga clic en Actualizar copias de idioma y configure el trabajo de traducción:
 
-   * Para traducir la página seleccionada y todas las secundarias, seleccione Seleccionar todas las páginas secundarias. Para traducir solo la página que ha seleccionado, desactive la opción.
+   * Para traducir la página seleccionada y todas las secundarias, seleccione Select All Sub-Pages. Para traducir solo la página que ha seleccionado, desactive la opción.
    * En Proyecto, seleccione Crear nuevo proyecto de traducción.
    * Escriba un nombre para el proyecto.
 
@@ -148,15 +148,15 @@ Al igual que al crear un proyecto, al añadir páginas, se añaden copias de las
 
    ![chlimage_1-245](assets/chlimage_1-245.png)
 
-1. Seleccione Copias de idioma y, a continuación, las copias de idioma para las que está traduciendo las páginas de origen.
+1. Copias de idioma de Select y, a continuación, seleccione las copias de idioma para las que está traduciendo las páginas de origen.
 
    ![chlimage_1-35](assets/chlimage_1-35.jpeg)
 
 1. Haga clic en Actualizar copias de idioma y, a continuación, configure las propiedades:
 
-   * Para traducir la página seleccionada y todas las secundarias, seleccione Seleccionar todas las páginas secundarias. Para traducir solo la página que ha seleccionado, desactive la opción.
+   * Para traducir la página seleccionada y todas las secundarias, seleccione Select All Sub-Pages. Para traducir solo la página que ha seleccionado, desactive la opción.
    * En Proyecto, seleccione Agregar a proyecto de traducción existente.
-   * Seleccione el proyecto.
+   * Select el proyecto.
 
    >[!NOTE]
    >
@@ -178,7 +178,7 @@ Puede añadir páginas, recursos, etiquetas o diccionarios i18n al trabajo de tr
 
    ![chlimage_1-247](assets/chlimage_1-247.png)
 
-1. Seleccione el elemento superior de la rama que desee agregar y, a continuación, haga clic en el icono de marca de verificación. Puede hacer una selección múltiple.
+1. Select es el elemento superior de la rama que desea agregar y, a continuación, haga clic en el icono de marca de verificación. Puede hacer una selección múltiple.
 
    ![chlimage_1-248](assets/chlimage_1-248.png)
 
@@ -187,6 +187,12 @@ Puede añadir páginas, recursos, etiquetas o diccionarios i18n al trabajo de tr
    ![chlimage_1-249](assets/chlimage_1-249.png)
 
 Sus páginas o recursos se añaden a su trabajo de traducción.
+
+>[!TIP]
+>
+>Este método agrega páginas/activos y sus tareas secundarias al proyecto. Para agregar una página sin sus páginas secundarias en la jerarquía de contenido, seleccione **Recurso/Página (sin elementos secundarios)**.
+>
+>Esta opción no excluye necesariamente los recursos a los que se hace referencia. Al crear una copia de idioma, los recursos a los que se hace referencia y los fragmentos de experiencias se pueden incluir en el trabajo de traducción. Como resultado, los recuentos de páginas y recursos pueden superar el número de páginas seleccionadas.
 
 ## Adición de diccionarios i18n a un trabajo de traducción {#adding-i-n-dictionaries-to-a-translation-job}
 
@@ -200,7 +206,7 @@ Puede añadir páginas, recursos, etiquetas o diccionarios i18n al trabajo de tr
 
    ![chlimage_1-251](assets/chlimage_1-251.png)
 
-1. Seleccione el **directorio raíz** y el diccionario (si es necesario) que desea agregar y, a continuación, seleccione **Agregar**.
+1. Select el **directorio raíz** y el diccionario (si es necesario) que desea agregar y, a continuación, seleccione **Agregar**.
 
    ![Diccionario i18N](assets/tc-manage-i18n-dictionary.png)
 
@@ -228,7 +234,7 @@ Puede añadir páginas, recursos, etiquetas o diccionarios i18n al trabajo de tr
 
    ![chlimage_1-255](assets/chlimage_1-255.png)
 
-1. Seleccione las etiquetas que desee agregar y, a continuación, haga clic en el icono de marca de verificación. Puede hacer una selección múltiple.
+1. Select muestra las etiquetas que desea agregar y, a continuación, hace clic en el icono de marca de verificación. Puede hacer una selección múltiple.
 
    ![chlimage_1-256](assets/chlimage_1-256.png)
 
@@ -369,7 +375,7 @@ Cuando el contenido se traduce para una copia de idioma existente, revise las tr
 
 ![chlimage_1-269](assets/chlimage_1-269.png)
 
-1. Seleccione la página en el patrón de idioma, haga clic en Referencias y, a continuación, haga clic en Copias de idioma.
+1. Select la página en el idioma principal, haga clic en Referencias y, a continuación, haga clic en Copias de idioma.
 1. Haga clic en la copia de idioma para revisarla.
 
    ![chlimage_1-270](assets/chlimage_1-270.png)
@@ -389,7 +395,7 @@ Para comparar las copias de idioma con el idioma principal:
 1. En la consola **Sites**, vaya a la copia de idioma que desee comparar.
 1. Abra el panel **[Referencias](/help/sites-authoring/basic-handling.md#references)**.
 1. En el encabezado **Copias**, seleccione **Copias de idioma.**
-1. Seleccione la copia de idioma específica y, a continuación, puede hacer clic en **Comparar con maestro &#x200B;** o **Comparar con anterior &#x200B;** si procede.
+1. Select la copia de idioma específica y, a continuación, puede hacer clic en **Comparar con maestro **o **Comparar con anterior **si corresponde.
 
    ![chlimage_1-37](assets/chlimage_1-37.jpeg)
 
@@ -416,13 +422,13 @@ Rellene la copia de idioma para que albergue contenido de la lengua principal qu
 
    ![chlimage_1-273](assets/chlimage_1-273.png)
 
-1. Seleccione Copias de idioma y, a continuación, las copias de idioma que desee rellenar.
+1. Copias de idioma de Select y, a continuación, seleccione las copias de idioma que desee rellenar.
 
    ![chlimage_1-38](assets/chlimage_1-38.jpeg)
 
 1. Haga clic en Actualizar copias de idioma para mostrar las herramientas de traducción y configurar las propiedades:
 
-   * Seleccione la opción Seleccionar todas las páginas secundarias.
+   * Select usa la opción Select All Sub-pages.
    * Para Proyecto, seleccione Crear solo estructura.
 
    ![chlimage_1-39](assets/chlimage_1-39.jpeg)
@@ -434,11 +440,11 @@ Rellene la copia de idioma para que albergue contenido de la lengua principal qu
 Si una página de origen ya traducida necesita [cambiarle el nombre o moverla](/help/sites-authoring/managing-pages.md#moving-or-renaming-a-page), al volver a traducir la página después del traslado se creará una copia de idioma basada en el nuevo nombre/ubicación de la página. La copia de idioma antigua basada en el nombre/ubicación anterior sigue ahí. Para evitarlo, puede utilizar la funcionalidad de actualización de copia de idioma después del movimiento:
 
 1. Mueva una página que tenga una copia de idioma.
-1. Seleccione la raíz de la copia de idioma.
+1. Select la raíz de la copia de idioma.
 1. Abra el panel **Referencias**.
-1. Seleccione **Copias de idiomas**.
-1. Seleccione los idiomas de destino que desee actualizar.
-1. Seleccione **Actualizar copias de idioma**.
+1. Select **Copias de idiomas**.
+1. Select especifica los idiomas de destino que desea actualizar.
+1. Select **Actualizar copias de idioma**.
 
    ![copias de idioma de actualización](assets/translation-move-to.png)
 
@@ -465,10 +471,10 @@ Cuando cree manualmente un proyecto de traducción, debe proporcionar valores pa
 * **Nombre:** Nombre del proyecto.
 * **Idioma de Source:** El idioma del contenido de origen.
 * **Idioma de destino:** Idioma al que se está traduciendo el contenido.
-* **Método de traducción:** Seleccione Traducción humana para indicar que la traducción se debe realizar manualmente.
+* **Método de traducción:** Traducción humana de Select para indicar que la traducción se debe realizar manualmente.
 
 1. En la barra de herramientas de la consola Proyectos, haga clic en Crear.
-1. Seleccione la plantilla Proyecto de traducción y haga clic en Siguiente.
+1. Select la plantilla Proyecto de traducción y, a continuación, haga clic en Siguiente.
 1. Introduzca valores para las propiedades Básicas.
 1. Haga clic en Avanzadas y proporcione valores para las propiedades relacionadas con la traducción.
 1. Haga clic en Crear. En el cuadro de confirmación, haga clic en Listo para volver a la consola Proyectos o haga clic en Abrir proyecto para abrir y comenzar a administrar el proyecto.
