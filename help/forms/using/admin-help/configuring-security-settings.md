@@ -144,5 +144,5 @@ Con deficiencias visuales:** permite que los usuarios con deficiencias visuales 
 Puede eliminar una configuración de seguridad si ya no es necesaria. Sin embargo, no se puede eliminar la configuración de seguridad preconfigurada.
 
 1. En la consola de administración, haga clic en **[!UICONTROL Servicios > PDF Generator > Configuración de seguridad]**.
-1. Seleccione la casilla de verificación situada junto a la configuración que desea eliminar. Puede seleccionar varias configuraciones.
+1. Select activa la casilla de verificación situada junto a la configuración que se va a eliminar. Puede seleccionar varias configuraciones.
 1. Haga clic en **[!UICONTROL Eliminar]** y en la página **[!UICONTROL Confirmación de eliminación]**, vuelva a hacer clic en **[!UICONTROL Eliminar]**.

@@ -767,7 +767,7 @@ Puede realizar las siguientes acciones en reglas:
 * **Reordenar**: cualquier regla nueva que cree se apilará en la parte inferior de la lista de reglas. Las reglas se ejecutan de arriba a abajo. La regla de la parte superior se ejecuta primero, seguida de otras reglas del mismo tipo. Por ejemplo, si tiene las reglas When, Show, Enable y When en las posiciones primera, segunda, tercera y cuarta desde la parte superior, respectivamente, la regla When en la parte superior se ejecuta primero, seguida de la regla When en la cuarta posición. A continuación, se ejecutan las reglas Mostrar y Habilitar.
 Puede cambiar el orden de una regla al pulsar ![sort-rules](assets/sort-rules.png) o arrástrela hasta el orden deseado en la lista.
 
-* **Editar**: para editar una regla, active la casilla de verificación situada junto al título de la misma. Aparecerán las opciones para editar y eliminar la regla. Seleccione **Editar** para abrir la regla seleccionada en el editor de reglas en modo visual o editor de código, según el modo utilizado para crearla.
+* **Editar**: para editar una regla, active la casilla de verificación situada junto al título de la misma. Aparecerán las opciones para editar y eliminar la regla. Select **Edit** para abrir la regla seleccionada en el editor de reglas en modo visual o editor de código, según el modo utilizado para crear la regla.
 
 * **Eliminar**: para eliminar una regla, selecciónela y presione **Eliminar**.
 
@@ -781,7 +781,7 @@ Puede copiar y pegar una regla de un campo a otros campos similares para ahorrar
 
 Para copiar y pegar reglas, haga lo siguiente:
 
-1. Seleccione el objeto de formulario del que desea copiar una regla y, en la barra de herramientas de componentes, seleccione ![editrule](assets/editrule.png). La interfaz de usuario del editor de reglas aparece con el objeto de formulario seleccionado y aparecen las reglas existentes.
+1. Select el objeto de formulario del que desea copiar una regla y, en la barra de herramientas de componentes, seleccione ![editrule](assets/editrule.png). La interfaz de usuario del editor de reglas aparece con el objeto de formulario seleccionado y aparecen las reglas existentes.
 
    ![copyrule](assets/copyrule.png)
 
