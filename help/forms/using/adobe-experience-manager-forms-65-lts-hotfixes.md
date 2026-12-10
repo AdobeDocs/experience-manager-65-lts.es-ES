@@ -21,9 +21,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 4567a05a92313308b8277329e8dd89e99bc96ff0
+source-git-commit: 6a7f5a315c4fd9951376b7b777b22a7e18d892f5
 workflow-type: tm+mt
-source-wordcount: '1520'
+source-wordcount: '1503'
 ht-degree: 10%
 ---
 # Revisiones de Adobe Experience Manager Forms 6.5 LTS{#aem-form-hotfix}
@@ -34,8 +34,6 @@ Este artículo enumera las correcciones esenciales implementadas para solucionar
 Este artículo se aplica a AEM Forms 6.5 LTS. Para implementaciones de AEM 6.5 (no LTS), consulte [Revisiones de Adobe Experience Manager Forms](https://experienceleague.adobe.com/es/docs/experience-manager-65/content/release-notes/aem-forms-hotfix).
 
 >[!NOTE]
->
-> La siguiente guía de revisión acumulativa se aplica a la revisión JEE del paquete de servicio 2 de AEM Forms 6.5 LTS.
 >
 > Las revisiones están diseñadas para ser acumulativas e incluyen todas las correcciones anteriores. Al aplicar la revisión más reciente a una versión, no solo se aborda el problema más reciente, sino que también incorpora todas las correcciones de errores y mejoras anteriores.
 
