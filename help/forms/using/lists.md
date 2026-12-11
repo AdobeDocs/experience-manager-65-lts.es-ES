@@ -52,7 +52,7 @@ La solución de Administración de correspondencia admite dos tipos de elementos
 ### Crear texto {#create-text}
 
 1. Seleccione **Forms** > **Fragmentos de documento**.
-1. Seleccione **Crear** > **Texto** O seleccione un recurso de texto y seleccione **Editar**.
+1. Select **Crear** > **Texto** O seleccione un recurso de texto y seleccione **Editar**.
 1. Especifique la siguiente información para el texto:
 
    * **Título: (Opcional)** introduzca el título del recurso de texto. Los títulos no tienen por qué ser únicos, y pueden contener caracteres especiales y caracteres que no sean de inglés. Se hace referencia a los textos por sus títulos (cuando están disponibles); por ejemplo en las miniaturas y las propiedades de recursos.
@@ -73,7 +73,7 @@ La solución de Administración de correspondencia admite dos tipos de elementos
 
    * **Vínculo**: inserte un vínculo de [hipertexto](#insert-hyperlink) en el texto.
    * **Repetir**: Repetir imprime el elemento de colección en el diccionario de datos con un delimitador.
-   * **Condición**: seleccione esta opción para insertar una condición. Inserte texto basado en una condición. Si la condición es verdadera, el texto es visible en la carta; de lo contrario, no.
+   * **Condición**: Select para insertar una condición. Inserte texto basado en una condición. Si la condición es verdadera, el texto es visible en la carta; de lo contrario, no.
    * **Agregar descripción**: agregue anotaciones a un fragmento de texto. Es un metadato visible para el autor, pero no forma parte de la carta creada.
    * **Salto de página**: si establece el atributo de salto de página de un módulo de texto en False, el módulo de texto no se divide entre las páginas.
 
@@ -116,9 +116,9 @@ La solución de Administración de correspondencia admite dos tipos de elementos
 
    ![textbackgroundcolorapplied](assets/textbackgroundcolorapplied.png)
 
-   Puede seleccionar directamente un color básico `**[A]**` presente en la paleta Colores básicos o seleccionar **Seleccionar** después de usar el control deslizante `**[B]**` para elegir la sombra adecuada del color.
+   Puede seleccionar directamente un color básico `**[A]**` presente en la paleta Colores básicos o seleccionar **Select** después de usar el control deslizante `**[B]**` para elegir la sombra adecuada del color.
 
-   Opcionalmente, también puede ir a la pestaña Avanzado para seleccionar el tono, la luminosidad y la saturación adecuados `**[C]**` para crear el color preciso y, a continuación, seleccionar Seleccionar `**[D]**` para aplicar el color para resaltar el texto.
+   Opcionalmente, también puede ir a la pestaña Avanzado para seleccionar el tono, la luminosidad y la saturación adecuados `**[C]**` para crear el color preciso y, a continuación, seleccionar Select `**[D]**` para aplicar el color para resaltar el texto.
 
    ![textbackgroundcolor-1](assets/textbackgroundcolor-1.png)
 
@@ -148,7 +148,7 @@ Realice los siguientes pasos para crear un hipervínculo en un recurso de texto:
 
 1. Seleccione el texto o el objeto de modelo de datos en el Editor de texto.
 
-2. Seleccione **[!UICONTROL Vínculo]**. Seleccione el campo **[!UICONTROL Texto alternativo]** para quitar el texto o nombre del objeto del modelo de datos existente.
+2. Select **[!UICONTROL Link]**. Campo **[!UICONTROL Texto alternativo]** de Select para quitar el texto o nombre del objeto del modelo de datos existente.
 
 3. Especifique la URL y seleccione ![Guardar](assets/save_icon.svg).
 
@@ -164,7 +164,7 @@ La función Buscar y reemplazar permite buscar (y reemplazar) cualquier cadena d
 
 1. Abra el módulo de texto en el Editor de texto.
 
-1. Seleccione Buscar y reemplazar.
+1. Buscar y reemplazar Select.
 1. Introduzca el texto que desea buscar en el cuadro de texto Buscar y pulse Buscar. El texto de búsqueda se resalta en el módulo de texto.
 1. Para buscar la siguiente instancia del texto, pulse de nuevo Buscar.
 
@@ -191,7 +191,7 @@ La función Buscar y reemplazar permite buscar (y reemplazar) cualquier cadena d
 #### Buscar y reemplazar texto en un módulo de texto {#to-search-and-replace-text-in-a-text-module}
 
 1. Abra el módulo de texto en el Editor de texto.
-1. Seleccione Buscar y reemplazar.
+1. Buscar y reemplazar Select.
 1. Introduzca el texto que desea buscar en el cuadro de texto Buscar y el texto que reemplazará el texto de búsqueda, y pulse Reemplazar.
 1. Cuando se encuentra el texto de búsqueda, este se reemplaza por el texto del cuadro Reemplazar.
 
@@ -251,7 +251,7 @@ Una lista es un grupo de contenido relacionado que se puede utilizar en una plan
 
 1. Seleccione **Siguiente**.
 1. Seleccione **Agregar recurso**.
-1. Para agregar recursos a la lista, selecciónelos en la página Seleccionar Assets y seleccione **Listo**.
+1. Para agregar recursos a la lista, selecciónelos en la página Select Assets y seleccione **Listo**.
 
    ![Seleccionar recursos para agregarlos a la lista](assets/selectassets.png)
 
@@ -323,16 +323,16 @@ El Editor de condiciones permite especificar una condición predeterminada. Si e
 
 1. Seleccione **Siguiente**.
 1. Seleccione **Agregar recurso**.
-1. Para agregar un recurso a la condición, selecciónelo en la página Seleccionar Assets y seleccione **Listo**. Los recursos se agregan al panel Expresión.
+1. Para agregar un recurso a la condición, selecciónelo en la página Select Assets y seleccione **Listo**. Los recursos se agregan al panel Expresión.
 1. Puede seleccionar las siguientes opciones para especificar el comportamiento de la condición durante la ejecución:
 
    * **Deshabilitar evaluación de varios resultados\Habilitar evaluación de varios resultados**: Cuando esta opción está habilitada (aparece como &quot;Habilitar evaluación...&quot;), todas las condiciones se evalúan, y el resultado es la suma de todas las condiciones True. Si esta opción está desactivada (aparece como &quot;Deshabilitar varias...&quot;) a continuación, solo se evalúa la primera condición que resulta ser True, y se convierte en el resultado de la condición.
    * **Salto de página**: seleccione esta opción ( ![salto](assets/break.png)) para agregar un salto de página entre los módulos de las condiciones. Cuando esta opción no está seleccionada (![sin_salto](assets/nobreak.png)), si una condición se desborda hasta la siguiente página, toda la condición se pasa a esa página en lugar de insertar un salto de página en medio de la condición.
 
 1. Para cambiar el orden de los recursos dentro de la condición, seleccione y mantenga presionado el icono en forma de flechas ( ![dragndrop](assets/dragndrop.png)), y después arrástrelo y suéltelo. Cuando el usuario abre una plantilla de carta en la interfaz de usuario Crear correspondencia, el contenido se organiza en el orden definido aquí.
-1. Seleccione **Delete** para eliminar la fila. Si selecciona Eliminar para la fila predeterminada, solo se borra la información del recurso.
-1. Seleccione **Copiar** para duplicar una fila.
-1. Seleccione **Editar** para cambiar el recurso o editar la expresión.
+1. Select **Delete** para eliminar la fila. Si selecciona Eliminar para la fila predeterminada, solo se borra la información del recurso.
+1. Select **Copiar** para duplicar una fila.
+1. Select **Edit** para cambiar el recurso o editar la expresión.
 
    Además:
 
@@ -401,7 +401,7 @@ Para ver un ejemplo detallado del uso de tablas estáticas y dinámicas en fragm
 ### Creación de un fragmento de diseño {#creating-a-layout-fragment}
 
 1. Seleccione **Crear** > **Fragmento de diseño**.
-1. Administración de correspondencia muestra los XDP disponibles. Seleccione el XDP en el que desea basar el fragmento de diseño y seleccione **Siguiente**.
+1. Administración de correspondencia muestra los XDP disponibles. Select usa el XDP en el que deseas basar el fragmento de diseño y selecciona **Siguiente**.
 1. Especifique la siguiente información para el diseño:
 
    * **Título (opcional):** introduzca el título del fragmento de diseño. El título no tiene que ser único, y puede contener caracteres especiales y caracteres que no sean de inglés. Se hace referencia a los fragmentos de diseño por sus títulos (cuando están disponibles); por ejemplo, en las miniaturas y las propiedades de recursos.
@@ -409,9 +409,9 @@ Para ver un ejemplo detallado del uso de tablas estáticas y dinámicas en fragm
    * **Descripción (opcional)**: la descripción que aparece en la lista de la interfaz de usuario Administrar recursos.
    * **Etiquetas (opcional)**: si lo desea, seleccione las etiquetas que desea aplicar a la condición. También puede escribir el nombre de una etiqueta nueva y crearla.
 
-1. Seleccione la ficha **Tabla** y especifique la siguiente información para el diseño:
+1. Select la ficha **Tabla** y especifique la siguiente información para el diseño:
 
-   * **Configuración para**: seleccione la tabla que está configurando.Como sufijo al nombre de tabla en la lista desplegable, se muestra (Estático) si la tabla es estática o (Dinámico) si la tabla es dinámica. Las tablas estáticas contienen un número fijo de filas. Las tablas estáticas pueden contener campos y áreas de destino. Estos campos y áreas de destino no se pueden enlazar a DDE repetitivos. Los datos enlazados a celdas de tabla determinan el número de filas de las tablas dinámicas.
+   * **Configuración para**: Select la tabla que se está configurando.Como sufijo al nombre de tabla en la lista desplegable, se muestra (Estático) si la tabla es estática o (Dinámico) si la tabla es dinámica. Las tablas estáticas contienen un número fijo de filas. Las tablas estáticas pueden contener campos y áreas de destino. Estos campos y áreas de destino no se pueden enlazar a DDE repetitivos. Los datos enlazados a celdas de tabla determinan el número de filas de las tablas dinámicas.
 
    * **Filas**: seleccione el número de filas del diseño. El recuento de filas configurado debe ser mayor o igual que el recuento de filas original.
    * **Columnas**: seleccione el número de columnas del diseño. El recuento de columnas configurado debe ser mayor o igual que el recuento de columnas original.
@@ -554,7 +554,7 @@ En este ejemplo se muestra cómo crear una tabla dinámica y una tabla estática
 Para crear rápidamente un fragmento de documento con propiedades y contenido similares a los de un fragmento de documento existente, puede copiarlo y pegarlo.
 
 1. Seleccione uno o varios fragmentos en la lista de fragmentos de documento. La interfaz de usuario muestra el icono Copiar.
-1. Seleccione Copiar. La interfaz de usuario muestra el icono Pegar. Si lo desea, también puede abrir una carpeta antes de pegar el fragmento. Las carpetas pueden contener recursos con los mismos nombres. Para obtener más información sobre las carpetas, consulte [Carpetas y organización de recursos](/help/forms/using/import-export-forms-templates.md#folders-and-organizing-assets).
-1. Seleccione Pegar. Aparecerá el cuadro de diálogo Pegar. Si está copiando y pegando los fragmentos del documento en el mismo sitio, el sistema asignará automáticamente nombres y títulos a las nuevas copias de las cartas, pero podrá editarlos.
+1. Select Copy. La interfaz de usuario muestra el icono Pegar. Si lo desea, también puede abrir una carpeta antes de pegar el fragmento. Las carpetas pueden contener recursos con los mismos nombres. Para obtener más información sobre las carpetas, consulte [Carpetas y organización de recursos](/help/forms/using/import-export-forms-templates.md#folders-and-organizing-assets).
+1. Pegar Select. Aparecerá el cuadro de diálogo Pegar. Si está copiando y pegando los fragmentos del documento en el mismo sitio, el sistema asignará automáticamente nombres y títulos a las nuevas copias de las cartas, pero podrá editarlos.
 1. Si es necesario, edite el Título y el Nombre con los que desea guardar la copia del fragmento de documento.
-1. Seleccione Pegar. Se crea la copia del fragmento del documento.
+1. Pegar Select. Se crea la copia del fragmento del documento.

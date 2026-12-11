@@ -142,7 +142,7 @@ Para realizar la lista de permitidos de paquetes en AEM, realice los siguientes 
 
 1. Vaya a la consola de administración de OSGi: http://localhost:4502/system/console/configMgr.
 1. Busque el servicio &quot;Lista blanca de administración de inicio de sesión de Apache Sling&quot;.
-1. Seleccione **Omitir la lista blanca**.
+1. Select **Omitir la lista blanca**.
 1. Agregar `com.day.cq.dam.cq-dam-jcr-connectors` en los paquetes de la lista blanca de forma predeterminada
 1. Haga clic en Guardar.
 
