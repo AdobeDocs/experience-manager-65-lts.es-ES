@@ -241,7 +241,7 @@ Primero necesita lo siguiente para crear una correspondencia:
 
 * [Paquete de compatibilidad](compatibility-package.md). Instale el paquete de compatibilidad para ver la opción **Cartas** en la página **Formularios**.
 * La carta XDP ([diseño](/help/forms/using/document-fragments.md)).
-* Otros XDP ([fragmentos de diseño](document-fragments.md#document-fragments)) que forman parte de la carta. Los XDP\Diseños se crean en [Designer](https://www.adobe.com/go/learn_aemforms_designer_65_es).
+* Otros XDP ([fragmentos de diseño](document-fragments.md#document-fragments)) que forman parte de la carta. Los XDP\Diseños se crean en [Designer](https://www.adobe.com/go/learn_aemforms_designer_65).
 * El diccionario de datos [relevante](/help/forms/using/data-dictionary.md) (Opcional).
 * Los [módulos de datos](/help/forms/using/document-fragments.md) que desee utilizar en la correspondencia.
 * [Datos de prueba](/help/forms/using/data-dictionary.md#working-with-test-data) es el archivo XML con los datos de prueba transferidos en él. Los datos de prueba son necesarios si utiliza un diccionario de datos.
@@ -256,7 +256,7 @@ Primero necesita lo siguiente para crear una correspondencia:
 
    ![create-letter](assets/create-letter.png)
 
-1. Para seleccionar un diseño, púlselo y seleccione **Siguiente**.
+1. Para crear un diseño, púlselo y seleccione **Siguiente**.
 
    ![Seleccione un diseño para crear una carta](assets/selectlayout.png)
 
@@ -271,7 +271,7 @@ Primero necesita lo siguiente para crear una correspondencia:
 
    ![Propiedades de Correspondencia](assets/createcorrespondenceproperties.png)
 
-1. El sistema mostrará el mensaje: “Carta creada correctamente”. (en el mensaje de alerta) Seleccione **Abrir** para configurar los módulos de datos y los fragmentos de diseño que contiene. O bien, seleccione **Listo** para regresar a la página anterior.
+1. El sistema mostrará el mensaje: “Carta creada correctamente”. (en el mensaje de alerta) Select **Open** para configurar los módulos de datos y los fragmentos de diseño que contiene. O bien, seleccione **Listo** para regresar a la página anterior.
 
    ![Mensaje de alerta: carta creada correctamente](assets/createcorrespondencecreated.png)
 
@@ -285,7 +285,7 @@ Después de crear una correspondencia, si selecciona Abrir, Administración de c
 >
 >También puede seleccionar el icono Editar de una carta en la página Cartas para Insertar módulos de datos y fragmentos de diseño en una carta y configurarlos.
 
-1. Seleccione **Insertar** para cada uno de los subformularios y seleccione Módulos de datos o un fragmento de diseño para insertar en cada uno de ellos.
+1. Select **Insertar** para cada uno de los subformularios y seleccione Módulos de datos o un fragmento de diseño para insertar en cada uno de ellos.
 
    ![Insertar módulos de datos y fragmentos de diseño](assets/insertdmandlf.png)
 
@@ -315,8 +315,8 @@ Después de crear una correspondencia, si selecciona Abrir, Administración de c
    En esta página, también puede hacer lo siguiente para cada uno de los recursos de los subformularios:
 
    1. **Cambiar el orden de los recursos**: arrastre y suelte un recurso que contenga el icono de reordenar de un recurso ( ![dragndrop](assets/dragndrop.png)).
-   1. **Eliminar recursos**: seleccione el icono Eliminar situado junto a un recurso para eliminarlo.
-   1. **Previsualizar recursos**: seleccione el icono Mostrar vista previa ( ![showpreview](assets/showpreview.png)) que está junto a un recurso.
+   1. **Eliminar recursos**: haga clic en el icono Eliminar situado junto a un recurso para eliminarlo.
+   1. **Vista previa de recursos**: Select muestra el icono Mostrar vista previa ( ![showpreview](assets/showpreview.png)) junto a un recurso.
 
 1. Seleccione **Siguiente**.
 1. La página Datos detalla cómo se utilizan los campos de datos y las variables en la plantilla. Los datos se pueden vincular a fuentes de datos como un diccionario de datos o entradas del usuario. Cada campo define propiedades desde las que el diccionario de datos asigna datos o qué rótulo se muestra para los campos de entrada del usuario.
@@ -353,10 +353,10 @@ Después de crear una correspondencia, si selecciona Abrir, Administración de c
 ### Configurar los archivos adjuntos {#set-up-the-attachments}
 
 1. Seleccione **Agregar recurso**.
-1. En la pantalla Seleccionar recurso, seleccione los recursos que desea adjuntar a la carta y seleccione **Listo**. Debe tener los recursos que cargó primero en Recursos. Se recomienda adjuntar únicamente documentos PDF y de Microsoft Office, pero también imágenes. Para obtener más información sobre la carga de recursos en DAM, consulte [Cargar recursos](/help/assets/manage-assets.md).
+1. En la pantalla Select Asset, seleccione los recursos que desea adjuntar a la carta y seleccione **Listo**. Debe tener los recursos que cargó primero en Recursos. Se recomienda adjuntar únicamente documentos PDF y de Microsoft Office, pero también imágenes. Para obtener más información sobre la carga de recursos en DAM, consulte [Cargar recursos](/help/assets/manage-assets.md).
 1. Para bloquear el orden de los recursos de la lista de modo que el Administrador de reclamaciones no pueda cambiarlo, seleccione **Bloquear orden**. Si no selecciona esta opción, el Administrador de reclamaciones puede cambiar el orden de los artículos de la lista.
 1. Para cambiar el orden de los recursos, arrastre y suelte un recurso que contenga el icono de reordenar de un recurso ( ![dragndrop](assets/dragndrop.png)).
-1. Seleccione **Editar** delante de un archivo adjunto y especifique un archivo adjunto como obligatorio si no desea que el autor pueda eliminarlo. Especifique un archivo adjunto como Seleccionado si desea que se preseleccione en la interfaz de CCR.
+1. Select **Editar** delante de un archivo adjunto y especifique un archivo adjunto como obligatorio si no desea que el autor pueda eliminarlo. Especifique un archivo adjunto como Seleccionado si desea que se preseleccione en la interfaz de CCR.
 1. Seleccione **Acceso a la biblioteca** para conceder acceso a la biblioteca. Si el acceso a la biblioteca está habilitado, el Administrador de reclamaciones podrá acceder a la biblioteca de contenido al crear una carta e insertar archivos adjuntos.
 1. Seleccione **Configuración de archivos adjuntos** y especifique el número máximo de archivos adjuntos.
 
@@ -484,7 +484,7 @@ Los siguientes valores de la tabla
 Puede utilizar una plantilla de carta existente para crear rápidamente una plantilla de carta con propiedades, contenido y recursos heredados similares, como fragmentos de documento y diccionario de datos. Para ello, copie y pegue una carta.
 
 1. En la página Cartas, seleccione una o varias cartas. La interfaz de usuario muestra el icono Copiar.
-1. Seleccione Copiar. La interfaz de usuario muestra el icono Pegar. Si lo desea, también puede abrir una carpeta antes de pegar el fragmento. Las carpetas pueden contener recursos con los mismos nombres. Para obtener más información sobre las carpetas, consulte [Carpetas y organización de recursos](/help/forms/using/import-export-forms-templates.md#folders-and-organizing-assets).
-1. Seleccione Pegar. Aparecerá el cuadro de diálogo Pegar. Si está copia y pega las cartas en el mismo lugar, el sistema asignará automáticamente nombres y títulos a las copias nuevas de las cartas, pero podrá editar sus títulos y nombres.
+1. Select Copy. La interfaz de usuario muestra el icono Pegar. Si lo desea, también puede abrir una carpeta antes de pegar el fragmento. Las carpetas pueden contener recursos con los mismos nombres. Para obtener más información sobre las carpetas, consulte [Carpetas y organización de recursos](/help/forms/using/import-export-forms-templates.md#folders-and-organizing-assets).
+1. Pegar Select. Aparecerá el cuadro de diálogo Pegar. Si está copia y pega las cartas en el mismo lugar, el sistema asignará automáticamente nombres y títulos a las copias nuevas de las cartas, pero podrá editar sus títulos y nombres.
 1. Si es necesario, edite el Título y el Nombre con los que desea guardar la copia de la carta.
-1. Seleccione Pegar. Se creará la copia de la carta. Ahora puede realizar los cambios necesarios en la carta recién creada.
+1. Pegar Select. Se creará la copia de la carta. Ahora puede realizar los cambios necesarios en la carta recién creada.

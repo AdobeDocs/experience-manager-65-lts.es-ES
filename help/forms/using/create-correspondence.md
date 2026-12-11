@@ -38,7 +38,7 @@ Después de crear [la plantilla de carta en Administración de correspondencia](
 
 Seleccione la carta que desea previsualizar mediante los pasos siguientes:
 
-1. En la página Cartas, seleccione **Seleccionar**.
+1. En la página Cartas, seleccione **Select**.
 1. Pulse la carta adecuada para seleccionarla.
 
    ![Seleccionar carta](assets/1_selectletter.png)
@@ -70,7 +70,7 @@ Seleccione la carta que desea previsualizar mediante los pasos siguientes:
 
    >[!NOTE]
    >
-   >Para obtener más información sobre cómo cambiar entre el modo de procesamiento HTML o PDF de la vista previa de la carta, consulte [Cambiar el modo de procesamiento de la carta](#changerenditionmode). Para obtener más información sobre la compatibilidad con PDF en Administración de correspondencia y AEM, consulte [Interrupción de los complementos del explorador NPAPI y su impacto](https://helpx.adobe.com/es/acrobat/kb/change-in-support-for-acrobat-and-reader-plug-ins-in-modern-web-.html).
+   >Para obtener más información sobre cómo cambiar entre el modo de procesamiento HTML o PDF de la vista previa de la carta, consulte [Cambiar el modo de procesamiento de la carta](#changerenditionmode). Para obtener más información sobre la compatibilidad con PDF en Administración de correspondencia y AEM, consulte [Interrupción de los complementos del explorador NPAPI y su impacto](https://helpx.adobe.com/acrobat/kb/change-in-support-for-acrobat-and-reader-plug-ins-in-modern-web-.html).
 
 ### Introducir datos {#enterdata}
 
@@ -78,7 +78,7 @@ En la pestaña Datos, rellene los campos de diseño y los marcadores de posició
 
 1. Escriba las variables de datos y de contenido en los campos según sea necesario. Rellene todos los campos obligatorios marcados con un asterisco (&#42;) para habilitar el botón **Enviar**.
 
-   Seleccione un valor de campo de datos en la vista previa de la carta de HTML para resaltar el campo de datos correspondiente en la pestaña Datos.
+   Select muestra un valor de campo de datos en la vista previa de la carta de HTML para resaltar el campo de datos correspondiente en la pestaña Datos.
 
    ![Escriba datos en la carta](assets/2_enterdata.png) ![2_1_enterdata](assets/2_1_enterdata.png)
 
@@ -101,7 +101,7 @@ En la pestaña Contenido, administre el contenido, como los fragmentos del docum
    Para obtener más información sobre las acciones disponibles para varios módulos en la interfaz de usuario Crear correspondencia, consulte [Acciones e información disponible en la interfaz de usuario Crear correspondencia](#actions-and-info-available-in-the-create-correspondence-content-tab).
 
 1. Para localizar módulos de contenido, utilice el campo Buscar. Escriba el nombre completo o parcial o el título del módulo de contenido para buscarlo en la correspondencia.
-1. Seleccione el icono Mostrar ( ![mostrar](assets/display.png)) delante de una lista, texto, condición o área de destino para mostrarlo u ocultarlo en la carta.
+1. Select muestra el icono Mostrar ( ![mostrar](assets/display.png)) delante de una lista, texto, condición o área de destino para mostrarlo u ocultarlo en la carta.
 1. Para editar un módulo de texto dentro de la línea o editable, seleccione el icono **Editar** correspondiente ( ![edittextmodule](assets/edittextmodule.png)) o haga doble clic en el módulo de texto correspondiente en la vista previa de la carta.
 
    El sistema muestra un editor de texto para editar y dar formato al texto.
@@ -146,18 +146,18 @@ En la pestaña Contenido, administre el contenido, como los fragmentos del docum
 
    ![letterbackgroundcolor](assets/letterbackgroundcolor.png)
 
-   Puede seleccionar directamente un color básico `**[A]**` presente en la paleta Colores básicos o seleccionar **Seleccionar** después de usar el control deslizante `**[B]**` para elegir la sombra adecuada del color.
+   Puede seleccionar directamente un color básico `**[A]**` presente en la paleta Colores básicos o seleccionar **Select** después de usar el control deslizante `**[B]**` para elegir la sombra adecuada del color.
 
-   Opcionalmente, también puede ir a la pestaña Avanzado para seleccionar el tono, la luminosidad y la saturación adecuados `**[C]**` para crear el color preciso y, a continuación, seleccionar Seleccionar `**[D]**` para aplicar el color para resaltar el texto.
+   Opcionalmente, también puede ir a la pestaña Avanzado para seleccionar el tono, la luminosidad y la saturación adecuados `**[C]**` para crear el color preciso y, a continuación, seleccionar Select `**[D]**` para aplicar el color para resaltar el texto.
 
    ![textbackgroundcolor](assets/textbackgroundcolor.png)
 
-1. Realice los cambios de contenido y formato adecuados y seleccione **Guardar**. Seleccione (![editnextmoduleccr](assets/editnextmoduleccr.png)) para moverse entre módulos de texto editables, o seleccione **Guardar y siguiente** para guardar los cambios y pasar al siguiente módulo de texto editable.
+1. Realice los cambios de contenido y formato adecuados y seleccione **Guardar**. Select (![editnextmoduleccr](assets/editnextmoduleccr.png)) para moverse entre módulos de texto editables o seleccione **Guardar y siguiente** para guardar los cambios y pasar al siguiente módulo de texto editable.
 1. El sistema también muestra las variables sin rellenar para cada una de las ramas. Cuando no hay variables no rellenadas, las estas se mostrarán como 0. Si hay variables sin rellenar, puede seleccionar una rama para expandirla y localizarlas. Utilice la barra de herramientas de contenido para eliminar contenido, aumentar/disminuir la sangría del contenido e insertar saltos de página antes o después del contenido.
 
    Puede insertar saltos de página por encima y por debajo de los módulos de datos incluso cuando formen parte de listas y condiciones.
 
-1. Seleccione Abrir/Cerrar variable de contenido ( ![opencontentvariables](assets/opencontentvariables.png)) para abrir las variables de contenido y rellenarlas correctamente.
+1. Abra o cierre la variable de contenido de Select ( ![opencontentvariables](assets/opencontentvariables.png)) para abrir las variables de contenido y rellenarlas correctamente.
 1. Una vez que rellene correctamente las variables que estén sin rellenar, el recuento de variables sin rellenar se establecerá en 0.
 
    En la interfaz de usuario Crear correspondencia, el recuento de variables sin rellenar se mostrará en cada nivel de la jerarquía de cualquier módulo que contenga al menos una variable. Si un módulo contiene variables no rellenadas, el recuento se mostrará en los niveles de variable, módulo, área de destino y plantilla de carta.
@@ -216,7 +216,7 @@ En la pestaña Contenido, administre el contenido, como los fragmentos del docum
 
 1. Seleccione **Archivos adjuntos**. Administración de correspondencia mostrará los archivos adjuntos disponibles, tal como se configuran al crear la plantilla de la carta.
 1. Puede optar por no enviar un archivo adjunto junto con la carta al pulsar el icono Ver y puede seleccionar la cruz del archivo adjunto para eliminarlo de la carta. Para los archivos adjuntos especificados, al crear una plantilla de carta, como Obligatorio, los iconos Ver y Eliminar están deshabilitados.
-1. Seleccione el icono Acceder a la biblioteca (![libraryaccess](assets/libraryaccess.png)) para acceder a la biblioteca de contenido e insertar recursos DAM como archivos adjuntos.
+1. Haga clic en Select en el icono Acceso a la biblioteca (![libraryaccess](assets/libraryaccess.png)) para acceder a la biblioteca de contenido e insertar recursos DAM como archivos adjuntos.
 
    >[!NOTE]
    >
@@ -365,7 +365,7 @@ A continuación se muestran las ventajas y las funcionalidades disponibles en la
 
 **Ventajas de los formularios móviles/vista previa HTML**
 
-* **Seleccione un valor de campo de datos para resaltar el campo de datos correspondiente**: en la interfaz de usuario de Crear correspondencia, puede seleccionar un valor de campo de datos en la carta para resaltar el campo de datos correspondiente en la pestaña Datos. Para obtener más información, consulte [Escribir datos](#enterdata).
+* **Select usa un valor de campo de datos para resaltar el campo de datos correspondiente**: en la interfaz de usuario de Crear correspondencia, puede seleccionar un valor de campo de datos en la carta para resaltar el campo de datos correspondiente en la pestaña Datos. Para obtener más información, consulte [Escribir datos](#enterdata).
 
 * **Compatibilidad con exploradores**: los exploradores retiran la compatibilidad con NPAPI gradualmente, lo que afecta a la vista previa PDF de la carta. La vista previa de la carta en los formularios HTML/móvil no se ve afectada por esto.
 * **Resaltar contenido editable en una carta**: en la interfaz de usuario de Crear correspondencia, puede seleccionar Resaltar contenido editable para resaltar en gris todo el contenido editable de la carta. Para obtener más información, consulte [Administrar contenido](#managecontent).
@@ -384,7 +384,7 @@ Para obtener más información sobre la compatibilidad con scripts en formulario
 
 De forma predeterminada, la interfaz de usuario de Crear correspondencia utiliza HTML o formularios móviles para obtener la vista previa de la carta. La vista previa de formularios móviles no presenta problemas de representación en ningún explorador, ya que utiliza el complemento nativo del explorador y no requiere complementos adicionales. Puede cambiar el modo de vista previa de la carta a PDF. Sin embargo, las restricciones del explorador pueden crear problemas para diferentes características de la vista previa interactiva PDF de la carta.
 
-Para obtener más información sobre la compatibilidad del explorador con la vista previa de cartas, consulte [Interrupción de los complementos del explorador NPAPI y su impacto](https://helpx.adobe.com/es/acrobat/kb/change-in-support-for-acrobat-and-reader-plug-ins-in-modern-web-.html).
+Para obtener más información sobre la compatibilidad del explorador con la vista previa de cartas, consulte [Interrupción de los complementos del explorador NPAPI y su impacto](https://helpx.adobe.com/acrobat/kb/change-in-support-for-acrobat-and-reader-plug-ins-in-modern-web-.html).
 
 Para cambiar el modo de vista previa de la carta, complete los siguientes pasos:
 

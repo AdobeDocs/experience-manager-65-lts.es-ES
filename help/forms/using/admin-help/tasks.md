@@ -114,4 +114,4 @@ La página Asignar usuario enumera los usuarios que pueden asignarse a una tarea
 
 1. En el cuadro Buscar de la página Asignar usuario, escriba parte o toda la dirección de correo electrónico o nombre de usuario necesarios.
 1. En Utilizando, seleccione Nombre o Dirección de correo electrónico y, a continuación, haga clic en Buscar. Se muestran los usuarios que coinciden con la búsqueda.
-1. Seleccione el usuario de la lista y haga clic en Aceptar. Aparecerá la página Historial de tareas con la nueva asignación de usuario.
+1. Select al usuario de la lista y haga clic en Aceptar. Aparecerá la página Historial de tareas con la nueva asignación de usuario.

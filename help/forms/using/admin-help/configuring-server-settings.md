@@ -57,7 +57,7 @@ Si los procesos están diseñados e implementados sin requerir correo electróni
 > Asegúrese de que el usuario tenga privilegios de administrador para acceder a la consola de administrador.
 
 1. En la consola de administración, haga clic en Servicios > flujo de trabajo de formularios > Configuración del servidor > Configuración de correo electrónico.
-1. Seleccione Habilitar mensajes salientes.
+1. Select Habilitar Mensajes Salientes.
 1. En el cuadro Servidor SMTP, escriba el nombre o la dirección IP del servidor de correo electrónico. Todos los mensajes de correo electrónico de notificación del flujo de trabajo de formularios se envían desde este servidor de correo electrónico.
 1. En los cuadros Nombre de usuario y Contraseña, escriba el nombre de inicio de sesión y la contraseña que se utilizarán cuando el servidor SMTP requiera autenticación. Déjelas en blanco si se permite el inicio de sesión anónimo.
 1. En el cuadro Dirección de correo electrónico, escriba la dirección de correo electrónico que se utilizará como remite de los mensajes de correo electrónico que envía el flujo de trabajo de formularios.
@@ -110,7 +110,7 @@ Puede enviar notificaciones de recordatorio al usuario o grupo asignado cuando s
 
 1. En la consola de administración, haga clic en Servicios > Flujo de trabajo de Forms > Configuración del servidor > Notificaciones de tareas.
 1. En Tipo de notificación, haga clic en Recordatorio (para usuarios) o Grupo - Recordatorio (para grupos).
-1. Seleccione Activar recordatorio o Activar grupo - recordatorio.
+1. Select Activar recordatorio o Activar grupo: recordatorio.
 1. (Solo notificaciones de usuarios) Para incluir un archivo adjunto del formulario y sus datos con el mensaje de correo electrónico del recordatorio, seleccione Incluir datos del formulario.
 1. En el cuadro Asunto, escriba el texto de la línea de asunto del mensaje de correo electrónico. Este campo se rellena previamente con el texto predeterminado. Para obtener detalles acerca de cómo personalizar este campo, vea [Personalizar el contenido de las notificaciones](configuring-server-settings.md#customizing-the-content-of-notifications).
 1. En el cuadro Plantilla de notificación, escriba el texto del cuerpo del mensaje de correo electrónico. Este campo se rellena previamente con el texto predeterminado. Para obtener detalles acerca de cómo personalizar este campo, vea [Personalizar el contenido de las notificaciones](configuring-server-settings.md#customizing-the-content-of-notifications).
@@ -124,7 +124,7 @@ Puede enviar notificaciones de asignación de tareas a un usuario o grupo cuando
 
 1. En la consola de administración, haga clic en Servicios > Flujo de trabajo de Forms > Configuración del servidor > Notificaciones de tareas.
 1. En Tipo de notificación, haga clic en Asignación de tareas para usuarios o en Grupo - Asignación de tareas para grupos.
-1. Seleccione Habilitar asignación de tareas para los usuarios o Habilitar grupo - asignación de tareas para los grupos.
+1. Select Habilite la asignación de tareas para los usuarios o Habilite el grupo: asignación de tareas para los grupos.
 1. (Solo notificaciones de usuarios) Para incluir un archivo adjunto del formulario y sus datos con el mensaje de correo electrónico de asignación de tareas, seleccione Incluir datos del formulario.
 1. En el cuadro Asunto, escriba el texto de la línea de asunto del mensaje de correo electrónico. Este campo se rellena previamente con el texto predeterminado. Para obtener detalles acerca de cómo personalizar este campo, vea [Personalizar el contenido de las notificaciones](configuring-server-settings.md#customizing-the-content-of-notifications).
 1. En el cuadro Plantilla de notificación, escriba el texto del cuerpo del mensaje de correo electrónico. Este campo se rellena previamente con el texto predeterminado. Para obtener detalles acerca de cómo personalizar este campo, vea [Personalizar el contenido de las notificaciones](configuring-server-settings.md#customizing-the-content-of-notifications).
@@ -138,7 +138,7 @@ Puede enviar notificaciones de fecha límite a usuarios y grupos cuando haya pas
 
 1. En la consola de administración, haga clic en Servicios > Flujo de trabajo de Forms > Configuración del servidor > Notificaciones de tareas.
 1. En Tipo de notificación, haga clic en Plazo (para usuarios) o Grupo - Plazo (para grupos).
-1. Seleccione Habilitar fecha límite o Habilitar grupo - fecha límite.
+1. Select Habilitar fecha límite o Habilitar grupo: fecha límite.
 1. En el cuadro Asunto, escriba el texto de la línea de asunto del mensaje de correo electrónico. Este campo se rellena previamente con el texto predeterminado. Para obtener detalles acerca de cómo personalizar este campo, vea [Personalizar el contenido de las notificaciones](configuring-server-settings.md#customizing-the-content-of-notifications).
 1. En el cuadro Plantilla de notificación, escriba el texto del cuerpo del mensaje de correo electrónico. Este campo se rellena previamente con el texto predeterminado. Para obtener detalles acerca de cómo personalizar este campo, vea [Personalizar el contenido de las notificaciones](configuring-server-settings.md#customizing-the-content-of-notifications).
 1. En la lista Formato del mensaje, seleccione el formato en el que se envía el mensaje de correo electrónico, ya sea HTML o Texto. El formato predeterminado es HTML.
@@ -168,7 +168,7 @@ Si una rama se detiene (deja de funcionar deliberadamente o debido a un error), 
 
 1. En la consola de administración, haga clic en Servicios > Flujo de trabajo de Forms > Configuración del servidor > Notificaciones del administrador.
 1. En Tipo de notificación, haga clic en Rama detenida.
-1. Seleccione Habilitar rama estancada.
+1. Select Habilita La Rama Paralizada.
 1. En el cuadro Dirección de correo electrónico, escriba las direcciones de los usuarios a los que notificar cuando se detenga una sucursal. Utilice el formato user@domain.com y separe cada dirección con una coma. Normalmente, esta dirección de correo electrónico es para un administrador.
 1. En el cuadro Asunto, escriba el texto de la línea de asunto del mensaje de correo electrónico. Este campo se rellena previamente con el texto predeterminado. Para obtener detalles acerca de cómo personalizar este campo, vea [Personalizar el contenido de las notificaciones](configuring-server-settings.md#customizing-the-content-of-notifications).
 1. En el cuadro Plantilla de notificación, escriba el texto del cuerpo del mensaje de correo electrónico. Este campo se rellena previamente con el texto predeterminado. Para obtener detalles acerca de cómo personalizar este campo, vea [Personalizar el contenido de las notificaciones](configuring-server-settings.md#customizing-the-content-of-notifications).
@@ -182,7 +182,7 @@ Si una operación se detiene (deja de realizarse deliberadamente o debido a un e
 
 1. En la consola de administración, haga clic en Servicios > Flujo de trabajo de Forms > Configuración del servidor > Notificaciones del administrador.
 1. En Tipo de notificación, haga clic en Operación detenida.
-1. Seleccione Habilitar operación interrumpida.
+1. Select Habilita La Operación Interrumpida.
 1. En el cuadro Direcciones de correo electrónico, escriba las direcciones de los usuarios a los que se notificará cuando se detenga una operación. Utilice el formato user@domain.com y separe cada dirección con una coma. Normalmente, esta dirección de correo electrónico es para un administrador.
 1. En el cuadro Asunto, escriba el texto de la línea de asunto del mensaje de correo electrónico. Este campo se rellena previamente con el texto predeterminado. Para obtener detalles acerca de cómo personalizar este campo, vea [Personalizar el contenido de las notificaciones](configuring-server-settings.md#customizing-the-content-of-notifications)
 1. En el cuadro Plantilla de notificación, escriba el texto del cuerpo del mensaje de correo electrónico. Este campo se rellena previamente con el texto predeterminado. Para obtener detalles acerca de cómo personalizar este campo, vea [Personalizar el contenido de las notificaciones](configuring-server-settings.md#customizing-the-content-of-notifications).
