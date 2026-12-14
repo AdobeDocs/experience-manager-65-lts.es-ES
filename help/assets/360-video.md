@@ -26,56 +26,56 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: 5d7cffcc64b1f1d3ada2b96354c575e20b92766c
 workflow-type: tm+mt
-source-wordcount: '1187'
+source-wordcount: '1175'
 ht-degree: 0%
 ---
 # Vídeo 360/VR {#vr-video}
 
-Los vídeos de 360 grados graban una vista en todas las direcciones al mismo tiempo. Se filman con una cámara omnidireccional o una colección de cámaras. Durante la reproducción en una pantalla plana, el usuario tiene control del ángulo de visión; las reproducciones en dispositivos móviles suelen utilizar sus controles giroscópicos integrados.
+Los vídeos de 360 grados graban una vista en todas las direcciones al mismo tiempo. Se filman con una cámara omnidireccional o una colección de cámaras. Durante la reproducción en una pantalla plana, el usuario tiene control del ángulo de visión; la reproducción en dispositivos móviles suele utilizar sus controles giroscópicos integrados.
 
 Dynamic Media: el modo Scene7 incluye compatibilidad nativa para la entrega de recursos de vídeo 360. De forma predeterminada, no es necesaria ninguna configuración adicional para la visualización o reproducción. Puede entregar vídeo 360 con extensiones de vídeo estándar como .mp4, .mkv y .mov. El códec más común es H.264.
 
 En esta sección se describe el trabajo con el visualizador de vídeo 360/VR para procesar vídeo equirectangular y obtener una experiencia de visualización envolvente de una sala, propiedad, ubicación, paisaje, procedimiento médico, etc.
 
-Actualmente no se admite audio espacial; si el audio se mezcla en estéreo, el equilibrio (I/D) no cambia a medida que el cliente cambia el ángulo de visión de la cámara.
+Actualmente no se admite audio espacial; si el audio se mezcla en estéreo, el equilibrio (L/R) no cambia a medida que el usuario cambia el ángulo de visión de la cámara.
 
 Consulte también [Administración de ajustes preestablecidos de visor](/help/assets/managing-viewer-presets.md).
 
-## Vídeo 360 en acción {#video-in-action}
+## Vídeo 360 de información general {#video-in-action}
 
-Seleccione [Estación espacial 360](https://s7d1.scene7.com/s7viewers/html5/Video360Viewer.html?asset=Viewers/space_station_360-AVS) para abrir una ventana del explorador y ver un vídeo de 360 grados. Durante la reproducción de vídeo, arrastre el puntero del mouse a una nueva ubicación para cambiar el ángulo de visualización.
+Select [Space Station 360](https://s7d1.scene7.com/s7viewers/html5/Video360Viewer.html?asset=Viewers/space_station_360-AVS) para abrir una ventana del explorador y ver un vídeo de 360 grados. Para cambiar el ángulo de visualización durante la reproducción de vídeo, arrastre el puntero del ratón a una nueva ubicación.
 
 ![Muestra de 360 vídeos con la estación espacial internacional flotando en el espacio exterior y la tierra y el sol detrás.](assets/6_5_360videoiss_simplified.png)
 *Fotograma de vídeo de la Estación Espacial 360*
 
 ## Vídeo 360/VR y Adobe Premiere Pro {#vr-video-and-adobe-premiere-pro}
 
-Puede utilizar Adobe Premier Pro para ver y editar material de archivo de 360/VR. Por ejemplo, puede colocar logotipos y texto correctamente en una escena y aplicar efectos y transiciones diseñados específicamente para medios equirectangulares.
+Puede utilizar Adobe Premiere Pro para ver y editar material de archivo de 360/VR. Por ejemplo, puede agregar logotipos, texto, efectos o transiciones.
 
-Ver [Editar vídeo de 360/VR](https://helpx.adobe.com/es/premiere-pro/how-to/edit-360-vr-video.html).
+Ver [Editar vídeo de 360/VR](https://helpx.adobe.com/premiere/desktop/edit-projects/edit-vr-content/vr-editing-in-premiere.html).
 
 ## Carga de recursos para utilizarlos con el visualizador de vídeo 360 {#uploading-assets-for-use-with-the-video-viewer}
 
-360 recursos de vídeo que se han cargado en Adobe Experience Manager están etiquetados como **Multimedia** en una página de Asset, de manera similar a un recurso de vídeo normal.
+360 recursos de vídeo que se han cargado en Adobe Experience Manager están etiquetados como **Multimedia** en una página de Asset, de manera similar a los recursos de vídeo normales.
 
 ![6_5_360video-selecttopreview](assets/6_5_360video-selecttopreview.png)
 *Se ha cargado un recurso de vídeo de 360 visualizado en la vista de tarjeta. El recurso está etiquetado como Multimedia.*
 
 **Cargar recursos para usarlos con el visor de vídeo 360:**
 
-1. Cree una carpeta dedicada a su recurso de vídeo 360.
+1. Cree una carpeta dedicada a sus recursos de vídeo de 360 bits.
 1. [Aplicar un perfil de vídeo adaptable a la carpeta](/help/assets/video-profiles.md#applying-a-video-profile-to-folders).
 
-   La representación de contenido de vídeo de 360 bits exige mayores requisitos para la resolución de vídeo de origen y para la resolución de representaciones codificadas que el contenido de vídeo estándar que no es de 360 bits.
+   La representación de contenido de vídeo de 360 bits requiere resoluciones de representación codificadas y de vídeo de origen más altas que el contenido de vídeo de 360 bits estándar.
 
-   Puede utilizar el perfil de vídeo adaptable incorporado que ya viene con Dynamic Media. Sin embargo, resulta en una calidad de vídeo 360 perceptiblemente menor que la que obtendría con un vídeo no 360 codificado con los mismos ajustes procesados con un visor no 360. Por lo tanto, si se requiere vídeo 360 de alta calidad, haga lo siguiente:
+   Puede utilizar el perfil de vídeo adaptable estándar que ya viene con Dynamic Media. Sin embargo, resulta en una calidad de vídeo 360 inferior a la del vídeo no 360 codificado con la misma configuración y procesado con un visualizador de vídeo no 360. Por lo tanto, si se requiere vídeo 360 de alta calidad, haga lo siguiente:
 
    * Lo ideal es que el contenido original de vídeo de 360 bits tenga una de las siguientes resoluciones:
 
-     * 1080p - 1920 x 1080, conocida como resolución Full HD o FHD o,
-     * 2160p: 3840 x 2160, conocida como resolución 4k, UHD o Ultra HD. Esta resolución de pantalla grande se encuentra más a menudo en televisores y monitores de ordenador de primera calidad. La resolución de 2160p se denomina a menudo &quot;4k&quot; porque la anchura está cerca de los 4000 píxeles. En otras palabras, ofrece cuatro veces los píxeles de 1080p.
+     * 1080p - 1920 x 1080, conocida como resolución Full HD o FHD o
+     * 2160p: 3840 x 2160, conocida como resolución 4k, UHD o Ultra HD. Esta resolución de pantalla grande se encuentra más a menudo en televisores y monitores de ordenador de primera calidad. La resolución de 2160p se denomina &quot;4k&quot; porque la anchura es de aproximadamente 4000 píxeles. Específicamente, ofrece cuatro veces los píxeles de 1080p.
 
    * [Crear un perfil de vídeo adaptable personalizado](/help/assets/video-profiles.md#creating-a-video-encoding-profile-for-adaptive-streaming) con representaciones de mayor calidad. Por ejemplo, cree un perfil de vídeo adaptable que contenga las tres configuraciones siguientes:
 
@@ -85,7 +85,7 @@ Ver [Editar vídeo de 360/VR](https://helpx.adobe.com/es/premiere-pro/how-to/edi
 
    * Procesar contenido de vídeo de 360 en una carpeta dedicada exclusivamente a recursos de vídeo de 360.
 
-   Este enfoque impone mayores exigencias a la red y al CPU del usuario final.
+   Este enfoque impone mayores exigencias a la red y a las CPU de los usuarios finales.
 
 1. [Cargue el vídeo en la carpeta](/help/assets/managing-video-assets.md#upload-and-preview-video-assets).
 
@@ -108,23 +108,23 @@ Comience por cargar 360 vídeos.
 
 ## Vista previa del vídeo 360 {#previewing-video}
 
-Puede usar Vista previa para ver el aspecto del vídeo 360 para los clientes y asegurarse de que se comporta según lo esperado.
+Puede usar Vista previa para ver el aspecto que tendrá el vídeo 360 para los clientes. Esto garantiza que se comporte según lo esperado.
 
 Consulte también [Editar ajustes preestablecidos de visor](/help/assets/managing-viewer-presets.md#editing-viewer-presets).
 
 Cuando esté satisfecho con el vídeo 360, puede publicarlo.
 
 Ver [Incrustar el visor de vídeo o de imágenes en una página web](/help/assets/embed-code.md).
-Ver [URL de vínculo a su aplicación web](/help/assets/linking-urls-to-yourwebapplication.md). El método de vinculación basado en URL no es posible si el contenido interactivo tiene vínculos con direcciones URL relativas, especialmente vínculos a páginas de Experience Manager Sites.
+Ver [URL de vínculo a su aplicación web](/help/assets/linking-urls-to-yourwebapplication.md). El método de vinculación basado en URL no es posible si el contenido interactivo tiene vínculos con direcciones URL relativas, como vínculos a páginas de Experience Manager Sites.
 Consulte [Agregar Dynamic Media Assets a las páginas](/help/assets/adding-dynamic-media-assets-to-pages.md).
 
 **Para obtener una vista previa del vídeo 360:**
 
-1. En **[!UICONTROL Assets]**, desplácese hasta un vídeo 360 existente que haya creado. Seleccione el recurso de vídeo 360 para poder abrirlo en el modo de vista previa.
+1. En **[!UICONTROL Assets]**, desplácese hasta un vídeo 360 existente que haya creado. Select usa el recurso de vídeo 360 para poder abrirlo en el modo de vista previa.
 
    ![6_5_360video-selecttopreview-1](assets/6_5_360video-selecttopreview-1.png)
 
-   Seleccione el recurso de vídeo de 360 bits para poder previsualizar el vídeo.
+   Select utiliza el recurso de vídeo 360 para poder previsualizar el vídeo.
 
 1. En la página de vista previa, cerca de la esquina superior izquierda de la página, selecciona la lista desplegable y luego selecciona **[!UICONTROL Visualizadores]**.
 
@@ -133,13 +133,13 @@ Consulte [Agregar Dynamic Media Assets a las páginas](/help/assets/adding-dynam
    En la lista Visualizadores, seleccione **[!UICONTROL Video360_social]** y, a continuación, siga uno de estos procedimientos:
 
    * Arrastre el puntero del ratón por el vídeo si desea modificar el ángulo de visualización de la escena estática.
-   * Seleccione el botón **[!UICONTROL Reproducir]** del vídeo si desea que comience la reproducción. A medida que se reproduce el vídeo, arrastre el puntero del mouse (ratón) por el vídeo para modificar el ángulo de visualización.
+   * Select usa el botón **[!UICONTROL Reproducir]** del vídeo si deseas comenzar la reproducción. Para modificar el ángulo de visualización a medida que se reproduce el vídeo, arrastre el puntero del ratón por el vídeo.
 
-   ![Captura de pantalla de la estación espacial internacional flotando en el espacio exterior con la Tierra y el Sol en segundo plano &#x200B;](assets/6_5_360video-preview-video360-social.png)*Captura de pantalla de 360 píxeles.*
+   ![Captura de pantalla de la estación espacial internacional flotando en el espacio exterior con la Tierra y el Sol en segundo plano ](assets/6_5_360video-preview-video360-social.png)*Captura de pantalla de 360 píxeles.*
 
    * En la lista Visualizadores, seleccione **[!UICONTROL Video360VR]**.
 
-     El vídeo de realidad virtual (VR) es contenido de vídeo envolvente al que se accede mediante auriculares de realidad virtual. Al igual que con los vídeos normales, puede crear vídeos de realidad virtual al principio cuando se graba o captura un vídeo con cámaras de vídeo de 360 grados.
+     El vídeo de realidad virtual (VR) es contenido de vídeo envolvente al que los usuarios acceden mediante auriculares de realidad virtual. Al igual que con los vídeos normales, puede crear vídeos de realidad virtual al principio cuando se graba o captura un vídeo con cámaras de vídeo de 360 grados.
 
    ![Captura de pantalla de un primer plano de la estación espacial internacional flotando en el espacio exterior con la Tierra y el Sol parcialmente visibles al fondo](assets/6_5_360video-preview-video360vr.png)
    *Captura de pantalla de un vídeo de RV de 360.*
@@ -150,7 +150,7 @@ Consulte [Agregar Dynamic Media Assets a las páginas](/help/assets/adding-dynam
 
 Publique el vídeo 360 para poder utilizarlo. La publicación de un vídeo 360 activa la URL y el código de incrustación. También publica el vídeo 360 en la nube de Dynamic Media, que está integrada con una CDN para una entrega escalable y con buen rendimiento.
 
-Consulte [Publicar recursos de Dynamic Media](/help/assets/publishing-dynamicmedia-assets.md) para obtener más información sobre cómo publicar vídeo 360.
+Consulte [Publicar Dynamic Media Assets](/help/assets/publishing-dynamicmedia-assets.md) para obtener más información sobre cómo publicar vídeo 360.
 Consulte también [Incrustar el visor de vídeo o de imágenes en una página web](/help/assets/embed-code.md).
-Ver también [URL de vínculo a su aplicación web](/help/assets/linking-urls-to-yourwebapplication.md). El método de vinculación basado en URL no es posible si el contenido interactivo tiene vínculos con direcciones URL relativas, especialmente vínculos a páginas de Experience Manager Sites.
-Consulte también [Agregar recursos de Dynamic Media a las páginas](/help/assets/adding-dynamic-media-assets-to-pages.md).
+Ver también [URL de vínculo a su aplicación web](/help/assets/linking-urls-to-yourwebapplication.md). El método de vinculación basado en URL no es posible si el contenido interactivo tiene vínculos con direcciones URL relativas, como vínculos a páginas de Experience Manager Sites.
+Consulte también [Agregar Dynamic Media Assets a las páginas](/help/assets/adding-dynamic-media-assets-to-pages.md).
