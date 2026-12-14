@@ -21,31 +21,31 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: 82ce00b2fc8e8cb0acef68aa1485e91e2936f018
 workflow-type: tm+mt
-source-wordcount: '546'
-ht-degree: 91%
+source-wordcount: '547'
+ht-degree: 60%
 ---
 # Preguntas frecuentes sobre AEM 6.5 LTS {#faq}
 
 Esta página está diseñada para responder algunas preguntas frecuentes acerca de AEM 6.5 LTS.
 
-## ¿Por qué Adobe ha lanzado 6.5 LTS para AEM?
+## ¿Cuál es el propósito de la versión 6.5 LTS de AEM?
 
-Adobe sigue profundamente comprometida con la seguridad y estabilidad de las aplicaciones que proporciona. La compatibilidad a largo plazo con AEM 6.5 sienta las bases para futuras actualizaciones de AEM 6.5. En particular, AEM 6.5 LTS incluye compatibilidad con Oracle Java 17 y Java 21, y será la rama de AEM que reciba nuevas funciones e innovaciones de AEM.
+Adobe está comprometido con la seguridad y la estabilidad de las aplicaciones que proporciona. La compatibilidad a largo plazo (LTS) de AEM 6.5 proporciona la base para futuras actualizaciones de AEM 6.5. En particular, AEM 6.5 LTS incluye compatibilidad con Oracle Java 17 y Java 21, y es la rama de AEM que recibe nuevas funciones e innovaciones de AEM.
 
-## Soy cliente On-Premise, ¿qué sucede si no actualizo a AEM 6.5 LTS?
+## Soy cliente On-Premise, ¿qué sucede si no actualizo a AEM 6.5 LTS?
 
-AEM 6.5 LTS incluye importantes actualizaciones de seguridad y estabilidad, incluida la compatibilidad con Oracle Java 17 y Java 21. Se recomienda que las organizaciones planifiquen una actualización a 6.5 LTS. Adobe seguirá siendo compatible con AEM 6.5 hasta el 28 de febrero de 2027. Consulte la [hoja de ruta](https://experienceleague.adobe.com/es/docs/experience-manager-release-information/aem-release-updates/update-releases-roadmap#aem65) para obtener más detalles.
+AEM 6.5 LTS incluye importantes actualizaciones de seguridad y estabilidad, incluida la compatibilidad con Oracle Java 17 y Java 21. Se recomienda que las organizaciones planifiquen una actualización a 6.5 LTS. Adobe seguirá siendo compatible con AEM 6.5 hasta el 28 de febrero de 2027. Consulte la [hoja de ruta](https://experienceleague.adobe.com/es/docs/experience-manager-release-information/aem-release-updates/update-releases-roadmap#aem65) para obtener más información.
 
-## ¿Se verán afectadas mis personalizaciones e integraciones existentes si actualizo a AEM 6.5 LTS?
+## ¿Se ven afectadas mis personalizaciones e integraciones existentes si actualizo a AEM 6.5 LTS?
 
 Aunque AEM 6.5 LTS tiene como objetivo mantener la compatibilidad con versiones anteriores, se han eliminado algunas funciones y artefactos heredados.
 Es esencial revisar las [notas de la versión](/help/release-notes/release-notes.md#deprecated-and-removed-features) y usar la [herramienta AEM Analyzer](/help/sites-deploying/aem-analyzer.md) para evaluar el impacto en sus personalizaciones e integraciones.
 
-## ¿Cómo puedo garantizar una transición sin problemas a AEM 6.5 LTS?
+## ¿Cómo puedo garantizar el éxito de la transición a AEM 6.5 LTS?
 
-Para garantizar una transición sin problemas, se recomienda:
+Para garantizar una transición correcta, se recomienda hacer lo siguiente:
 
 * Revisar meticulosamente las [notas de la versión](/help/release-notes/release-notes.md) y la documentación.
 * Usar [AEM Analyzer](/help/sites-deploying/aem-analyzer.md) para evaluar la complejidad de la actualización.
@@ -64,6 +64,6 @@ Sí, puede actualizar directamente de AEM 6.5 a cualquier Service Pack AEM 6.5 L
 
 No, no es necesario realizar ningún cambio de código para actualizar de los Service Pack AEM 6.5 LTS a AEM 6.5 LTS. Sin embargo, siempre se recomienda revisar las [notas de la versión](/help/release-notes/release-notes.md) y probar las personalizaciones e integraciones en un entorno de ensayo antes de aplicar el Service Pack a la instancia de producción.
 
-## Quiero empezar de cero con una nueva configuración de AEM 6.5 LTS, ¿puedo empezar directamente con el Service Pack AEM 6.5 LTS?
+## Quiero crear una nueva configuración de AEM 6.5 LTS, ¿puedo empezar directamente con el paquete de servicio de AEM 6.5 LTS?
 
-Sí, puede configurar directamente un nuevo Service Pack AEM 6.5 LTS sin configurar la compilación de AEM 6.5 LTS GA. Se recomienda revisar las [notas de la versión](/help/release-notes/release-notes.md) y la sección [Instalación independiente personalizada](/help/sites-deploying/custom-standalone-install.md) para obtener más detalles.
+Sí, puede configurar directamente un nuevo paquete de servicio AEM 6.5 LTS sin configurar la compilación de AEM 6.5 LTS GA. Se recomienda revisar las [notas de la versión](/help/release-notes/release-notes.md) y la sección [Instalación independiente personalizada](/help/sites-deploying/custom-standalone-install.md) para obtener más detalles.

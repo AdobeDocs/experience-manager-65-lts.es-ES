@@ -22,9 +22,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 5bc7e1ae18a7ee667241c2c82b55d3f32e71ce41
+source-git-commit: d6b2ed099ad237e14b752bb14d781c2376588324
 workflow-type: tm+mt
-source-wordcount: '7863'
+source-wordcount: '7862'
 ht-degree: 20%
 ---
 
@@ -83,7 +83,7 @@ Para obtener la lista completa, consulte [Problemas corregidos en 6.5 LTS, Servi
 
 ### [!DNL Sites]{#sites-65-LTS-SP3}
 
-* AEM 6.5 LTS, Service Pack 3 incluye los paquetes Crosswalk, el paquete de contenido, los usuarios del sistema, las asignaciones de usuario de servicio, las alternancias de funciones y la configuración OSGi requerida. Las instalaciones nuevas proporcionan los requisitos previos de Crosswalk automáticamente y solo requieren una configuración de tiempo de ejecución específica del cliente. (SITES-41596)
+* AEM 6.5 LTS, Service Pack 3 incluye los paquetes Crosswalk, el paquete de contenido, los usuarios del sistema, las asignaciones de usuario de servicio, las alternancias de funciones y la configuración OSGi requerida. Las nuevas instalaciones proporcionan automáticamente los requisitos previos de CrossSwalk y solo requieren una configuración de tiempo de ejecución específica del cliente. (SITES-41596)
 * AEM 6.5 LTS, Service Pack 3 actualiza `cq-wcm-core` para admitir Crosswalk en Adobe Managed Services. La actualización añade la creación de plantillas y acceso al Editor universal, al tiempo que elimina los alternadores de funciones y código personalizados obsoletos. (SITES-37657)
 
 
@@ -118,7 +118,7 @@ Para obtener la lista completa, consulte [Problemas corregidos en 6.5 LTS, Servi
 * La navegación mediante el teclado ahora omite los controles ocultos dentro de la barra de herramientas Demografía contraída. Los usuarios pueden desplazarse por la Vista previa del diseño sin encontrar opciones de barra de herramientas no disponibles. (SITES-25304)
 * Las etiquetas de texto de la barra de herramientas Demografía ahora cumplen los requisitos mínimos de contraste durante la Vista previa del diseño. Los usuarios pueden leer las etiquetas como Recomendado con mayor claridad en el fondo de la barra de herramientas. (SITES-25307)
 * La barra de herramientas Demografía ahora muestra los indicadores de enfoque del botón con suficiente contraste. Los usuarios pueden identificar el control activo de Commerce, Persona o Dispositivo durante la navegación mediante el teclado. (SITES-25308)
-* La barra de herramientas Editar diseño utiliza un indicador de enfoque agrupado para el selector de dispositivos. El esquema incluye los controles **Seleccionar dispositivo** y **Rotar dispositivo** relacionados como parte del comportamiento deseado de la barra de herramientas. (SITES-25283)
+* La barra de herramientas Editar diseño utiliza un indicador de enfoque agrupado para el selector de dispositivos. El esquema incluye los controles **Dispositivo Select** y **Rotar dispositivo** relacionados como parte del comportamiento deseado de la barra de herramientas. (SITES-25283)
 * La barra de herramientas Editar diseño ya no trunca la etiqueta **iPhone 8 Plus** cuando los usuarios seleccionan otro dispositivo. El nombre completo del dispositivo permanece visible en todos los estados de los botones. (SITES-25284)
 * La regla Editar diseño ahora proporciona contexto de medición a los lectores de pantalla. Los usuarios escuchan una etiqueta descriptiva y el formato de medición en lugar de una serie de números inexplicable. (SITES-25287)
 * La barra de herramientas Editar diseño ahora resalta el botón **Escritorio** cuando la vista de escritorio está activa. El indicador visual deja clara la selección del dispositivo actual. (SITES-25290)
@@ -135,7 +135,7 @@ Para obtener la lista completa, consulte [Problemas corregidos en 6.5 LTS, Servi
 * Los títulos de los componentes ahora permanecen visibles cuando los usuarios aumentan el espaciado del texto. Los títulos largos se ajustan en lugar de truncar o superponer el contenido cercano. (SITES-25219)
 * El botón **Editar** del carril lateral de Assets ahora indica que se abre una nueva pestaña del explorador. Las señales visuales y de lector de pantalla preparan a los usuarios antes de la navegación. (SITES-25220)
 * El modo de anotación ahora coloca el foco del teclado en la barra de herramientas de anotaciones cuando se abre la barra de herramientas. Los usuarios de teclado y lector de pantalla pueden desplazarse por los controles en una secuencia lógica sin tener que retroceder desde el botón **Cerrar**. (SITES-24996)
-* Los botones de selección de los campos Ruta y Etiquetas ya no utilizan iconos de casilla de verificación. El icono actualizado muestra que el control abre un cuadro de diálogo de selección en lugar de cambiar un estado activado. (SITES-25210)
+* Los botones de Select para los campos Ruta y Etiquetas ya no utilizan iconos de casilla de verificación. El icono actualizado muestra que el control abre un cuadro de diálogo de selección en lugar de cambiar un estado activado. (SITES-25210)
 * El campo Filtro del panel Componentes del raíl lateral ahora tiene una etiqueta accesible válida. Los lectores de pantalla anuncian el propósito del campo en lugar de depender de un icono o texto de marcador de posición. (SITES-25212)
 * El carril lateral de Assets ahora oculta miniaturas decorativas de los lectores de pantalla. Los usuarios ya no escuchan el nombre del recurso dos veces cuando navegan por la cuadrícula del recurso. (SITES-25213)
 * Los botones de acordeón del carril Filtros ahora muestran los indicadores de enfoque con suficiente contraste. Los usuarios del teclado pueden rastrear el enfoque mientras navegan por las categorías de filtros. (SITES-24986)
@@ -150,14 +150,14 @@ Para obtener la lista completa, consulte [Problemas corregidos en 6.5 LTS, Servi
 * El texto del botón Eliminar ahora proporciona suficiente contraste con su fondo rojo. Los usuarios pueden identificar la acción con mayor facilidad antes de confirmar la eliminación. (SITES-24772)
 * Las tarjetas de lienzo ya no exponen vínculos de imagen y encabezado independientes que llevan al mismo destino. Un solo vínculo reduce las interrupciones duplicadas del teclado y los anuncios repetidos del lector de pantalla. (SITES-24947)
 * La vista de lista ahora muestra el botón de movimiento manual con mayor prominencia visual. El tamaño, el peso y el contraste del icono actualizados facilitan la localización y el uso del control. (SITES-24951)
-* Los botones de encabezado ahora proporcionan nombres accesibles concisos: Buscar, Aplicaciones, Ayuda, Bandeja de entrada y Usuario. Los lectores de pantalla ya no anuncian términos redundantes como &quot;en los que se puede hacer clic&quot; o &quot;gráfico&quot; durante la navegación mediante el teclado. (SITES-24715)
+* Los botones de encabezado ahora proporcionan nombres accesibles concisos: Buscar, Aplicaciones, Ayuda, Bandeja de entrada y Cuenta. Los lectores de pantalla ya no anuncian términos redundantes como &quot;en los que se puede hacer clic&quot; o &quot;gráfico&quot; durante la navegación mediante el teclado. (SITES-24715)
 * Los vínculos en la navegación de la aplicación ahora muestran un énfasis visual más fuerte. El aumento del tamaño y el peso del texto mejora la legibilidad para los usuarios con poca visión o diferencias de visión de color. (SITES-24723)
 * Los vínculos de la bandeja de entrada ahora utilizan marcado de lista semántica. Los lectores de pantalla pueden identificar los vínculos como un grupo relacionado, anunciar el recuento de elementos y ofrecer una navegación más eficaz. (SITES-24730)
 * Los controles de información del objeto del cuadro de diálogo Preferencias de usuario ahora exponen nombres descriptivos accesibles. Los lectores de pantalla anuncian el propósito de cada control en lugar de decir &quot;en blanco&quot; antes de leer el contenido de la información sobre herramientas. (SITES-24732)
 * Cada punto de referencia del carril del filtro ahora incluye una etiqueta accesible única. Los lectores de pantalla pueden distinguir el carril del filtro de otras regiones de la página e identificarlo durante la navegación. (SITES-24686)
 * Los cuadros de diálogo del editor ahora separan los botones Ayuda y Alternar a pantalla completa del elemento de encabezado. Los lectores de pantalla identifican estos controles interactivos con precisión y ya no los anuncian como encabezados. (SITES-24696)
 * El botón Informe CSV ahora advierte a los usuarios antes de abrir una nueva pestaña del explorador. Su etiqueta accesible comunica el comportamiento a los usuarios del lector de pantalla y del teclado antes de la activación. (SITES-24704)
-* El carril de filtro ahora carga etiquetas para Búsquedas guardadas y Seleccionar directorio de búsqueda de forma coherente. El botón Filters ya no inserta elementos de etiqueta durante las interacciones de enfoque, teclado o ratón. (SITES-24706)
+* El carril de filtro ahora carga etiquetas para Búsquedas guardadas y el Directorio de búsqueda de Select de forma coherente. El botón Filters ya no inserta elementos de etiqueta durante las interacciones de enfoque, teclado o ratón. (SITES-24706)
 * Los botones Cerrar y Quitar ubicación ahora proporcionan destinos táctiles más grandes. Los usuarios pueden activar cualquiera de los controles de forma más fiable sin seleccionar elementos adyacentes. (SITES-24530)
 * El botón Eliminar ubicación y su indicador de enfoque ahora cumplen los requisitos mínimos de contraste. Un contraste más fuerte ayuda a los usuarios a identificar el control y rastrear el enfoque del teclado. (SITES-24531)
 * Los iFrames del editor ahora incluyen títulos descriptivos en el lienzo, los raíles laterales, los cuadros de diálogo de componentes y la vista previa del diseño. Los lectores de pantalla pueden identificar cada fotograma cuando el enfoque entra en él. (SITES-24650)
@@ -552,8 +552,8 @@ Consulte también [Actualizar la versión de AEM Uber Jar](/help/sites-deploying
 
 Se aplica a: clientes de AEM 6.5 LTS (On-Premise) que instalan el Service Pack 3 (SP3). SP3 se entrega como un JAR de inicio rápido.
 
-**Por qué es importante esta práctica de actualización**
-SP2 for AEM 6.5 LTS se envía como un archivo JAR de inicio rápido en lugar de como un archivo ZIP para instalarlo a través del administrador de paquetes. Los clientes On-Premise actualizan reemplazando el JAR de Quickstart, extrayéndolo y reiniciándolo. Este método es coherente con el procedimiento de actualización estándar de Adobe.
+**Importancia de esta práctica de actualización**
+SP2 for AEM 6.5 LTS se envía como un archivo JAR de inicio rápido en lugar de como un archivo ZIP para instalarlo a través del administrador de paquetes. Los clientes On-Premise actualizan reemplazando el JAR de Quickstart, desempaquetándolo y reiniciándolo. Este método es coherente con el procedimiento de actualización estándar de Adobe.
 
 
 **Flujo de actualización recomendado (autor o publicación)**
