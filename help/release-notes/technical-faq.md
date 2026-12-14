@@ -21,10 +21,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: 15c96637807ac180453fa042168f375f4077a143
 workflow-type: tm+mt
 source-wordcount: '392'
-ht-degree: 59%
+ht-degree: 56%
 ---
 # Preguntas técnicas frecuentes sobre AEM 6.5 LTS {#technical-faq}
 
@@ -42,7 +42,7 @@ Para obtener documentación detallada sobre el marco de trabajo Felix Health Che
 
 ### Compatibilidad con AEM Groovy Console
 
-La versión de la consola Groovy de AEM que se estaba usando en AEM 6.5 podría no funcionar en AEM 6.5 LTS debido a la falta de dependencias de guayaba. La versión recién admitida de la consola Groovy de AEM es [19.0.8](https://github.com/orbinson/aem-groovy-console/releases/download/19.0.8/aem-groovy-console-all-19.0.8.zip).
+La versión de la consola Groovy de AEM que se estaba usando en AEM 6.5 no funciona en AEM 6.5 LTS debido a la falta de dependencias de guayaba. La versión recién admitida de la consola Groovy de AEM es [19.0.8](https://github.com/orbinson/aem-groovy-console/releases/download/19.0.8/aem-groovy-console-all-19.0.8.zip).
 
 #### Se requiere una configuración adicional para la consola de AEM Groovy
 
@@ -56,7 +56,7 @@ Si utiliza la consola Groovy de AEM, debe agregar explícitamente la siguiente c
 
 Sí, AEM 6.5 LTS admite la sincronización de usuarios. No hay cambios en la funcionalidad de sincronización de usuarios entre AEM 6.5 y 6.5 LTS.
 
-### Uber JAR en Maven Central parece estar dañado, ¿cuál es el problema?
+### El JAR de Uber en Maven Central parece estar corrupto — ¿cuál es el problema?
 
 Verifique que está utilizando Uber JAR con el clasificador `apis`. Tenga en cuenta que la estructura de empaquetado de Uber JAR ha cambiado en AEM 6.5 LTS. Para obtener más información, consulte [Actualizar la versión de AEM Uber Jar](/help/sites-deploying/upgrading-code-and-customizations.md#update-the-aem-uber-jar-version).
 
@@ -64,7 +64,7 @@ Verifique que está utilizando Uber JAR con el clasificador `apis`. Tenga en cue
 
 No. AEM 6.5 LTS no admite artefactos de Sling migrados a los espacios de nombres del paquete `jakarta.*`. Use los equivalentes de `javax.*` en su código y dependencias; por ejemplo, `javax.annotation.PostConstruct` en lugar de `jakarta.annotation.PostConstruct` en los modelos Sling. La implementación de modelos Sling en AEM 6.5 LTS solo reconoce las anotaciones `javax.*`, por lo que las anotaciones `jakarta.*` se omiten silenciosamente durante la inicialización.
 
-Para obtener más información, consulte el artículo de la base de conocimiento [Los modelos Sling con `jakarta.annotation.PostConstruct` producen un error en AEM 6.5 LTS](https://experienceleague.adobe.com/es/docs/experience-cloud-kcs/kbarticles/ka-30339).
+Para obtener más información, consulte el artículo de la base de conocimiento [Los modelos Sling con `jakarta.annotation.PostConstruct` producen un error en AEM 6.5 LTS](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-30339).
 
 ## Obtención de ayuda adicional
 
