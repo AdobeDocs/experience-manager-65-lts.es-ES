@@ -24,9 +24,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: 8f38dabfdc3c644afe8d445d9179addb557d3595
 workflow-type: tm+mt
-source-wordcount: '666'
+source-wordcount: '663'
 ht-degree: 0%
 ---
 # Accesibilidad en [!DNL Dynamic Media] {#working-with-three-d-assets-dm}
@@ -64,7 +64,7 @@ La inversión del enfoque sigue la ubicación natural del elemento de la interfa
 
 ## Compatibilidad con accesibilidad de teclado en [!DNL Dynamic Media] visores {#keyboard-accessibility-for-dm-viewers}
 
-Todos los componentes listos para usar de [!DNL Dynamic Media] visores admiten la accesibilidad del teclado para sus clientes.
+Todos los componentes de visores estándar de [!DNL Dynamic Media] admiten la accesibilidad del teclado para sus clientes.
 
 Consulte [Navegación y accesibilidad por teclado](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/library/c-keyboard-accessibility.html?lang=es) en la Guía de referencia de visores de Dynamic Media.
 

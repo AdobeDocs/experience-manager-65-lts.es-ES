@@ -19,10 +19,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: 9726b407559b16ed5babb52a385423a8037e773e
 workflow-type: tm+mt
-source-wordcount: '226'
-ht-degree: 26%
+source-wordcount: '227'
+ht-degree: 17%
 ---
 # Flujo de actividad en la cronología {#activity-stream-in-timeline}
 
@@ -39,7 +39,7 @@ Las siguientes operaciones se registran en el flujo de actividad:
 * Rechazar
 * Mover
 
-Los registros de actividad que se mostrarán en la cronología se recuperan de la ubicación `/var/audit/com.day.cq.dam/content/dam` en CRX, donde se almacenan los archivos de registro. Además, la actividad de la cronología se registra cuando se cargan nuevos recursos o cuando se modifican y se registran los recursos existentes en [!DNL Experience Manager] mediante [Adobe Asset Link](https://helpx.adobe.com/enterprise/admin-guide.html/enterprise/using/manage-assets-using-adobe-asset-link.ug.html) o [Experience Manager desktop app](https://experienceleague.adobe.com/es/docs/experience-manager-desktop-app/using/release-notes).
+Los registros de actividad que se mostrarán en la cronología se recuperarán de la ubicación `/var/audit/com.day.cq.dam/content/dam` en Adobe CRX donde se almacenan los archivos de registro. Además, la actividad de la cronología se registra cuando se cargan nuevos recursos o cuando se modifican y se registran los recursos existentes en [!DNL Experience Manager] mediante [Adobe Asset Link](https://helpx.adobe.com/enterprise/admin-guide.html/enterprise/using/manage-assets-using-adobe-asset-link.ug.html) o [Experience Manager desktop app](https://experienceleague.adobe.com/es/docs/experience-manager-desktop-app/using/release-notes).
 
 >[!NOTE]
 >
