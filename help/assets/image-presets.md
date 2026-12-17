@@ -25,14 +25,14 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: d74a0ca06e91959f1df22afe233214d51dd18eb0
 workflow-type: tm+mt
-source-wordcount: '346'
+source-wordcount: '336'
 ht-degree: 4%
 ---
 # Aplicar ajustes preestablecidos de imagen de Dynamic Media {#applying-image-presets}
 
-Los ajustes preestablecidos de imagen permiten que los recursos entreguen dinámicamente imágenes en diferentes tamaños, en diferentes formatos o con otras propiedades de imagen que se generan dinámicamente. Puede elegir un ajuste preestablecido al exportar imágenes. El ajuste preestablecido redistribuye las imágenes según las especificaciones especificadas por el administrador.
+Los ajustes preestablecidos de imagen permiten que los recursos entreguen imágenes dinámicamente en diferentes tamaños, formatos o con otras propiedades de imagen generadas dinámicamente. Puede elegir un ajuste preestablecido al exportar imágenes. El ajuste preestablecido redistribuye las imágenes según las especificaciones establecidas por el administrador.
 
 Además, puede elegir un ajuste preestablecido de imagen que sea interactivo (designado por el botón **[!UICONTROL RESS]** después de seleccionarlo).
 
@@ -40,7 +40,7 @@ En esta sección se describe cómo utilizar los ajustes preestablecidos de image
 
 >[!NOTE]
 >
->Las imágenes inteligentes funcionan con los ajustes preestablecidos de imagen existentes y utilizan inteligencia en el último milisegundo de entrega para reducir aún más el tamaño del archivo de imagen en función de la velocidad de conexión del explorador o de la red. Consulte [Imágenes inteligentes](imaging-faq.md) para obtener más información.
+>Las imágenes inteligentes funcionan con los ajustes preestablecidos de imagen existentes y utilizan inteligencia durante la entrega para reducir aún más el tamaño del archivo de imagen en función de la velocidad de conexión del explorador o de la red. Consulte [Imágenes inteligentes](imaging-faq.md) para obtener más información.
 
 Puede aplicar un ajuste preestablecido de imagen a una imagen cada vez que la previsualice.
 
@@ -62,7 +62,7 @@ Puede aplicar un ajuste preestablecido de imagen a una imagen cada vez que la pr
 
 1. Realice una de las siguientes acciones:
 
-   * Seleccione una representación dinámica para poder previsualizar el ajuste preestablecido de imagen.
+   * Select utiliza una representación dinámica para previsualizar el ajuste preestablecido de imagen.
    * Para mostrar la ventana emergente, selecciona **[!UICONTROL URL]**, **[!UICONTROL Incrustar]** o **[!UICONTROL RESS]**.
 
    >[!NOTE]
