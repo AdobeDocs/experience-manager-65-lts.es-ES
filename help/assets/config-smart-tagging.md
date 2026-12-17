@@ -21,14 +21,14 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: a3bdd3b19b52aa53927e40d5211de434f3cb970b
 workflow-type: tm+mt
-source-wordcount: '1992'
-ht-degree: 20%
+source-wordcount: '1978'
+ht-degree: 19%
 ---
 # Preparar [!DNL Assets] para el etiquetado inteligente {#configure-asset-tagging-using-the-smart-content-service}
 
-Antes de empezar a etiquetar recursos usando Smart Content Services, integre [!DNL Experience Manager Assets] con Adobe Developer Console para usar el servicio inteligente de [!DNL Adobe AI]. Una vez configurado, entrene el servicio con algunas imágenes y una etiqueta.
+Para poder empezar a etiquetar recursos con Smart Content Services, integre [!DNL Experience Manager Assets] con Adobe Developer Console para usar el servicio inteligente de [!DNL Adobe AI]. Una vez configurado, entrene el servicio con algunas imágenes y una etiqueta.
 Antes de usar el servicio de contenido inteligente, asegúrese de lo siguiente:
 
 * [Integrar con Adobe Developer Console](#integrate-adobe-io).
@@ -37,7 +37,7 @@ Antes de usar el servicio de contenido inteligente, asegúrese de lo siguiente:
 
 >[!IMPORTANT]
 >
->Consulte [preparar Assets para el etiquetado inteligente](https://experienceleague.adobe.com/es/docs/experience-manager-65/content/assets/administer/config-smart-tagging) para la configuración de etiquetas inteligentes en AEM 6.5.
+>Para la configuración de las etiquetas inteligentes en AEM 6.5, consulte [preparar Assets para el etiquetado inteligente](https://experienceleague.adobe.com/es/docs/experience-manager-65/content/assets/administer/config-smart-tagging).
 
 **Nuevos usuarios**
 
@@ -45,7 +45,7 @@ Smart Content Services ya no está disponible para los nuevos usuarios locales d
 
 **Usuarios existentes**
 
-Los usuarios locales existentes, que ya tienen esta capacidad habilitada, pueden seguir utilizando Smart Content Services.
+Los usuarios locales existentes que ya tienen esta capacidad habilitada pueden seguir utilizando Smart Content Services.
 
 ## Integración con Adobe Developer Console {#integrate-adobe-io}
 
@@ -65,13 +65,13 @@ Para configurar el servicio de contenido inteligente, siga estos pasos de nivel 
 
 Para usar las API del servicio de contenido inteligente, cree una integración en Adobe Developer Console para obtener [!UICONTROL clave de API] (generada en el campo [!UICONTROL ID de cliente] de la integración de Adobe Developer Console), [!UICONTROL ID de organización] y [!UICONTROL SECRETO DE CLIENTE] para la [!UICONTROL configuración del servicio de etiquetado inteligente de Assets] de la configuración en la nube en [!DNL Experience Manager].
 
-1. Acceda a [https://developer.adobe.com](https://developer.adobe.com/) en un explorador. Seleccione la cuenta adecuada y compruebe que la función de organización asociada sea **administrador** del sistema.
+1. Acceda a [https://developer.adobe.com](https://developer.adobe.com/) en un explorador. Select la cuenta adecuada y compruebe que la función de organización asociada sea **administrador** del sistema.
 
 1. Cree un proyecto con el nombre que desee. Haga clic en **[!UICONTROL Añadir API]**.
 
 1. En la página **[!UICONTROL Añadir una API]** , seleccione **[!UICONTROL Experience Cloud]** y **[!UICONTROL Contenido inteligente]**. Haga clic en **[!UICONTROL Siguiente]**.
 
-1. Seleccione **[!UICONTROL OAuth Server-to-Server]**. Haga clic en **[!UICONTROL Siguiente]**.
+1. Servidor a servidor **[!UICONTROL OAuth de Select]**. Haga clic en **[!UICONTROL Siguiente]**.
 Para obtener más información sobre cómo realizar esta configuración, consulte la documentación de Developer Console, según sus necesidades:
 
    * Información general:
@@ -84,9 +84,9 @@ Para obtener más información sobre cómo realizar esta configuración, consult
      * [Migración de la credencial de cuenta de servicio (JWT) a la credencial de servidor a servidor OAuth](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/migration)
 
 
-1. En la página **[!UICONTROL Seleccionar perfiles de producto]**, seleccione **[!UICONTROL Servicios de contenido inteligente]**. Haga clic en **[!UICONTROL Guardar API configurada]**.
+1. En la página **[!UICONTROL Perfiles de producto de Select]**, seleccione **[!UICONTROL Servicios de contenido inteligente]**. Haga clic en **[!UICONTROL Guardar API configurada]**.
 
-   La página muestra más información sobre la configuración. Mantenga esta página abierta para copiar y agregar estos valores en [!UICONTROL Configuración del servicio de etiquetado inteligente de Assets] de la configuración de la nube en [!DNL Experience Manager] para configurar las etiquetas inteligentes.
+   La página muestra más información sobre la configuración. Mantenga esta página abierta para copiar y agregar estos valores a la configuración de nube [!UICONTROL Configuración del servicio de etiquetado inteligente de Assets] en [!DNL Experience Manager] para configurar las etiquetas inteligentes.
 
    ![Credencial de OAuth en Developer Console](assets/ims-configuration-developer-console.png)
 
@@ -112,7 +112,7 @@ Debe crear la configuración de cuenta técnica de IMS siguiendo los pasos a con
    | Ámbito | Se proporcionará a través de [Adobe Developer console](https://developer.adobe.com/console/). |
    | ID de organización | Se proporcionará a través de [Adobe Developer console](https://developer.adobe.com/console/). |
 
-1. Seleccione la configuración que ha creado y haga clic en **[!UICONTROL Comprobar estado]**.
+1. Select la configuración que creó y haga clic en **[!UICONTROL Comprobar estado]**.
 
 1. Confirme el cuadro de diálogo Comprobar estado y haga clic en Cerrar cuando la configuración esté en buen estado.
 
@@ -173,7 +173,7 @@ Los resultados de validación se muestran en el mismo cuadro de diálogo.
 
    ![Añada el paso del recurso de etiquetas inteligentes después del paso de miniaturas de proceso en el flujo de trabajo de recursos de actualización de DAM](assets/smart-tag-in-dam-update-asset-workflow.png)
 
-1. Abra las propiedades del paso para modificar los detalles. En **[!UICONTROL Configuración avanzada]**, compruebe que la opción **[!UICONTROL Avance del controlador]** está seleccionada.
+1. Para modificar los detalles, abra las propiedades del paso. En **[!UICONTROL Configuración avanzada]**, compruebe que la opción **[!UICONTROL Avance del controlador]** está seleccionada.
 
    ![Configurar el flujo de trabajo de recursos de actualización DAM y agregar el paso de etiquetas inteligentes](assets/smart-tag-step-properties-workflow1.png)
 
@@ -189,9 +189,9 @@ Los resultados de validación se muestran en el mismo cuadro de diálogo.
 
 ## Formación del servicio de contenido inteligente {#training-the-smart-content-service}
 
-Para que el servicio de contenido inteligente reconozca su taxonomía empresarial, ejecútela en un conjunto de recursos que ya incluyan etiquetas relevantes para su negocio. Para etiquetar de forma eficaz las imágenes de marca, el servicio de contenido inteligente requiere que las imágenes de formación se ajusten a determinadas directrices. Después de la formación, el servicio puede aplicar la misma taxonomía a un conjunto similar de recursos.
+Para que el servicio de contenido inteligente reconozca su taxonomía empresarial, ejecútela en un conjunto de recursos que ya incluyan etiquetas relevantes para su negocio. Para etiquetar las imágenes de marca de forma eficaz, el servicio de contenido inteligente requiere que las imágenes de formación se ajusten a determinadas directrices. Después de la formación, el servicio puede aplicar la misma taxonomía a un conjunto similar de recursos.
 
-Puede entrenar el servicio varias veces para mejorar su capacidad de aplicar etiquetas relevantes. Después de cada ciclo de formación, ejecute un flujo de trabajo de etiquetado y compruebe si los recursos están etiquetados correctamente.
+Para mejorar su capacidad de aplicar etiquetas relevantes, puede entrenar al servicio varias veces. Después de cada ciclo de formación, ejecute un flujo de trabajo de etiquetado y compruebe si los recursos están etiquetados correctamente.
 
 Puede entrenar el Servicio de contenido inteligente periódicamente o según sea necesario.
 
@@ -201,17 +201,17 @@ Puede entrenar el Servicio de contenido inteligente periódicamente o según sea
 
 ### Directrices para la formación {#guidelines-for-training}
 
-Para obtener los mejores resultados, las imágenes del conjunto de formación se ajustan a las siguientes directrices:
+Para obtener los mejores resultados, las imágenes del conjunto de formación deben cumplir las siguientes directrices:
 
 **Cantidad y tamaño:** Mínimo de 30 imágenes por etiqueta. Mínimo de 500 píxeles en el lado más largo.
 
 **Coherencia**: las imágenes utilizadas para una etiqueta específica son visualmente similares.
 
-Por ejemplo, no es aconsejable etiquetar todas estas imágenes como `my-party` (para aprendizaje) porque no son visualmente similares.
+Por ejemplo, no se recomienda etiquetar todas estas imágenes como `my-gathering` (para aprendizaje) porque no son visualmente coherentes.
 
 ![Imágenes ilustrativas para ejemplificar las directrices de formación](/help/assets/assets/do-not-localize/coherence.png)
 
-**Cobertura**: Use suficiente variedad en las imágenes del curso de formación. La idea es ofrecer algunos ejemplos, pero razonablemente diversos, para que Experience Manager aprenda a centrarse en lo correcto. Si aplica la misma etiqueta a imágenes visualmente distintas, incluya al menos cinco ejemplos de cada tipo.
+**Cobertura**: Use suficiente variedad en las imágenes de aprendizaje. El objetivo es proporcionar algunos ejemplos, pero razonablemente diversos, para que Experience Manager aprenda a identificar las funciones relevantes. Si aplica la misma etiqueta a imágenes visualmente distintas, incluya al menos cinco ejemplos de cada tipo.
 
 Por ejemplo, para la etiqueta *model-down-pose*, incluya más imágenes de aprendizaje similares a la imagen resaltada a continuación para que el servicio identifique las imágenes similares con mayor precisión durante el etiquetado.
 
@@ -229,7 +229,7 @@ Por ejemplo, para la etiqueta *casual-shoe*, la segunda imagen no es una buena c
 
 >[!NOTE]
 >
->La capacidad del servicio de contenido inteligente para aprender sobre sus etiquetas y aplicarlas a otras imágenes depende de la calidad de las imágenes que utilice para la formación. Para obtener los mejores resultados, Adobe recomienda utilizar imágenes visualmente similares para entrenar el servicio para cada etiqueta.
+>La capacidad del servicio de contenido inteligente para aprender sobre sus etiquetas y aplicarlas a otras imágenes depende de la calidad de las imágenes de formación. Para obtener los mejores resultados, Adobe recomienda utilizar imágenes visualmente similares para entrenar el servicio para cada etiqueta.
 
 ### Formación periódica {#periodic-training}
 
@@ -237,7 +237,7 @@ Puede habilitar el Servicio de contenido inteligente para que se imparta formaci
 
 ![enable_smart_tags](assets/enable_smart_tags.png)
 
-Una vez seleccionada esta opción para una carpeta, [!DNL Experience Manager] ejecuta un flujo de trabajo de formación automáticamente para entrenar el servicio de contenido inteligente en los recursos de la carpeta y sus etiquetas. De forma predeterminada, el flujo de trabajo de formación se ejecuta semanalmente a las 12:30 los sábados.
+Para entrenar el servicio de contenido inteligente en los recursos de la carpeta y sus etiquetas, [!DNL Experience Manager] ejecuta un flujo de trabajo de formación automáticamente una vez seleccionada esta opción para una carpeta. De forma predeterminada, el flujo de trabajo de formación se ejecuta semanalmente a las 12:30 los sábados.
 
 ### Formación a la carta {#on-demand-training}
 
@@ -258,14 +258,16 @@ Puede entrenar el servicio de contenido inteligente siempre que sea necesario de
 
 Para comprobar si el servicio de contenido inteligente ha recibido formación sobre las etiquetas del conjunto de recursos de formación, consulte el informe de flujo de trabajo de formación desde la consola Informes.
 
+**Para ver informes de formación:**
+
 1. En la interfaz de [!DNL Experience Manager], vaya a **[!UICONTROL Herramientas]** > **[!UICONTROL Assets]** > **[!UICONTROL Informes]**.
 1. En la página **[!UICONTROL Informes de recursos]**, haga clic en **[!UICONTROL Crear]**.
-1. Seleccione el informe **[!UICONTROL Formación sobre etiquetas inteligentes]** y, a continuación, haga clic en **[!UICONTROL Siguiente]** en la barra de herramientas.
+1. Select el informe **[!UICONTROL Formación sobre etiquetas inteligentes]** y, a continuación, haga clic en **[!UICONTROL Siguiente]** en la barra de herramientas.
 1. Especifique un título y una descripción para el informe. En **[!UICONTROL Programar informe]**, deje seleccionada la opción **[!UICONTROL Ahora]**. Si desea programar el informe para más adelante, seleccione **[!UICONTROL Más adelante]** e indique una fecha y una hora. A continuación, haga clic en **[!UICONTROL Crear]** en la barra de herramientas.
 1. En la página **[!UICONTROL Informes de recursos]**, seleccione el informe que ha generado. Para ver el informe, haz clic en **[!UICONTROL Ver]** en la barra de herramientas.
 1. Revise los detalles del informe.
 
-   El informe muestra el estado de la formación de las etiquetas que ha entrenado. El color verde de la columna **[!UICONTROL Estado de formación]** indica que el servicio de contenido inteligente ha recibido formación para la etiqueta. El color amarillo indica que el servicio no está completamente entrenado para una etiqueta en particular. En este caso, agregue más imágenes con la etiqueta en concreto y ejecute el flujo de trabajo de formación para que el servicio se imparta completamente en la etiqueta.
+   El informe muestra el estado de la formación de las etiquetas que ha entrenado. El color verde de la columna **[!UICONTROL Estado de formación]** indica que el servicio de contenido inteligente ha recibido formación para la etiqueta. El amarillo indica que el servicio no está entrenado para una etiqueta en particular. Añada más imágenes con la etiqueta y ejecute el flujo de trabajo de formación para entrenar el servicio en la etiqueta.
 
    Si no ve las etiquetas en este informe, ejecute de nuevo el flujo de trabajo de formación para estas etiquetas.
 
@@ -277,7 +279,7 @@ Para comprobar si el servicio de contenido inteligente ha recibido formación so
 
   * Incapacidad para reconocer diferencias sutiles en las imágenes. Por ejemplo, camisetas ajustadas delgadas versus regulares.
   * Incapacidad para identificar etiquetas en función de patrones o partes diminutos de una imagen. Por ejemplo, logotipos en camisetas.
-  * El etiquetado es compatible con las configuraciones regionales que admiten [!DNL Experience Manager].
+  * El etiquetado es compatible con las configuraciones regionales que admite [!DNL Experience Manager].
 
 * Para buscar recursos con etiquetas inteligentes (regulares o mejoradas), use el Omnisearch [!DNL Assets] (búsqueda de texto completo). No hay ningún predicado de búsqueda independiente para las etiquetas inteligentes.
 
@@ -285,4 +287,4 @@ Para comprobar si el servicio de contenido inteligente ha recibido formación so
 >
 >* [Información general y cómo entrenar etiquetas inteligentes](enhanced-smart-tags.md)
 >* [Solución de problemas de etiquetas inteligentes para credenciales de OAuth](config-oauth.md)
->* [Tutorial de vídeo sobre etiquetas inteligentes](https://experienceleague.adobe.com/docs/experience-manager-learn/assets/metadata/image-smart-tags.html?lang=es)
+>* [Tutorial de vídeo sobre etiquetas inteligentes](https://experienceleague.adobe.com/docs/experience-manager-learn/assets/metadata/image-smart-tags.html)

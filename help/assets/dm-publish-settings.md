@@ -2,6 +2,7 @@
 title: Configuración del programa de instalación de publicación de Dynamic Media para el servidor de imágenes
 description: Obtenga información sobre cómo configurar el programa de instalación de publicación de Dynamic Media para el servidor de imágenes para poder publicar recursos. También puede probar los recursos antes de hacerlos públicos.
 feature: Image Profiles
+contentOwner: Rick Brough
 role: User, Admin
 mini-toc-levels: 4
 solution: Experience Manager, Experience Manager Assets
@@ -22,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: 8f60367d2f7650f348733cf31f25add7e39a6362
 workflow-type: tm+mt
-source-wordcount: '3748'
+source-wordcount: '3727'
 ht-degree: 0%
 ---
 # Configuración del programa de instalación de publicación de Dynamic Media para el servidor de imágenes
@@ -32,18 +33,18 @@ ht-degree: 0%
 Las opciones de configuración de publicación de Dynamic Media solo están disponibles si se cumplen los siguientes criterios:
 
 * Está ejecutando Dynamic Media en modo Scene7. Consulte [Habilitar Dynamic Media en modo Scene7](/help/assets/config-dms7.md#enabling-dynamic-media-in-scene-mode).
-* Tiene una *configuración de Dynamic Media* **[!UICONTROL existente]** (en **[!UICONTROL Cloud Services]**) en Adobe Experience Manager. Consulte [Crear una configuración de Dynamic Media en Cloud Services](/help/assets/config-dms7.md#configuring-dynamic-media-cloud-services).
-* Es administrador del sistema de Experience Manager con privilegios de administrador.
+* Tiene una *configuración de Dynamic Media* **[!UICONTROL existente]** en **[!UICONTROL Cloud Services]** para Adobe Experience Manager. Consulte [Crear una configuración de Dynamic Media en Cloud Services](/help/assets/config-dms7.md#configuring-dynamic-media-cloud-services).
+* Es administrador del sistema de Experience Manager con privilegios administrativos.
 
-Los desarrolladores y programadores de sitios web con experiencia tienen la intención de utilizar la Configuración de publicación de Dynamic Media. Adobe Dynamic Media recomienda que los usuarios que cambien la configuración de publicación estén familiarizados con Adobe Dynamic Media, las normas y convenciones de protocolo HTTP y la tecnología básica de creación de imágenes.
+Los desarrolladores de sitios web y los profesionales de la programación están pensados para utilizar la Configuración de publicación de Dynamic Media. Adobe Dynamic Media recomienda que los usuarios que cambien la configuración de publicación estén familiarizados con Adobe Dynamic Media, las normas y convenciones de protocolo HTTP y la tecnología básica de creación de imágenes.
 
 La página Configuración de publicación de Dynamic Media establece la configuración predeterminada que determina cómo se envían los recursos desde los servidores de Dynamic Media de Adobe a los sitios web o las aplicaciones. Si no se especifica ninguna configuración, el servidor de Adobe Dynamic Media envía un recurso según una configuración predeterminada que se configuró en la página Configuración de publicación de Dynamic Media.
 
-Consulte también [Opcional: configuración de Dynamic Media: configuración del modo Scene7](/help/assets/config-dms7.md#optional-setup-and-configuration-of-dynamic-media-scene7-mode-settings) para ver más tareas de configuración opcionales.
+Consulte también [Opcional - Configuración de Dynamic Media - Configuración del modo Scene7](/help/assets/config-dms7.md#optional-setup-and-configuration-of-dynamic-media-scene7-mode-settings) para ver tareas de configuración adicionales.
 
 >[!NOTE]
 >
->¿Desea actualizar de Dynamic Media Classic a Dynamic Media en Adobe Experience Manager? La página [Configuración general](/help/assets/dm-general-settings.md) y la página Configuración de publicación de Dynamic Media se rellenan previamente con los valores tomados de su cuenta de Dynamic Media Classic. Las excepciones son todos los valores enumerados en el área **[!UICONTROL Opciones de carga predeterminadas]** de la página Configuración general. Estos valores ya están en Experience Manager. Como tal, cualquier cambio que realice en **[!UICONTROL Opciones de carga predeterminadas]** en cualquiera de las cinco pestañas, a través de la interfaz de usuario de Experience Manager, se reflejará en Dynamic Media, no en Dynamic Media Classic. El resto de la configuración y los valores de la página [Configuración general](/help/assets/dm-general-settings.md) y la página Configuración de publicación se mantienen entre Dynamic Media Classic y Dynamic Media en Experience Manager.
+>¿Desea actualizar de Dynamic Media Classic a Dynamic Media en Adobe Experience Manager? La página [Configuración general](/help/assets/dm-general-settings.md) y la página Configuración de publicación de Dynamic Media se rellenan previamente con los valores tomados de su cuenta de Dynamic Media Classic. Las excepciones son todos los valores enumerados en el área **[!UICONTROL Opciones de carga predeterminadas]** de la página Configuración general. Estos valores ya están en Experience Manager. Los cambios que realice en **[!UICONTROL Opciones de carga predeterminadas]** en las cinco fichas de Experience Manager se reflejarán en Dynamic Media, no en Dynamic Media Classic. El resto de la configuración y los valores de la página [Configuración general](/help/assets/dm-general-settings.md) y la página Configuración de publicación se mantienen entre Dynamic Media Classic y Dynamic Media en Experience Manager.
 
 **Para configurar el servidor de imágenes de instalación de publicación de Dynamic Media:**
 
@@ -157,7 +158,7 @@ Consulte también el parámetro [IccRenderIntent](https://experienceleague.adobe
 
 ## Pruebe los recursos antes de hacerlos públicos {#test-assets-before-making-public}
 
-Las pruebas seguras le ayudan a definir un entorno de prueba seguro y a crear una solución sólida de empresa a empresa, basada en un conjunto configurable de direcciones IP e intervalos. Esta funcionalidad le permite hacer coincidir las implementaciones de Dynamic Media de Adobe con la arquitectura del sistema empresarial y de administración de contenido.
+Las pruebas seguras le ayudan a definir un entorno de prueba seguro y a crear una solución estable de empresa a empresa basada en un conjunto configurable de direcciones IP e intervalos. Esta funcionalidad le permite hacer coincidir las implementaciones de Dynamic Media de Adobe con la arquitectura del sistema empresarial y de administración de contenido.
 
 Con Pruebas seguras, puede obtener una vista previa de la versión de ensayo del sitio web con contenido sin publicar.
 
@@ -165,7 +166,7 @@ Si lo desea, cree un entorno de ensayo en lugar de publicar los recursos por los
 
 * Previsualizar sitios web antes del lanzamiento público (sitio web de ensayo).
 * Proporcione recursos que requieran acceso restringido, como catálogos electrónicos que muestran precios en una aplicación web B2B.
-* Utilice recursos detrás de un cortafuegos como parte de un sistema de gestión de la información sobre productos, una aplicación de servicio al cliente, un sitio de formación, etc.
+* Utilice recursos detrás de un cortafuegos como parte de un sistema de gestión de la información de productos, una aplicación de servicio al cliente, un sitio de formación o sistemas similares.
 
 >[!NOTE]
 >
@@ -173,9 +174,9 @@ Si lo desea, cree un entorno de ensayo en lugar de publicar los recursos por los
 
 ### Funcionamiento de las pruebas de seguridad {#how-test-assets-works}
 
-La mayoría de las corporaciones manejan su Internet detrás de un cortafuegos. El acceso a Internet es posible a través de determinadas rutas y, por lo general, a través de un rango limitado de direcciones IP públicas.
+La mayoría de las empresas protegen sus redes de Internet con un cortafuegos. El acceso a Internet es posible a través de determinadas rutas y, por lo general, a través de un rango limitado de direcciones IP públicas.
 
-Desde su red corporativa, puede averiguar su dirección IP pública usando sitios web como [https://www.whatismyip.com](https://www.whatismyip.com/) o solicitar esta información a su organización de TI corporativa.
+Desde la red corporativa, puede determinar su dirección IP pública a través de sitios web como [https://www.whatismyip.com](https://www.whatismyip.com/) o solicitar esta información a su organización de TI corporativa.
 
 Con las pruebas seguras, Adobe Dynamic Media establece un servidor de imágenes específico para entornos de ensayo o aplicaciones internas. Cualquier solicitud a este servidor comprueba la dirección IP de origen. Si la solicitud entrante no se encuentra dentro de la lista aprobada de direcciones IP, se devuelve una respuesta de error. El administrador de la empresa de Dynamic Media de Adobe configura la lista aprobada de direcciones IP para el entorno de prueba segura de su empresa.
 
@@ -192,7 +193,7 @@ Actualmente, los servicios de prueba segura admiten los siguientes tipos de recu
 * Imágenes.
 * Viñetas (solicitudes del servidor de procesamiento).
 * Los clientes deben solicitar explícitamente la compatibilidad con el servidor de procesamiento, que está disponible.
-* Conjuntos, incluidos conjuntos de imágenes, catálogos electrónicos, conjuntos de procesamiento y conjuntos de medios.
+* Conjuntos, incluidos los conjuntos de imágenes, catálogos electrónicos, representaciones y medios.
 * Visores de medios enriquecidos estándar de Adobe Dynamic Media.
 * Páginas JSP de Dynamic Media OnDemand de Adobe.
 * Contenido estático, como archivos PDF y vídeos servidos progresivamente.
@@ -208,7 +209,7 @@ Actualmente no se admiten los siguientes tipos de recursos y funcionalidades:
 
   >[!IMPORTANT]
   >
-  >A partir del 1 de mayo de 2023, los recursos UGC en Dynamic Media estarán disponibles para su uso hasta 60 días después de la fecha de carga. Después de 60 días, los recursos se eliminan.
+  >A partir del 1 de mayo de 2023, UGC Assets en Dynamic Media permanecerá disponible para su uso 60 días después de la fecha de carga. Después de 60 días, los recursos se eliminan.
 
   >[!NOTE]
   >
@@ -223,7 +224,7 @@ Para asegurarse de que el servicio Prueba segura funciona según lo esperado, ha
 1. Póngase en contacto con el Servicio de atención al cliente de Adobe y solicite que habiliten las pruebas seguras en su cuenta.
 1. En Adobe Experience Manager, seleccione **[!UICONTROL Herramientas]** > **[!UICONTROL Assets]** > **[!UICONTROL Configuración de publicación de Dynamic Media]**.
 1. En la página Servidor de imágenes, en la lista desplegable **[!UICONTROL Contexto de publicación]**, seleccione **[!UICONTROL Probar servicio de imágenes]**.
-1. Seleccione la ficha **[!UICONTROL Seguridad]**.
+1. Select usa la ficha **[!UICONTROL Seguridad]**.
 1. Para el filtro **[!UICONTROL Dirección del cliente]**, seleccione **[!UICONTROL Agregar]**.
 1. En el campo **[!UICONTROL Dirección IP]**, escriba una dirección IP.
 1. En el campo **[!UICONTROL Máscara]**, escriba una máscara de red.
@@ -264,11 +265,11 @@ Realice las siguientes pruebas:
 
 1. Compruebe si los recursos son visibles desde la red corporativa.
 
-   Desde la red corporativa identificada por el intervalo de direcciones IP previamente definido, la versión de ensayo del sitio web muestra todas las imágenes, estén marcadas para publicación o no. Como tal, puede realizar pruebas sin poner accidentalmente las imágenes a disposición antes de la aprobación de la vista previa o el lanzamiento del producto.
+   Desde la red corporativa identificada por el intervalo de direcciones IP previamente definido, la versión de ensayo del sitio web muestra todas las imágenes, estén marcadas para publicación o no. Por lo tanto, puede realizar pruebas sin poner accidentalmente imágenes disponibles antes de la aprobación de la vista previa o el lanzamiento del producto.
 
    Confirme que la versión pública del sitio muestra los recursos publicados como se experimentó anteriormente con Adobe Dynamic Media.
 
-1. Desde fuera de la red corporativa, compruebe que los recursos no publicados (es decir, sin marcar para publicación) estén protegidos frente al acceso de terceros.
+1. Desde fuera de la red corporativa, compruebe que los recursos sin publicar (es decir, sin marcar para publicación) estén protegidos frente al acceso de terceros.
 
    Acceda a su red desde el exterior (por ejemplo, desde su equipo doméstico o a través de una conexión 4G/5G) y, a continuación, compruebe que la versión pública del sitio muestre todos los recursos publicados, pero ninguno del contenido no publicado.
 

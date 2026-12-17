@@ -25,16 +25,16 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: c8936f2320ce62838be7138e05a7fb0713e0b69e
 workflow-type: tm+mt
-source-wordcount: '1279'
+source-wordcount: '1275'
 ht-degree: 1%
 ---
 # Creación de ventanas emergentes personalizadas con Quickview {#using-quickviews-to-create-custom-pop-ups}
 
-La vista rápida predeterminada se utiliza en las experiencias de comercio electrónico, donde se muestra una ventana emergente con información del producto para impulsar una compra. Sin embargo, puede almacenar en déclencheur el contenido personalizado para que se muestre en los elementos emergentes. En función del visor, esta funcionalidad permite a los usuarios seleccionar un punto interactivo, una imagen en miniatura o un mapa de imagen para ver información o contenido relacionado.
+La vista rápida predeterminada se utiliza en las experiencias de comercio electrónico, donde se muestra una ventana emergente con información del producto para impulsar una compra. Para mostrar contenido personalizado en las ventanas emergentes, puede almacenarlo en déclencheur. En función del visor, esta funcionalidad permite a los usuarios seleccionar un punto interactivo, una imagen en miniatura o un mapa de imagen para ver información o contenido relacionado.
 
-Quickview es compatible con los siguientes visores en Dynamic Media:
+Los siguientes visores de Dynamic Media admiten Quickview:
 
 * Imagen interactiva (zonas interactivas en las que se puede hacer clic)
 * Vídeo interactivo (imágenes en miniatura en las que se puede hacer clic durante la reproducción de vídeo)
@@ -46,7 +46,7 @@ Aunque la funcionalidad de cada visualizador es diferente, el proceso de creaci�
 
 1. Crear una vista rápida para un recurso cargado.
 
-   Normalmente, crea una vista rápida el mismo tiempo que edita un recurso para utilizarlo con el visor que está utilizando.
+   Normalmente, crea una vista rápida al mismo tiempo que edita un recurso para utilizarlo con el visor que está utilizando.
 
    <table>
     <tbody>
@@ -69,7 +69,7 @@ Aunque la funcionalidad de cada visualizador es diferente, el proceso de creaci�
     </tbody>
    </table>
 
-1. Obtenga el código incrustado del visualizador para integrar el visualizador en el sitio web.
+1. Para integrar el visor en el sitio web, obtenga el código de incrustación del visor.
 
    <table>
     <tbody>
@@ -163,7 +163,7 @@ Aunque la funcionalidad de cada visualizador es diferente, el proceso de creaci�
 
      * Actualice la llamada a `loadQuickView(sku,*var1*,*var2*)` si agrega variables adicionales.
 
-   * Cree una función `loadQuickView` () simple en la página, fuera del visor.
+   * Crear una función `loadQuickView`() simple en la página, fuera del visor.
 
      Por ejemplo, lo siguiente escribe el valor de SKU en la consola del explorador:
 
@@ -203,7 +203,7 @@ Aunque la funcionalidad de cada visualizador es diferente, el proceso de creaci�
    </div>
    ```
 
-1. Agregue una función para poder actualizar el valor SKU en la ventana emergente; haga que la ventana emergente sea visible reemplazando la función simple creada en el paso 5. con lo siguiente:
+1. Agregue una función para poder actualizar el valor SKU en la ventana emergente; haga que la ventana emergente sea visible reemplazando la función simple creada en el paso 5 con lo siguiente:
 
    ```xml
    <script type="text/javascript">
