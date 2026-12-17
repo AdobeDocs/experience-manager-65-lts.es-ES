@@ -21,19 +21,19 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: 043ddf3fcf54e756bc8985543861619c0ef1a885
 workflow-type: tm+mt
 source-wordcount: '1079'
-ht-degree: 10%
+ht-degree: 8%
 ---
-# Solución de problemas de etiquetas inteligentes para credenciales de OAuth {#oauth-config}
+# Solucionar problemas de etiquetas inteligentes para credenciales de OAuth {#oauth-config}
 
-Se requiere una configuración de autorización abierta para adoptar el consentimiento para que la aplicación [!DNL Adobe Experience Manager] interactúe con Smart Content Services de forma segura.
+Se requiere una configuración de autorización abierta para conceder el consentimiento a la aplicación [!DNL Adobe Experience Manager] para que interactúe con Smart Content Services de forma segura.
 
 >[!NOTE]
 >
 > No puede crear nuevas credenciales de JWT a partir de junio de 2024. A partir de ahora, solo se crean credenciales de servidor a servidor OAuth.
-> La integración de JWT sigue funcionando hasta enero de 2025 solo para los usuarios de AMS y locales existentes.
+> La integración de JWT sigue funcionando hasta enero de 2025 solo para los usuarios de AMS (Adobe Managed Services) y locales existentes.
 
 ## Configuración de OAuth para los nuevos usuarios de AMS {#oauth-config-existing-ams-users}
 
@@ -41,24 +41,24 @@ Consulte [configuración de servicios de contenido inteligente](#integrate-adobe
 
 >[!NOTE]
 >
->Si es necesario, puede enviar un ticket de asistencia siguiendo el [proceso de asistencia](https://experienceleague.adobe.com/es?lang=es&support-tab=home?lang=es#support).
+>Si es necesario, puede enviar un ticket de asistencia siguiendo el [proceso de asistencia](https://experienceleague.adobe.com/?lang=es&support-tab=home?lang=es#support).
 
 ## Configuración de OAuth para los usuarios de AMS existentes {#oauth-config-new-ams-users}
 
-Antes de realizar cualquiera de los pasos de esta metodología, es necesario implementar lo siguiente:
+Antes de realizar cualquiera de los pasos de este procedimiento, es necesario implementar lo siguiente:
 
 ### Requisitos previos {#prereqs-config-oauth-onprem}
 
 Una configuración de OAuth requiere los siguientes requisitos previos:
 
-* Cree una nueva integración de OAuth en [Developer Console](https://developer.adobe.com/console/user/servicesandapis). Use `ClientID`, `ClientSecret`, `OrgID` y otras propiedades en los pasos siguientes:
-* Los siguientes archivos se pueden encontrar en esta ruta de acceso `/apps/system/config in crx/de`:
+* Cree una nueva integración de OAuth en [Developer Console](https://developer.adobe.com/console/user/servicesandapis). Use `ClientID`, `ClientSecret`, `OrgID` y otras propiedades en los pasos siguientes.
+* Los siguientes archivos se pueden encontrar en esta ruta de acceso `/apps/system/config` en `crx/de`:
   * `com.**adobe**.granite.auth.oauth.accesstoken.provider.<randomnumbers>.config`
   * `com.adobe.granite.auth.ims.impl.IMSAccessTokenRequestCustomizerImpl.<randomnumber>.config`
 
-### Configuración de OAuth para los usuarios de AMS y OnPrem existentes {#steps-config-oauth-onprem}
+### Configuración de OAuth para los usuarios locales y de AMS existentes {#steps-config-oauth-onprem}
 
-El administrador del sistema puede realizar los siguientes pasos. El cliente de AMS puede ponerse en contacto con el representante de Adobe o enviar un ticket de asistencia siguiendo el [proceso de asistencia](https://experienceleague.adobe.com/es?lang=es&support-tab=home?lang=es#support).
+El administrador del sistema puede realizar los siguientes pasos. Los clientes de AMS se ponen en contacto con el representante de Adobe o envían un ticket de asistencia siguiendo el [proceso de asistencia](https://experienceleague.adobe.com/?lang=es&support-tab=home?lang=es#support).
 
 1. Agregar o actualizar las siguientes propiedades en `com.adobe.granite.auth.oauth.accesstoken.provider.<randomnumbers>.config`:
 
@@ -71,7 +71,7 @@ El administrador del sistema puede realizar los siguientes pasos. El cliente de 
    * Actualizar `auth.access.token.request` a `"https://ims-na1.adobelogin.com/ims/token/v3"`
 1. Cambie el nombre del archivo a `com.adobe.granite.auth.oauth.accesstoken.provider-<randomnumber>.config`.
 1. Siga estos pasos en `com.adobe.granite.auth.ims.impl.IMSAccessTokenRequestCustomizerImpl.<randomnumber>.config`:
-   * Actualice la propiedad auth.ims.client.secret con el Secreto del cliente desde la nueva integración de OAuth.
+   * Actualice la propiedad `auth.ims.client.secret` con el Secreto del cliente desde la nueva integración de OAuth.
    * Cambie el nombre del archivo a `com.adobe.granite.auth.ims.impl.IMSAccessTokenRequestCustomizerImpl-<randomnumber>.config`
 1. Guarde todos los cambios en la consola de desarrollo del repositorio de contenido, por ejemplo, CRXDE.
 <!--
@@ -140,9 +140,9 @@ Un certificado público permite autenticar el perfil en Adobe Developer Console.
 
    >[!NOTE]
    >
-   >La URL proporcionada como [!UICONTROL URL de servicio] no es accesible a través del explorador y genera un error 404. La configuración funciona correctamente con el mismo valor del parámetro [!UICONTROL Service URL]. Para ver el estado general del servicio y el programa de mantenimiento, consulte [https://status.adobe.com/es-es](https://status.adobe.com/es-es).
+   >La URL proporcionada como [!UICONTROL URL de servicio] no es accesible a través del explorador y genera un error 404. La configuración funciona correctamente con el mismo valor del parámetro [!UICONTROL Service URL]. Para ver el estado general del servicio y el programa de mantenimiento, consulte [https://status.adobe.com](https://status.adobe.com).
 
-1. Haga clic en **[!UICONTROL Descargar certificado público para la integración de OAuth]** y descargue el archivo de certificado público `AEM-SmartTags.crt`. Además, ya no es necesario cargar este certificado en Adobe Developer Console.
+1. Haga clic en **[!UICONTROL Descargar certificado público para la integración de OAuth]** y descargue el archivo de certificado público `AEM-SmartTags.crt`. Además, ya no es necesario que cargue este certificado en Adobe Developer Console.
 
    ![Representación de la configuración creada para el servicio de etiquetado inteligente](assets/smart-tags-download-public-cert1.png)
 
@@ -152,7 +152,7 @@ Un certificado público permite autenticar el perfil en Adobe Developer Console.
 
 Para usar las API del servicio de contenido inteligente, cree una integración en Adobe Developer Console para obtener [!UICONTROL clave de API] (generada en el campo [!UICONTROL ID de cliente] de la integración de Adobe Developer Console), [!UICONTROL ID de cuenta técnica], [!UICONTROL ID de organización] y [!UICONTROL SECRETO DE CLIENTE] para la [!UICONTROL configuración del servicio de etiquetado inteligente de Assets] de la nube en [!DNL Experience Manager].
 
-1. Acceda a [https://developer.adobe.com/console/](https://developer.adobe.com/console/) en un explorador. Seleccione la cuenta adecuada y compruebe que la función de organización asociada sea administrador del sistema.
+1. Acceda a [https://developer.adobe.com/console/](https://developer.adobe.com/console/) en un explorador. Select la cuenta adecuada y compruebe que la función de organización asociada es Administrador del sistema.
 
 1. Cree un proyecto con el nombre que desee. Haga clic en **[!UICONTROL Añadir API]**.
 
@@ -181,7 +181,7 @@ Para usar las API del servicio de contenido inteligente, cree una integración e
 
 Para configurar la integración, use los valores de los campos [!UICONTROL ID. DE CUENTA TÉCNICA], [!UICONTROL ID. DE ORGANIZACIÓN], [!UICONTROL SECRETO DE CLIENTE] e [!UICONTROL ID. DE CLIENTE] de la integración de Adobe Developer Console. La creación de una configuración de nube de etiquetas inteligentes permite la autenticación de solicitudes de API desde la implementación de [!DNL Experience Manager].
 
-1. En [!DNL Experience Manager], vaya a **[!UICONTROL Herramientas]** > **[!UICONTROL Cloud Service]** > **[!UICONTROL Cloud Services heredados]** para abrir la consola de [!UICONTROL Cloud Services].
+1. En [!DNL Experience Manager], vaya a **[!UICONTROL Herramientas]** > **[!UICONTROL Cloud Services]** > **[!UICONTROL Cloud Services heredados]** para abrir la consola de [!UICONTROL Cloud Services].
 
 1. En **[!UICONTROL Etiquetas inteligentes de Assets]**, abra la configuración creada anteriormente. En la página de configuración del servicio, haga clic en **[!UICONTROL Editar]**.
 

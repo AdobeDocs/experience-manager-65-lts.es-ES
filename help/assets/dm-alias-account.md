@@ -25,9 +25,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: c6991d84a512b29a4c13d0e29120b6d2d2d757e9
 workflow-type: tm+mt
-source-wordcount: '684'
+source-wordcount: '660'
 ht-degree: 2%
 ---
 <!--
@@ -36,14 +36,14 @@ hide: true
 
 # Acerca de la configuración de una cuenta de alias de empresa de Dynamic Media {#about-dm-alias-acct}
 
-Las direcciones URL de Dynamic Media y el código incrustado de visualizador contienen el nombre de la cuenta de empresa. Este nombre de cuenta se creó en el momento del aprovisionamiento de Dynamic Media. Puede haber casos en los que su empresa haya sufrido una adquisición o un cambio de marca, o simplemente desee utilizar un nombre más memorable. En estos casos, no es fácil actualizar manualmente el nombre de la cuenta de su empresa en todas las direcciones URL y el código incrustado de visor que aparece de forma predeterminada. Además, existe la posibilidad de que afecte a su repositorio de Dynamic Media existente o al contenido en directo. Para resolver este problema, puede configurar una cuenta de alias de empresa de Dynamic Media.
+Las direcciones URL de Dynamic Media y el código incrustado de visualizador contienen el nombre de la cuenta de empresa. Este nombre de cuenta se creó en el momento del aprovisionamiento de Dynamic Media. Su empresa ha sufrido una adquisición, un cambio de marca o desea utilizar un nombre más memorable. En estos casos, es difícil actualizar manualmente el nombre de cuenta de su empresa en todas las direcciones URL y el código incrustado de visualizador que proporciona el sistema de forma predeterminada. Además, existe la posibilidad de que afecte a su repositorio de Dynamic Media existente o al contenido en directo. Para resolver este problema, puede configurar una cuenta de alias de empresa de Dynamic Media.
 
-Una cuenta de alias de empresa de Dynamic Media garantiza que todas las URL de Dynamic Media y el código incrustado de visualizador integrados en la interfaz de usuario reflejen cualquier actualización realizada en el contexto empresarial, como el cambio de marca. Una cuenta de alias también tiene un impacto positivo en el SEO (optimización del motor de búsqueda), ya que las URL de Dynamic Media y el código de incrustación de visor reflejan el nuevo nombre de cuenta de la empresa.
+Una cuenta de alias de empresa de Dynamic Media garantiza que todas las URL predeterminadas de Dynamic Media y el código incrustado de visualizador en la interfaz de usuario reflejen cualquier actualización realizada en el contexto de la empresa, como el cambio de marca. Una cuenta de alias también mejora su SEO (optimización del motor de búsqueda) porque las URL de Dynamic Media y el código de incrustación de visor reflejan el nuevo nombre de cuenta de la empresa.
 
 Cuando configure una cuenta de alias de empresa de Dynamic Media, tenga en cuenta lo siguiente:
 
-* Cualquier URL de Dynamic Media existente o código incrustado de visualizador en sus propiedades digitales de *live* debe actualizarse manualmente para reflejar el nuevo nombre de alias. Sin embargo, cualquier URL o código incrustado de visualizador con el nombre original de la empresa de Dynamic Media seguirá funcionando para los recursos existentes o nuevos.
-* La capacidad de la cuenta de alias de empresa de Dynamic Media se limita al modo de creación y envío de Experience Manager Assets. El nombre del alias de la empresa no funciona con Experience Manager Sites. Los componentes WCM (Web Content Management) no se actualizan para este cambio. Estos componentes siguen funcionando con el nombre de empresa original de Dynamic Media para recuperar recursos de Dynamic Media.
+* Cualquier URL de Dynamic Media existente o código incrustado de visualizador en sus propiedades digitales de *live* debe actualizarse manualmente para reflejar el nuevo nombre de alias. Sin embargo, cualquier URL o código incrustado de visualizador con el nombre de empresa original de Dynamic Media seguirá funcionando para los recursos existentes o nuevos.
+* La capacidad de la cuenta de alias de empresa de Dynamic Media se limita al modo de creación y envío de Experience Manager Assets. El nombre del alias de la empresa no funciona con Experience Manager Sites. Los componentes WCM (Web Content Management) no se actualizan para este cambio. Estos componentes siguen funcionando con el nombre de empresa original de Dynamic Media para recuperar Dynamic Media Assets.
 * Solo puede configurar una cuenta de alias de compañía en la página **[!UICONTROL Editar configuración de Dynamic Media]**. Sin embargo, puede crear tantas cuentas de alias de compañía como desee mediante un caso de soporte y reflejar manualmente el nombre de alias necesario en las URL de Dynamic Media o en el código de incrustación de visualizador.
 * La capacidad predeterminada [Invalidación de caché](/help/assets/invalidate-cdn-cache-dynamic-media.md) de Dynamic Media invalida las direcciones URL con las cuentas de alias de compañía y compañía configuradas en la página Configuración de Dynamic Media en Cloud Services.
 * Cuando configura una cuenta de alias de compañía en la página **[!UICONTROL Editar configuración de Dynamic Media]**, para que la invalidación de la caché se realice correctamente, debe invalidar las direcciones URL de *tanto* como de **[!UICONTROL Compañía]** y la cuenta de **[!UICONTROL Alias de compañía]** simultáneamente.
@@ -59,9 +59,9 @@ Para configurar una cuenta de alias de empresa de Dynamic Media, primero envíe 
 
    * El nombre de alias de empresa de Dynamic Media que desea utilizar. El nombre debe contener *solamente* letras (se permiten mayúsculas y minúsculas), números, guiones y guiones bajos.
    * Su región.
-   * Indica si se están utilizando [conjuntos de reglas](/help/assets/using-rulesets-to-transform-urls.md) anteriormente para lograr la entrega de contenido de Dynamic Media a través de un nombre de cuenta de compañía de Dynamic Media alternativo.
+   * Si algún [conjunto de reglas](/help/assets/using-rulesets-to-transform-urls.md) se usó anteriormente para lograr la entrega de contenido de Dynamic Media a través de un nombre de cuenta de compañía de Dynamic Media alternativo.
 
-1. Una vez que la asistencia técnica haya creado la cuenta de alias de Dynamic Media, en la instancia de autor de Experience Manager as a Cloud Service, seleccione el logotipo de Experience Manager as a Cloud Service para acceder a la consola de navegación global.
+1. Después de que la asistencia técnica cree la cuenta de alias de Dynamic Media, en la instancia de autor de Experience Manager as a Cloud Service, seleccione el logotipo de Experience Manager as a Cloud Service para acceder a la consola de navegación global.
 1. A la izquierda de la consola, selecciona el icono Herramientas y luego ve a **[!UICONTROL Cloud Services > Configuración de Dynamic Media]**.
 1. En la página Explorador de configuración de Dynamic Media, en el panel izquierdo, seleccione **[!UICONTROL global]** (no seleccione el icono de carpeta a la izquierda de **[!UICONTROL global]**). Luego selecciona **[!UICONTROL Editar]**.
 
