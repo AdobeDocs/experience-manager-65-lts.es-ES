@@ -24,9 +24,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4083c0007e6f07f55a94b61e8605d4fb0af7e166
+source-git-commit: 6da6c9b36f762ca49c9b4da83755baf546562751
 workflow-type: tm+mt
-source-wordcount: '8126'
+source-wordcount: '8018'
 ht-degree: 2%
 ---
 # Configuración de Dynamic Media, modo híbrido {#configuring-dynamic-media-hybrid-mode}
@@ -67,7 +67,7 @@ Dynamic Media-Hybrid debe estar habilitado y configurado para su uso. Según su 
 
 >[!NOTE]
 >
->Si tiene intención de configurar y ejecutar Dynamic Media en el modo de ejecución de Scene7, consulte [Configurar Dynamic Media - Modo de Scene7](/help/assets/config-dms7.md).
+>Si tiene intención de configurar y ejecutar Dynamic Media en el modo de ejecución de Scene7, consulte [Configurar Dynamic Media: modo Scene7](/help/assets/config-dms7.md).
 >
 >Si tiene intención de configurar y ejecutar Dynamic Media en modo de ejecución híbrido, siga las instrucciones de esta página.
 
@@ -75,7 +75,7 @@ Más información sobre cómo trabajar con [video](/help/assets/video.md) en Dyn
 
 >[!NOTE]
 >
->Si utiliza la configuración de Adobe Experience Manager para diferentes entornos, como uno para desarrollo, ensayo y producción en directo, configure los servicios en la nube de Dynamic Media para cada entorno.
+>Si utiliza Adobe Experience Manager para diferentes entornos, configure los servicios de nube de Dynamic Media para cada uno.
 
 >[!NOTE]
 >
@@ -86,7 +86,7 @@ Más información sobre cómo trabajar con [video](/help/assets/video.md) en Dyn
 >
 >Están documentados en [Supervisar y mantener su instancia de Experience Manager](/help/sites-deploying/monitoring-and-maintaining.md).
 
-La publicación y el envío híbridos son una función central de Dynamic Media, además de Adobe Experience Manager. La publicación híbrida permite entregar recursos de Dynamic Media, como imágenes, conjuntos y vídeos, desde la nube en lugar de desde los nodos de publicación de Experience Manager.
+La publicación y el envío híbridos son una función central de Dynamic Media, además de Adobe Experience Manager. La publicación híbrida permite enviar recursos de Dynamic Media desde la nube en lugar de desde los nodos de publicación de Experience Manager.
 
 Otros contenidos, como los visualizadores de Dynamic Media, las páginas del sitio y el contenido estático, se siguen mostrando desde los nodos de publicación de Experience Manager.
 
@@ -181,18 +181,18 @@ Puede elegir implementar Dynamic Media solo para imágenes, solo para vídeo o t
 
 ## Habilitar Dynamic Media {#enabling-dynamic-media}
 
-[Dynamic Media](https://business.adobe.com/es/products/experience-manager/assets/dynamic-media.html) está deshabilitado de forma predeterminada. Para aprovechar las características de Dynamic Media, debe habilitar Dynamic Media utilizando el modo de ejecución de `dynamicmedia` como lo haría, por ejemplo, en el modo de ejecución de `publish`. Antes de habilitar, asegúrese de revisar [los requisitos técnicos](/help/sites-deploying/technical-requirements.md#requirements-for-aem-dynamic-media-add-on).
+Adobe deshabilita [Dynamic Media](https://business.adobe.com/products/experience-manager/assets/dynamic-media.html) de forma predeterminada. Para aprovechar las características de Dynamic Media, habilite Dynamic Media utilizando el modo de ejecución de `dynamicmedia` como lo hace, por ejemplo, el modo de ejecución de `publish`. Antes de habilitar, asegúrese de revisar [los requisitos técnicos](/help/sites-deploying/technical-requirements.md#requirements-for-aem-dynamic-media-add-on).
 
 >[!NOTE]
 >
 >Al habilitar Dynamic Media mediante el modo de ejecución, se reemplazará la funcionalidad de Experience Manager 6.1 y Experience Manager 6.0, donde habilitó Dynamic Media al establecer el indicador `dynamicMediaEnabled` en **[!UICONTROL true]**. Este indicador no tiene funcionalidad en Experience Manager 6.2 y versiones posteriores. Además, no es necesario reiniciar el inicio rápido para habilitar Dynamic Media.
 
-Al habilitar Dynamic Media, las características de Dynamic Media están disponibles en la interfaz de usuario y cada recurso de imagen cargado recibe una representación *cqdam.pyramid.tiff* que se utiliza para la entrega rápida de representaciones de imágenes dinámicas. Estos PTIFF tienen ventajas significativas como las siguientes:
+Cuando habilita Dynamic Media, las funciones de Dynamic Media están disponibles en la interfaz de usuario y cada recurso de imagen cargado recibe una representación *cqdam.pyramid.tiff* que se utiliza para entregar de forma eficaz las representaciones de imágenes dinámicas. Estos PTIFF tienen ventajas significativas como las siguientes:
 
-* La capacidad de administrar una sola imagen de origen principal y generar representaciones infinitas sobre la marcha sin ningún almacenamiento adicional.
+* La capacidad de administrar una sola imagen de origen principal y generar muchas representaciones automáticamente sin ningún almacenamiento adicional.
 * La capacidad de utilizar visualizaciones interactivas como zoom, desplazamiento y giro.
 
-Si desea usar Dynamic Media Classic en Experience Manager, no habilite Dynamic Media a menos que esté usando un [escenario específico](/help/sites-administering/scene7.md#aem-scene-integration-versus-dynamic-media). Dynamic Media está desactivado a menos que active Dynamic Media mediante el modo de ejecución.
+Si desea usar Dynamic Media Classic en Experience Manager, habilite Dynamic Media solo si está usando un [escenario específico](/help/sites-administering/scene7.md#aem-scene-integration-versus-dynamic-media). Dynamic Media está desactivado a menos que active Dynamic Media mediante el modo de ejecución.
 
 Para habilitar Dynamic Media, debe habilitar el modo de ejecución de Dynamic Media desde la línea de comandos o desde el nombre del archivo de inicio rápido.
 
@@ -245,11 +245,11 @@ En una implementación WAR de Experience Manager QuickStart, el número de puert
 
 >[!NOTE]
 >
->En una implementación independiente de [Experience Manager Quickstart](/help/sites-deploying/deploy.md), no suele ser necesario configurar un **dominio propio**, ya que el número de puerto y la ruta de contexto se pueden configurar automáticamente. Sin embargo, si todas las interfaces de red están desactivadas, debe configurar el **dominio propio**.
+>En una [implementación independiente de Quickstart de Experience Manager](/help/sites-deploying/deploy.md), no es necesario configurar un **dominio propio** porque el número de puerto y la ruta de contexto se configuran automáticamente. Sin embargo, si todas las interfaces de red están desactivadas, debe configurar el **dominio propio**.
 
 ## Deshabilitar Dynamic Media  {#disabling-dynamic-media}
 
-Dynamic Media no está habilitado de forma predeterminada. Sin embargo, si ha habilitado previamente Dynamic Media, puede desactivarlo más adelante.
+Adobe no habilita Dynamic Media de forma predeterminada. Sin embargo, si ha habilitado previamente Dynamic Media, puede desactivarlo más adelante.
 
 Para deshabilitar Dynamic Media después de haberla habilitado, quite la marca del modo de ejecución `-r dynamicmedia`.
 
@@ -273,14 +273,14 @@ Para deshabilitar Dynamic Media después de haberla habilitado, quite la marca d
 
 ## Configurar la replicación de imágenes {#configuring-image-replication}
 
-La entrega de imágenes de Dynamic Media funciona publicando recursos de imagen, incluidas miniaturas de vídeo, de Experience Manager Author y replicándolos en el servicio de replicación bajo demanda de Adobe (la URL del servicio de replicación). A continuación, Assets se entrega a través del servicio de entrega de imágenes bajo demanda (la URL del servicio de imágenes).
+La entrega de imágenes de Dynamic Media funciona publicando recursos de imagen, incluidas miniaturas de vídeo, de Experience Manager Author y replicándolos en el servicio de replicación bajo demanda de Adobe (la URL del servicio de replicación). El servicio de entrega de imágenes bajo demanda (la URL del servicio de imágenes) entrega recursos.
 
 Haga lo siguiente:
 
 1. [Configurar autenticación](#setting-up-authentication).
 1. [Configurar el agente de replicación](#configuring-the-replication-agent).
 
-El agente de replicación publica recursos de Dynamic Media como imágenes, metadatos de vídeo y establece en el servicio de imágenes alojado en Adobe. El Agente de replicación no está habilitado de forma predeterminada.
+El agente de replicación publica recursos de Dynamic Media como imágenes, metadatos de vídeo y establece en el servicio de imágenes alojado en Adobe. Adobe no habilita el Agente de replicación de forma predeterminada.
 
 Después de configurar el agente de replicación, debe [validar y probar que se ha configurado correctamente](#validating-the-replication-agent-for-dynamic-media). En esta sección se describen estos procedimientos.
 
@@ -288,7 +288,7 @@ Después de configurar el agente de replicación, debe [validar y probar que se 
 >
 >El límite de memoria predeterminado para la creación de PTIFF es de 3 GB en todos los flujos de trabajo. Por ejemplo, puede procesar una imagen que requiera 3 GB de memoria mientras otros flujos de trabajo están en pausa, o puede procesar 10 imágenes en paralelo que requieran 300 MB de memoria cada una.
 >
->El límite de memoria es configurable y se ajusta a la disponibilidad de recursos del sistema y al tipo de contenido de imagen que se procesa. Si tiene muchos recursos grandes y memoria suficiente en el sistema, puede aumentar este límite para asegurarse de que las imágenes se procesen en paralelo.
+>El límite de memoria es configurable y se ajusta a la disponibilidad de recursos del sistema y al tipo de contenido de imagen que se procesa. Para garantizar que las imágenes se procesen en paralelo cuando tenga muchos recursos grandes y suficiente memoria del sistema, aumente este límite.
 >
 >Se rechaza una imagen que requiera más del límite máximo de memoria.
 >
@@ -322,15 +322,15 @@ Configure la autenticación de replicación en el autor para que pueda replicar 
 
 1. En la página **[!UICONTROL Editar configuración de usuario para replicación de medios dinámicos]**, expanda el área **Agregar clave privada del archivo KeyStore** y agregue lo siguiente (vea las imágenes siguientes):
 
-   * En el campo **[!UICONTROL Nuevo alias]**, escriba el nombre de un alias que desee usar más adelante en la configuración de replicación. Por ejemplo, podría usar `replication` como alias.
-   * Seleccionar **[!UICONTROL archivo KeyStore]**. Vaya al archivo KeyStore que Adobe le ha proporcionado, selecciónelo y, a continuación, seleccione **[!UICONTROL Abrir]**.
+   * En el campo **[!UICONTROL Nuevo alias]**, escriba el nombre de un alias que desee usar más adelante en la configuración de replicación. Por ejemplo, use `replication` como alias.
+   * Select **[!UICONTROL Archivo KeyStore]**. Vaya al archivo KeyStore que Adobe le ha proporcionado, selecciónelo y, a continuación, seleccione **[!UICONTROL Abrir]**.
    * En el campo **[!UICONTROL Contraseña del archivo KeyStore]**, escriba la contraseña del archivo KeyStore. Esta contraseña es **no** la contraseña de KeyStore que creó en el paso 5, pero es la contraseña del archivo KeyStore que Adobe proporciona en el correo electrónico de bienvenida que se le envió durante el aprovisionamiento. Póngase en contacto con Asistencia al cliente de Adobe si no recibió una contraseña de archivo de KeyStore.
    * En el campo **[!UICONTROL Contraseña de clave privada]**, escriba la contraseña de clave privada (puede ser la misma contraseña de clave privada proporcionada en el paso anterior). Adobe proporciona la contraseña de clave privada en el correo electrónico de bienvenida que se le ha enviado durante el aprovisionamiento. Póngase en contacto con Asistencia al cliente de Adobe si no recibió una contraseña de clave privada.
    * En el campo **[!UICONTROL Alias de clave privada]**, escriba el alias de clave privada. Por ejemplo, `*companyname*-alias`. Adobe proporciona el alias de la clave privada en el correo electrónico de bienvenida que se le ha enviado durante el aprovisionamiento. Póngase en contacto con Asistencia al cliente de Adobe si no recibió un alias de clave privada.
 
    ![edit_settings_fordynamic-media-replication2](assets/edit_settings_fordynamic-media-replication2.png)
 
-1. Seleccione **[!UICONTROL Guardar y cerrar]** para guardar los cambios de este usuario.
+1. Select **[!UICONTROL Guardar y cerrar]** para guardar los cambios de este usuario.
 
    A continuación, debe [configurar el agente de replicación](#configuring-the-replication-agent).
 
@@ -339,25 +339,25 @@ Configure la autenticación de replicación en el autor para que pueda replicar 
 1. En Experience Manager, seleccione el logotipo de Experience Manager para acceder a la consola de navegación global y, a continuación, vaya a **[!UICONTROL Herramientas]** > **[!UICONTROL Implementación]** > **[!UICONTROL Replicación]** > **[!UICONTROL Agentes en Author]**.
 1. En la página Agentes de autor, seleccione **[!UICONTROL Replicación de imagen híbrida de Dynamic Media (s7delivery)]**.
 1. Seleccione **[!UICONTROL Editar]**.
-1. Seleccione la ficha **[!UICONTROL Configuración]** y, a continuación, escriba lo siguiente:
+1. Select usa la ficha **[!UICONTROL Configuración]** y, a continuación, escribe lo siguiente:
 
-   * **[!UICONTROL Habilitado]**: seleccione esta casilla de verificación para habilitar el agente de replicación.
+   * **[!UICONTROL Habilitado]** - Select activó esta casilla de verificación para habilitar el agente de replicación.
    * **[!UICONTROL Región]** - Configurada en la región apropiada: Norteamérica, Europa o Asia
-   * **[!UICONTROL ID de inquilino]**: este valor es el nombre de su empresa/inquilino que está publicando en el servicio de replicación. Este valor es el ID de inquilino que Adobe proporciona en el correo electrónico de bienvenida que se le ha enviado durante el aprovisionamiento. Si no ha recibido esta información, póngase en contacto con el servicio de atención al cliente de Adobe.
+   * **[!UICONTROL ID de inquilino]**: este valor es el nombre de su organización o inquilino que está publicando en el servicio de replicación. Este valor es el ID de inquilino que Adobe proporciona en el correo electrónico de bienvenida que se le ha enviado durante el aprovisionamiento. Si no ha recibido esta información, póngase en contacto con el servicio de atención al cliente de Adobe.
    * **[!UICONTROL Alias del almacén de claves]**: Este valor es el mismo que el valor de **Nuevo alias** establecido al generar la clave en [Configuración de la autenticación](#setting-up-authentication); por ejemplo, `replication`. (Consulte el paso 7 en [Configuración de la autenticación](#setting-up-authentication)).
-   * **[!UICONTROL Contraseña del almacén de claves]**: La contraseña de KeyStore que se creó al pulsar **[!UICONTROL Crear almacén de claves]**. Adobe no proporciona esta contraseña. Consulte el paso 5 de [Configuración de la autenticación](#setting-up-authentication).
+   * **[!UICONTROL Contraseña del almacén de claves]**: La contraseña de KeyStore que se creó al seleccionar **[!UICONTROL Crear almacén de claves]**. Adobe no proporciona esta contraseña. Consulte el paso 5 de [Configuración de la autenticación](#setting-up-authentication).
 
    La siguiente imagen muestra el agente de replicación con datos de ejemplo:
 
    ![chlimage_1-509](assets/chlimage_1-509.png)
 
-1. Seleccione **[!UICONTROL Aceptar]**.
+1. Select **[!UICONTROL OK]**.
 
 ### Validar el agente de replicación para Dynamic Media {#validating-the-replication-agent-for-dynamic-media}
 
 Para validar el agente de replicación para Dynamic Media, haga lo siguiente:
 
-Seleccione **[!UICONTROL Probar conexión]**. Ejemplo de salida es la siguiente:
+Select **[!UICONTROL Probar conexión]**. Ejemplo de salida es la siguiente:
 
 ```shell
 11.03.2016 10:57:55 - Transferring content for ReplicationAction{type=TEST, path[0]='/content/dam', time=1457722675402, userId='admin', revision='null'}
@@ -375,19 +375,19 @@ Replication test succeeded
 
 >[!NOTE]
 >
->También puede comprobarlo realizando una de las siguientes acciones:
+>También puede verificarlo si realiza una de las siguientes acciones:
 >
->* Compruebe los registros de replicación para asegurarse de que el recurso esté replicado.
->* Publique una imagen. Seleccione la imagen y seleccione **[!UICONTROL Visualizadores]** en el menú desplegable; a continuación, seleccione un ajuste preestablecido de visualizador. Seleccione **[!UICONTROL URL]**. Para comprobar que puede ver la imagen, copie y pegue la ruta URL en el explorador.
+>* Para asegurarse de que el recurso se duplique, compruebe los registros de replicación.
+>* Publique una imagen. Select la imagen y seleccione **[!UICONTROL Visualizadores]** en el menú desplegable; a continuación, seleccione un ajuste preestablecido de visualizador. Select **[!UICONTROL URL]**. Para comprobar que puede ver la imagen, copie y pegue la ruta URL en el explorador.
 >
 
 ### Solucionar problemas de autenticación {#troubleshooting-authentication}
 
-Al configurar la autenticación, puede encontrar algunos problemas con sus soluciones. Antes de comprobar estos problemas, asegúrese de haber configurado la replicación.
+Al configurar la autenticación, puede encontrar algunos problemas y sus soluciones. Antes de comprobar estos problemas, asegúrese de haber configurado la replicación.
 
 #### Problema: Código de estado HTTP 401 con mensaje: se requiere autorización {#problem-http-status-code-with-message-authorization-required}
 
-Este problema puede deberse a un error al configurar el almacén de claves para el usuario `dynamic-media-replication`.
+Este problema se debe a un error al configurar el almacén de claves para el usuario `dynamic-media-replication`.
 
 ```shell
 Replication test to s7delivery:https://s7bern.macromedia.com:8580/is-publish/
@@ -430,7 +430,7 @@ Compruebe la contraseña. La contraseña guardada en el agente de replicación n
 
 #### Problema: InvalidAlgorithmParameterException {#problem-invalidalgorithmparameterexception}
 
-Este problema se debe a un error de configuración en la instancia de autor de Experience Manager. El proceso Java™ del autor no está obteniendo el `javax.net.ssl.trustStore` correcto. Verá este error en el registro de replicación:
+Este problema se debe a un error de configuración en la instancia de autor de Experience Manager. El proceso Java™ del autor no está obteniendo el `javax.net.ssl.trustStore` correcto Verá este error en el registro de replicación:
 
 ```shell
 14.04.2016 09:37:43 - Transfer failed for ReplicationAction{type=TEST, path[0]='/content/dam', time=1460651862089, userId='admin', revision='null'}. java.io.IOException: Failed to execute request 'https://<localhost>:8580/is-publish/publish-receiver?Cmd=Test&RootId=rbrough-osx2': java.lang.RuntimeException: Unexpected error: java.security.InvalidAlgorithmParameterException: the trustAnchors parameter must be non-empty
@@ -451,7 +451,7 @@ Asegúrese de que el proceso Java™ del autor de Experience Manager tiene la pr
 
 #### Problema: KeyStore no está configurado o no se ha inicializado {#problem-keystore-is-either-not-set-up-or-it-is-not-initialized}
 
-Es probable que este problema se deba a una corrección rápida o a que un paquete de funciones sobrescriba el nodo dynamic-media-user o keystore.
+Este problema se debe a una corrección rápida o a que un paquete de funciones sobrescriba el nodo dynamic-media-user o keystore.
 
 Ejemplo de registro de replicación:
 
@@ -470,17 +470,17 @@ Replication test to s7delivery:https://replicate-na.assetsadobe.com/is-publish
 1. Navegue hasta la página Administración de usuarios:
    `localhost:4502/libs/granite/security/content/useradmin.html`
 1. En la página Administración de usuarios, navegue hasta el usuario `dynamic-media-replication` y, a continuación, seleccione para abrir.
-1. Seleccione la ficha **[!UICONTROL KeyStore]**. Si aparece el botón **[!UICONTROL Crear almacén de claves]**, debe rehacer los pasos de [Configuración de la autenticación](#setting-up-authentication) anteriormente.
+1. Select usa la ficha **[!UICONTROL KeyStore]**. Si aparece el botón **[!UICONTROL Crear almacén de claves]**, debe rehacer los pasos de [Configuración de la autenticación](#setting-up-authentication) anteriormente.
 1. Si tuviste que rehacer la configuración de KeyStore, debes volver a [Configurar el agente de replicación](/help/assets/config-dynamic.md#configuring-the-replication-agent).
 
    Vuelva a configurar el agente de replicación de s7delivery.
    `localhost:4502/etc/replication/agents.author/s7delivery.html`
 
-1. Seleccione **[!UICONTROL Probar conexión]** para que pueda comprobar que la configuración es válida.
+1. Select **[!UICONTROL Probar conexión]** para que pueda comprobar que la configuración es válida.
 
 #### Problema: El agente de publicación utiliza SSL en lugar de OAuth {#problem-publish-agent-is-using-ssl-instead-of-oauth}
 
-Es probable que este problema se deba a una revisión o a que un paquete de funciones no se instaló correctamente o sobrescribió la configuración.
+Este problema se debe a una revisión o a un paquete de funciones que no se instaló correctamente o que sobrescribió la configuración.
 
 Ejemplo de registro de replicación:
 
@@ -521,13 +521,13 @@ Asegúrese de haber realizado lo siguiente antes de comenzar esta prueba:
 **Para probar la configuración:**
 
 1. Cargue un recurso de imagen. (En Assets, vaya a **[!UICONTROL Crear]** > **[!UICONTROL Archivos]** y seleccione el archivo.)
-1. Espere a que finalice el flujo de trabajo.
-1. Publique el recurso de imagen. (Seleccione el recurso y seleccione **[!UICONTROL Publicación rápida]**).
+1. Para finalizar el flujo de trabajo, espere.
+1. Publique el recurso de imagen. (Select el recurso y seleccione **[!UICONTROL Publicación rápida]**).
 1. Para desplazarse a las representaciones de esa imagen, abra la imagen y pulse **[!UICONTROL Representaciones]**.
 
    ![chlimage_1-510](assets/chlimage_1-510.png)
 
-1. Seleccione cualquier representación dinámica.
+1. Select cualquier representación dinámica.
 1. Para obtener la URL de este recurso, seleccione **[!UICONTROL URL]**.
 1. Vaya a la dirección URL seleccionada y compruebe si la imagen se comporta según lo esperado.
 
@@ -541,7 +541,7 @@ Como parte de la configuración, debe introducir un ID de registro, una URL de s
 
 >[!NOTE]
 >
->Antes de configurar los servicios en la nube de Dynamic Media, asegúrese de tener configurada la instancia de publicación. También debe tener configurada la replicación antes de configurar los servicios en la nube de Dynamic Media.
+>Antes de configurar los servicios en la nube de Dynamic Media, asegúrese de tener configurada la instancia de publicación. Configure la replicación antes de configurar los servicios en la nube de Dynamic Media.
 
 **Para configurar los servicios de nube de Dynamic Media:**
 
@@ -554,14 +554,14 @@ Como parte de la configuración, debe introducir un ID de registro, una URL de s
    * En el campo **[!UICONTROL URL del servicio de vídeo]**, ingrese la URL del servicio de vídeo para Dynamic Media Gateway.
 
 1. Si está configurando Dynamic Media para imágenes, en el campo **[!UICONTROL URL del servicio de imágenes]**, introduzca la URL del servicio de imágenes para Dynamic Media Gateway.
-1. Seleccione **[!UICONTROL Guardar]** para volver a la página Explorador de configuración de Dynamic Media.
+1. Select **[!UICONTROL Guardar]** para volver a la página Explorador de configuración de Dynamic Media.
 1. Para acceder a la consola de navegación global, seleccione el logotipo de Experience Manager.
 
 ## Configuración de informes de vídeo {#configuring-video-reporting}
 
 Puede configurar los informes de vídeo en varias instalaciones de Experience Manager mediante Dynamic Media Hybrid.
 
-**Cuándo se debe usar:** En el momento de configurar la Configuración de Dynamic Media (anterior a 6.3), se han iniciado numerosas funciones, incluidos los informes de vídeo. La configuración crea un grupo de informes en una empresa regional de Analytics. Si configura varios nodos Author, creará un grupo de informes independiente para cada uno de ellos. Como resultado, los datos de los informes no son coherentes entre las instalaciones. Además, si cada nodo Autor hace referencia al mismo servidor de publicación híbrido, la última instalación de Autor cambia el grupo de informes de destino para todos los informes de vídeo. Este problema sobrecarga el sistema de Analytics con demasiados grupos de informes.
+**Cuándo se debe usar:** Al configurar la configuración de Dynamic Media (anterior a 6.3), se inician numerosas funciones, incluidos los informes de vídeo. La configuración crea un grupo de informes en una empresa regional de Analytics. Si configura varios nodos Author, creará un grupo de informes independiente para cada uno de ellos. Como resultado, los datos de los informes no son coherentes entre las instalaciones. Además, si cada nodo Autor hace referencia al mismo servidor de publicación híbrido, la última instalación de Autor cambia el grupo de informes de destino para todos los informes de vídeo. Este problema sobrecarga el sistema de Analytics con demasiados grupos de informes.
 
 **Introducción:** Configure los informes de vídeo realizando las tres tareas siguientes.
 
@@ -576,7 +576,7 @@ Cuando haya terminado esta tarea, tendrá un archivo de paquete que contiene los
 1. Si aún no lo ha hecho, configure la Configuración de Dynamic Media (anterior a 6.3).
 1. (Opcional) Consulte y copie la ID del grupo de informes (debe tener acceso al JCR). Aunque no es obligatorio tener el ID del grupo de informes, facilita la validación.
 1. Cree un paquete con el Administrador de paquetes.
-1. Edite el paquete para incluir un filtro.
+1. Para incluir un filtro, edite el paquete.
 
    En Experience Manager: `/conf/global/settings/dam/dm/presets/analytics/jcr:content/userdata`
 
@@ -643,13 +643,13 @@ Asegúrese de que se puede acceder al paquete de ajustes preestablecidos de Vide
 
 ### Solucionar problemas de configuración de informes de vídeo {#troubleshooting-the-video-reporting-configuration}
 
-* Durante la instalación, a veces se agota el tiempo de espera de las conexiones al servidor de API de Analytics. La instalación reintenta la conexión 20 veces, pero sigue fallando. Cuando se produce esta situación, el archivo de registro registra varios errores. Busque `SiteCatalystReportService`.
+* Durante la instalación, a veces las conexiones al servidor de la API de Analytics agotan el tiempo de espera. La instalación reintenta la conexión 20 veces, pero sigue fallando. Cuando se produce esta situación, el archivo de registro registra varios errores. Busque `SiteCatalystReportService`.
 * Si no instala primero el paquete de ajustes preestablecidos de Analytics, se puede crear un nuevo grupo de informes.
 * Al actualizar de Experience Manager 6.3 a Experience Manager 6.4 o Experience Manager 6.4.1 y, a continuación, configurar la configuración de Dynamic Media (anterior a 6.3), se sigue creando un grupo de informes. Se sabe que este problema está programado para solucionarse en Experience Manager 6.4.2.
 
 ### Acerca del ajuste preestablecido de Video Analytics {#about-the-video-analytics-preset}
 
-El ajuste preestablecido de Video Analytics, a veces denominado simplemente ajuste preestablecido de Analytics, se almacena junto a los ajustes preestablecidos de Visor en Dynamic Media. Es básicamente igual que un ajuste preestablecido de Visor, pero con información utilizada para configurar los informes de AppMeasurement y Video Heartbeat.
+El ajuste preestablecido de Video Analytics, conocido como ajuste preestablecido de Analytics, se almacena junto a los ajustes preestablecidos del visualizador en Dynamic Media. Es igual que un ajuste preestablecido de Visor, pero con información utilizada para configurar los informes de Adobe AppMeasurement y Video Heartbeat.
 
 Las propiedades del ajuste preestablecido son las siguientes:
 
@@ -672,12 +672,12 @@ Publique su propia configuración de catálogo predeterminada como parte del pro
 
    `https://<*server*>:<*port*>/crx/de/index.jsp#/conf/global/settings/dam/dm/imageserver/`
 
-1. Seleccione la ficha **[!UICONTROL Replicación]**.
-1. Seleccione **[!UICONTROL Replicar]**.
+1. Select usa la ficha **[!UICONTROL Replicación]**.
+1. Select **[!UICONTROL Replicar]**.
 
 ## Replicar ajustes preestablecidos de visor {#replicating-viewer-presets}
 
-Para entregar *un recurso con un ajuste preestablecido de visualizador, debe replicar/publicar* el ajuste preestablecido de visualizador. (Todos los ajustes preestablecidos de visor deben activarse *y* replicarse para obtener la URL o el código incrustado de un recurso.
+Para entregar un recurso con un ajuste preestablecido de visualizador, debe replicarlo o publicarlo. Todos los ajustes preestablecidos del visualizador deben activarse y replicarse para obtener la URL o el código incrustado de un recurso.
 Consulte [Publicar ajustes preestablecidos del visor](/help/assets/managing-viewer-presets.md#publishing-viewer-presets) para obtener más información.
 
 >[!NOTE]
@@ -688,7 +688,7 @@ Consulte [Publicar ajustes preestablecidos del visor](/help/assets/managing-view
 
 En implementaciones que no son de Dynamic Media, se replican *todos* los recursos (tanto imágenes como vídeo) del entorno de creación de Experience Manager en el nodo de publicación de Experience Manager. Este flujo de trabajo es necesario porque los servidores de publicación de Experience Manager también proporcionan los recursos.
 
-Sin embargo, en implementaciones de Dynamic Media, como los recursos se entregan a través de la nube, no es necesario replicar esos mismos recursos en nodos de publicación de Experience Manager. Este flujo de trabajo de &quot;publicación híbrida&quot; evita costes de almacenamiento adicionales y tiempos de procesamiento más largos para replicar recursos. Otros contenidos, como los visualizadores de Dynamic Media, las páginas del sitio y el contenido estático, se siguen mostrando desde los nodos de publicación de Experience Manager.
+Sin embargo, en implementaciones de Dynamic Media, como la nube entrega recursos, no es necesario replicarlos en los nodos de publicación de Experience Manager. Este flujo de trabajo de &quot;publicación híbrida&quot; evita costes de almacenamiento adicionales y tiempos de procesamiento más largos para replicar recursos. Otros contenidos, como los visualizadores de Dynamic Media, las páginas del sitio y el contenido estático, se siguen mostrando desde los nodos de publicación de Experience Manager.
 
 Además de replicar los recursos, también se replican los siguientes recursos que no son de:
 
@@ -755,24 +755,24 @@ Si utiliza Dynamic Media solo para vídeo, siga estos pasos para configurar filt
 1. En la página Agentes de autor, seleccione **[!UICONTROL Agente predeterminado (publicar)]**.
 1. Seleccione **[!UICONTROL Editar]**.
 1. En el cuadro de diálogo **[!UICONTROL Configuración del agente]**, en la ficha **[!UICONTROL Configuración]**, marque **[!UICONTROL Habilitado]** para activar el agente.
-1. Seleccione **[!UICONTROL Aceptar]**.
+1. Select **[!UICONTROL OK]**.
 1. En Experience Manager, vaya a **[!UICONTROL Herramientas]** > **[!UICONTROL General]** > **[!UICONTROL CRXDE Lite]**.
 1. En el árbol de carpetas izquierdo, navegue hasta `/etc/replication/agents.author/dynamic_media_replication/jcr:content/damRenditionFilters`
 1. Busque **[!UICONTROL filter-video]**, haga clic con el botón derecho del ratón y seleccione **[!UICONTROL Copiar]**.
 1. En el árbol de carpetas izquierdo, navegue hasta `/etc/replication/agents.author/publish`
 1. Busque `jcr:content`, haga clic con el botón secundario en él y, a continuación, seleccione **[!UICONTROL Pegar]**.
 
-En estos pasos se configura la instancia de publicación de Experience Manager para que proporcione la imagen de póster de vídeo y los metadatos de vídeo necesarios para la reproducción, mientras que el propio vídeo lo proporciona Dynamic Media Cloud Service. El filtro también excluye de la replicación el vídeo original y las representaciones de miniaturas estáticas, que no son necesarias en la instancia de publicación.
+Estos pasos configuran la instancia de publicación de Experience Manager para que entregue la imagen de póster de vídeo y los metadatos de vídeo necesarios para la reproducción, mientras que Dynamic Media Cloud Service entrega el propio vídeo. El filtro también excluye de la replicación el vídeo original y las representaciones de miniaturas estáticas, que no son necesarias en la instancia de publicación.
 
 ### Configuración de filtros de recursos para imágenes en implementaciones que no sean de producción {#setting-up-asset-filters-for-imaging-in-non-production-deployments}
 
-Si utiliza Dynamic Media para generar imágenes en implementaciones que no son de producción, siga estos pasos para configurar filtros de recursos para la replicación:
+Para configurar filtros de recursos para la replicación en implementaciones que no son de producción mediante Dynamic Media para la creación de imágenes, siga estos pasos:
 
 1. En Experience Manager, seleccione el logotipo de Experience Manager para acceder a la consola de navegación global y, a continuación, vaya a **[!UICONTROL Herramientas]** > **[!UICONTROL Implementación]** > **[!UICONTROL Replicación]** > **[!UICONTROL Agentes en Author]**.
 1. En la página Agentes de autor, seleccione **[!UICONTROL Agente predeterminado (publicar)]**.
 1. Seleccione **[!UICONTROL Editar]**.
 1. En el cuadro de diálogo **[!UICONTROL Configuración del agente]**, en la ficha **[!UICONTROL Configuración]**, marque **[!UICONTROL Habilitado]** para activar el agente.
-1. Seleccione **[!UICONTROL Aceptar]**.
+1. Select **[!UICONTROL OK]**.
 1. En Experience Manager, vaya a **[!UICONTROL Herramientas]** > **[!UICONTROL General]** > **[!UICONTROL CRXDE Lite]**.
 1. En el árbol de carpetas izquierdo, navegue hasta `/etc/replication/agents.author/dynamic_media_replication/jcr:content/damRenditionFilters`
 
@@ -789,7 +789,7 @@ Estos pasos configuran la instancia de publicación de Experience Manager para e
 >
 >Si hay muchos filtros diferentes en un autor, cada agente necesita que se le asigne un usuario diferente. El código Granite aplica un modelo de filtro por usuario. Siempre tenga un usuario diferente para cada configuración de filtro.
 >
->¿Está utilizando más de un filtro en un servidor? Por ejemplo, un filtro para que se publique la replicación y un segundo filtro para la entrega de s7. Si es así, debe asegurarse de que estos dos filtros tengan un **userId** diferente asignado en el nodo `jcr:content`. Vea la siguiente imagen:
+>¿Está utilizando más de un filtro en un servidor? Por ejemplo, un filtro para que se publique la replicación y un segundo filtro para la entrega de s7. Si es así, debe asegurarse de que estos dos filtros tengan **userId** asignados diferentes en el nodo `jcr:content`. Vea la siguiente imagen:
 
 ![image-2018-01-16-10-26-28-465](assets/image-2018-01-16-10-26-28-465.png)
 
@@ -812,7 +812,7 @@ Estos pasos configuran la instancia de publicación de Experience Manager para e
 
    Para que este filtro se aplique a todas las imágenes, independientemente de su formato, establezca el valor en `image/*` donde `*` es una expresión regular que se aplica a todas las imágenes de cualquier formato.
 
-   Para que el filtro se aplique solamente a imágenes del tipo JPEG, escriba un valor de `image/jpeg`.
+   Para que el filtro se aplique únicamente a imágenes del tipo JPEG, escriba un valor de `image/jpeg`.
 
 1. Defina qué representaciones desea incluir o excluir de la replicación.
 
@@ -830,9 +830,9 @@ Estos pasos configuran la instancia de publicación de Experience Manager para e
 
    ![chlimage_1-513](assets/chlimage_1-4.png)
 
-   En el ejemplo anterior, si solo desea replicar el PTIFF (TIFF piramidal), debe introducir `+cqdam,*`, que incluye todas las representaciones que comienzan con `cqdam`. En el ejemplo, esa representación es `cqdam.pyramid.tiff`.
+   En el ejemplo anterior, para replicar el PTIFF (TIFF piramidal), escriba `+cqdam,*`, que incluye todas las representaciones que comienzan con `cqdam`. En el ejemplo, esa representación es `cqdam.pyramid.tiff`.
 
-   Si solo desea replicar el original, debe ingresar `+original`.
+   Para replicar el original, escriba `+original`.
 
 ## Configuración del servidor de imágenes de Dynamic Media {#configuring-dynamic-media-image-server-settings}
 
@@ -840,9 +840,9 @@ La configuración del servidor de imágenes de Dynamic Media implica la edición
 
 >[!NOTE]
 >
->Dynamic Media funciona de forma predeterminada [después de habilitarse](#enabling-dynamic-media). Sin embargo, si lo desea, puede ajustar la instalación configurando el servidor de imágenes de Dynamic Media para que cumpla determinadas especificaciones o requisitos.
+>Dynamic Media funciona inmediatamente [después de habilitarse](#enabling-dynamic-media). Sin embargo, si lo desea, puede ajustar la instalación configurando el servidor de imágenes de Dynamic Media para que cumpla determinadas especificaciones o requisitos.
 
-**Requisito previo** - *Antes* de configurar el servidor de imágenes de Dynamic Media, asegúrese de que su VM de Windows® incluya una instalación de las bibliotecas de Microsoft® Visual C++. Las bibliotecas son necesarias para ejecutar Dynamic Media Image Server. Puede [descargar el paquete redistribuible de Microsoft® Visual C++ 2010 (x64) aquí](https://www.microsoft.com/en-us/download/details.aspx?id=26999).
+**Requisito previo**: Asegúrese de que la VM de Windows® incluya las bibliotecas de Microsoft® Visual C++ necesarias para ejecutar el servidor de imágenes de Dynamic Media. [Descargue el paquete redistribuible de Microsoft® Visual C++ 2010 (x64) aquí](https://www.microsoft.com/en-us/download/details.aspx?id=26999).
 
 Para establecer la configuración del servidor de imágenes de Dynamic Media:
 
@@ -895,11 +895,11 @@ La ubicación de la configuración de manifiesto predeterminada se toma del valo
 
 ![Configurar el servidor de imágenes en CRXDE Lite](assets/configimageservercrxdelite.png)
 
-Puede cambiar los valores de las propiedades, tal como se describe en la tabla siguiente, introduciendo nuevos valores.
+Cambie los valores de las propiedades que se describen en la tabla siguiente introduciendo nuevos valores.
 
 Cuando termine de cambiar el manifiesto predeterminado, en la esquina superior izquierda de la página, seleccione **[!UICONTROL Guardar todo]**.
 
-Asegúrese de seleccionar la ficha **[!UICONTROL Control de acceso]** (a la derecha de la ficha Propiedades) y, a continuación, establezca los privilegios de control de acceso a `jcr:read` para todos los usuarios y para los usuarios de replicación de medios dinámicos.
+Asegúrese de seleccionar la ficha **[!UICONTROL Control de acceso]** (a la derecha de la ficha Propiedades) y, a continuación, establezca los privilegios de control de acceso en `jcr:read` para todos los usuarios y los usuarios de replicación de medios dinámicos.
 
 ![Configurar el servidor de imágenes en CRXDE Lite y establecer la ficha Control de acceso](assets/configimageservercrxdeliteaccesscontroltab.png)
 
@@ -907,14 +907,14 @@ Configuración de tabla de manifiesto y sus valores predeterminados:
 
 | Propiedad | Valor predeterminado | Descripción |
 | --- | --- | --- |
-| `bkgcolor` | `FFFFFF` | Color de fondo predeterminado. Valor de RGB que se utiliza para rellenar las áreas de la imagen de respuesta que no contengan datos de imagen reales. Consulte también [BkgColor](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-bkgcolor.html?lang=es#image-serving-api) en la API del servicio de imágenes. |
-| `defaultpix` | `300,300` | Tamaño de vista predeterminado. El servidor limita el tamaño de las imágenes de respuesta a esta altura y anchura máximas, a no ser que la solicitud especifique el tamaño de vista explícitamente con wid=, hei= o scl=.<br>Especificado como dos números enteros, 0 o mayores, separados por una coma. Ancho y alto en píxeles. Cualquiera de los dos valores, o ambos, se puede establecer en 0 para mantenerlos sin restricciones. No se aplica a solicitudes anidadas o incrustadas.<br>Consulte también [DefaultPix](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-defaultpix.html?lang=es#image-serving-api) en la API del servicio de imágenes.<br>Sin embargo, normalmente usa un ajuste preestablecido de visor o de imagen para entregar el recurso. La opción predeterminada solo se aplica a un recurso que no utiliza un ajuste preestablecido de visualizador o de imagen. |
-| `defaultthumbpix` | `100,100` | Tamaño de miniatura predeterminado. Se usa en lugar del atributo::DefaultPix para las solicitudes de miniaturas (`req=tmb`).<br>El servidor limita el tamaño de las imágenes de respuesta a esta altura y anchura máximas. Esta acción es verdadera si una solicitud de miniatura (`req=tmb`) no especifica el tamaño de forma explícita y no especifica el tamaño de vista explícitamente usando `wid=`, `hei=` o `scl=`.<br>Especificado como dos números enteros, 0 o más, separados por una coma. Ancho y alto en píxeles. Cualquiera de los dos valores, o ambos, se puede establecer en 0 para mantenerlos sin restricciones.<br>No se aplica a solicitudes anidadas/incrustadas.<br>Consulte también [DefaultThumbPix](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-defaultthumbpix.html?lang=es#image-serving-api) en la API del servicio de imágenes. |
-| `expiration` | `36000000` | Duración predeterminada de la caché del cliente. Proporciona un intervalo de caducidad predeterminado en el caso de que el valor de catálogo::Expiration no sea válido en un registro de catálogo determinado.<br>Número real, 0 o superior. Número de milisegundos hasta la caducidad desde que se generaron los datos de respuesta. Si se establece en 0, la imagen de respuesta siempre caducará inmediatamente, lo que deshabilita el almacenamiento en caché del cliente. De forma predeterminada, este valor se establece en 10 horas, lo que significa que si se publica una imagen nueva, la imagen antigua tarda 10 horas en abandonar la caché del usuario. Póngase en contacto con Asistencia al cliente si necesita borrar la caché antes.<br>Consulte también [Caducidad](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-expiration.html?lang=es) en la API del servicio de imágenes. |
-| `jpegquality` | `80` | Atributos de codificación de JPEG predeterminados. Especifica los atributos predeterminados para las imágenes de respuesta de JPEG.<br>Número entero e indicador, separados por una coma. El primer valor está en el rango 1.. 100 y define la calidad. El segundo valor puede ser 0 para un comportamiento normal o 1 para desactivar la disminución de resolución de cromaticidad de RGB empleada por los codificadores JPEG.<br>Consulte también [JpegQuality](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-jpegquality.html?lang=es#image-serving-api) en la API del servicio de imágenes. |
-| `maxpix` | `2000,2000` | Límite de tamaño de imagen de respuesta. Anchura y altura máximas para la imagen de respuesta que se devuelve al cliente.<br>El servidor devuelve un error si una solicitud genera una imagen de respuesta cuya anchura o altura sea mayor que el atributo::MaxPix.<br>Vea también [MaxPix](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-maxpix.html?lang=es#image-serving-api) en la API del servicio de imágenes. |
-| `resmode` | `SHARP2` | Modo de remuestreo predeterminado. Especifica los atributos predeterminados de remuestreo e interpolación que se utilizarán para escalar los datos de imagen.<br>Se usa cuando `resMode=` no se especifica en una solicitud.<br>Los valores permitidos incluyen `BILIN`, `BICUB` o `SHARP2`.<br>Enum. Establezca como 2 para `bilin`, 3 para `bicub` o 4 para el modo de interpolación `sharp2`. Use `sharp2` para obtener mejores resultados.<br>Consulte también [ResMode](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-is-cat-resmode.html?lang=es#image-serving-api) en la API de servicio de imágenes. |
-| `resolution` | `72` | Resolución de objeto predeterminada. Proporciona una resolución de objeto predeterminada en el caso de que el valor de catálogo::Resolution no sea válido en un registro de catálogo determinado.<br>Número real, mayor que 0. Normalmente se expresa como píxeles por pulgada, pero también puede expresarse en otras unidades, como píxeles por metro.<br>Consulte también [Resolución](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-resolution.html?lang=es#image-serving-api) en la API del servicio de imágenes. |
+| `bkgcolor` | `FFFFFF` | Color de fondo predeterminado. Valor de RGB que se utiliza para rellenar las áreas de la imagen de respuesta que no contengan datos de imagen reales. Consulte también [BkgColor](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-bkgcolor.html#image-serving-api) en la API del servicio de imágenes. |
+| `defaultpix` | `300,300` | Tamaño de vista predeterminado. El servidor limita el tamaño de las imágenes de respuesta a esta altura y anchura máximas, a no ser que la solicitud especifique el tamaño de vista explícitamente con wid=, hei= o scl=.<br>Especificado como dos números enteros, 0 o mayores, separados por una coma. Ancho y alto en píxeles. Cualquiera de los dos valores, o ambos, se puede establecer en 0 para mantenerlos sin restricciones. No se aplica a solicitudes anidadas o incrustadas.<br>Consulte también [DefaultPix](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-defaultpix.html#image-serving-api) en la API del servicio de imágenes.<br>Sin embargo, normalmente usa un ajuste preestablecido de visor o de imagen para entregar el recurso. La opción predeterminada solo se aplica a un recurso que no utiliza un ajuste preestablecido de visualizador o de imagen. |
+| `defaultthumbpix` | `100,100` | Tamaño de miniatura predeterminado. Se usa en lugar del atributo::DefaultPix para las solicitudes de miniaturas (`req=tmb`).<br>El servidor limita el tamaño de las imágenes de respuesta a esta altura y anchura máximas. Esta acción es verdadera si una solicitud de miniatura (`req=tmb`) no especifica el tamaño de forma explícita y no especifica el tamaño de vista explícitamente usando `wid=`, `hei=` o `scl=`.<br>Especificado como dos números enteros, 0 o más, separados por una coma. Ancho y alto en píxeles. Cualquiera de los dos valores, o ambos, se puede establecer en 0 para mantenerlos sin restricciones.<br>No se aplica a solicitudes anidadas/incrustadas.<br>Consulte también [DefaultThumbPix](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-defaultthumbpix.html#image-serving-api) en la API del servicio de imágenes. |
+| `expiration` | `36000000` | Duración predeterminada de la caché del cliente. Proporciona un intervalo de caducidad predeterminado en el caso de que el valor de catálogo::Expiration no sea válido en un registro de catálogo determinado.<br>Número real, 0 o superior. Número de milisegundos hasta la caducidad desde que se generaron los datos de respuesta. Si se establece en 0, la imagen de respuesta siempre caducará inmediatamente, lo que deshabilita el almacenamiento en caché del cliente. De forma predeterminada, este valor se establece en 10 horas, lo que significa que si se publica una imagen nueva, la imagen antigua tarda 10 horas en abandonar la caché del usuario. Póngase en contacto con Asistencia al cliente si necesita borrar la caché antes.<br>Consulte también [Caducidad](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-expiration.html) en la API del servicio de imágenes. |
+| `jpegquality` | `80` | Atributos de codificación de JPEG predeterminados. Especifica los atributos predeterminados para las imágenes de respuesta de JPEG.<br>Número entero e indicador, separados por una coma. El primer valor está en el rango 1.. 100 y define la calidad. El segundo valor puede ser 0 para un comportamiento normal o 1 para desactivar la disminución de resolución de cromaticidad de RGB empleada por los codificadores JPEG.<br>Consulte también [JpegQuality](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-jpegquality.html#image-serving-api) en la API del servicio de imágenes. |
+| `maxpix` | `2000,2000` | Límite de tamaño de imagen de respuesta. Anchura y altura máximas para la imagen de respuesta que se devuelve al cliente.<br>El servidor devuelve un error si una solicitud genera una imagen de respuesta cuya anchura o altura sea mayor que el atributo::MaxPix.<br>Vea también [MaxPix](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-maxpix.html#image-serving-api) en la API del servicio de imágenes. |
+| `resmode` | `SHARP2` | Modo de remuestreo predeterminado. Especifica los atributos predeterminados de remuestreo e interpolación que se utilizarán para escalar los datos de imagen.<br>Se usa cuando `resMode=` no se especifica en una solicitud.<br>Los valores permitidos incluyen `BILIN`, `BICUB` o `SHARP2`.<br>Enum. Establezca como 2 para `bilin`, 3 para `bicub` o 4 para el modo de interpolación `sharp2`. Use `sharp2` para obtener mejores resultados.<br>Consulte también [ResMode](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-is-cat-resmode.html#image-serving-api) en la API de servicio de imágenes. |
+| `resolution` | `72` | Resolución de objeto predeterminada. Proporciona una resolución de objeto predeterminada en el caso de que el valor de catálogo::Resolution no sea válido en un registro de catálogo determinado.<br>Número real, mayor que 0. Normalmente se expresa como píxeles por pulgada, pero también puede expresarse en otras unidades, como píxeles por metro.<br>Consulte también [Resolución](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-resolution.html#image-serving-api) en la API del servicio de imágenes. |
 | `thumbnailtime` | `1%,11%,21%,31%,41%,51%,61%,71%,81%,91%` | Estos valores representan una instantánea del tiempo de reproducción del vídeo y se pasan a [encoding.com](https://www.encoding.com/). Consulte [Acerca de la miniatura de vídeo](/help/assets/video.md#about-video-thumbnails-in-dynamic-media-hybrid-mode) para obtener más información. |
 
 ## Configuración de la administración de color de Dynamic Media {#configuring-dynamic-media-color-management}
@@ -927,11 +927,11 @@ La gestión del color de Adobe utiliza perfiles ICC (International Color Consort
 
 Puede configurar la administración de color de Dynamic Media y los ajustes preestablecidos de imagen mediante la salida CMYK, RGB o Gris. Consulte [Configuración de ajustes preestablecidos de imagen](/help/assets/managing-image-presets.md).
 
-Los casos de uso avanzados podrían utilizar un modificador `icc=` de configuración manual para seleccionar explícitamente un perfil de color de salida:
+Los casos de uso avanzados utilizan un modificador `icc=` de configuración manual para seleccionar explícitamente un perfil de color de salida:
 
-* `icc` - [https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/http-protocol-reference/command-reference/r-icc.html?lang=es](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/http-protocol-reference/command-reference/r-icc.html?lang=es)
+* `icc` - [https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/http-protocol-reference/command-reference/r-icc.html](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/http-protocol-reference/command-reference/r-icc.html)
 
-* `iccEmbed` - [https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/http-protocol-reference/command-reference/r-iccembed.html?lang=es](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/http-protocol-reference/command-reference/r-iccembed.html?lang=es)
+* `iccEmbed` - [https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/http-protocol-reference/command-reference/r-iccembed.html](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/http-protocol-reference/command-reference/r-iccembed.html)
 
 >[!NOTE]
 >
@@ -979,55 +979,55 @@ Después de instalar el paquete de funciones, configure los perfiles de color pr
       <td><strong>Descripción</strong></td>
    </tr>
    <tr>
-      <td><a href="https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-iccprofilergb.html?lang=es">iccprofilergb</a></td>
+      <td><a href="https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-iccprofilergb.html">iccprofilergb</a></td>
       <td>Cadena</td>
       <td>&lt;empty&gt;</td>
       <td>Nombre del perfil de color predeterminado de RGB.</td>
    </tr>
    <tr>
-      <td><a href="https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-iccprofilecmyk.html?lang=es">iccprofilecmyk</a></td>
+      <td><a href="https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-iccprofilecmyk.html">iccprofilecmyk</a></td>
       <td>Cadena</td>
       <td>&lt;empty&gt;</td>
       <td>Nombre del perfil de color CMYK predeterminado.</td>
    </tr>
    <tr>
-      <td><a href="https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-iccprofilegray.html?lang=es">iccprofilegray</a></td>
+      <td><a href="https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-iccprofilegray.html">iccprofilegray</a></td>
       <td>Cadena</td>
       <td>&lt;empty&gt;</td>
       <td>Nombre del perfil de color gris predeterminado.</td>
    </tr>
    <tr>
-      <td><a href="https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-iccprofilesrcrgb.html?lang=es">iccprofilesrcrgb</a></td>
+      <td><a href="https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-iccprofilesrcrgb.html">iccprofilesrcrgb</a></td>
       <td>Cadena</td>
       <td>&lt;empty&gt;</td>
       <td>Nombre del perfil de color predeterminado de RGB utilizado para las imágenes de RGB que no tienen un perfil de color incrustado</td>
    </tr>
    <tr>
-      <td><a href="https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-iccprofilesrccmyk.html?lang=es">iccprofilesrccmyk</a></td>
+      <td><a href="https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-iccprofilesrccmyk.html">iccprofilesrccmyk</a></td>
       <td>Cadena</td>
       <td>&lt;empty&gt;</td>
       <td>Nombre del perfil de color CMYK predeterminado utilizado para imágenes CMYK que no tienen un perfil de color incrustado.</td>
    </tr>
    <tr>
-      <td><a href="https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-iccprofilesrcgray.html?lang=es">iccprofilesrcgray</a></td>
+      <td><a href="https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-iccprofilesrcgray.html">iccprofilesrcgray</a></td>
       <td>Cadena</td>
       <td>&lt;empty&gt;</td>
       <td>Nombre del perfil de color gris predeterminado utilizado para imágenes CMYK que no tienen un perfil de color incrustado.</td>
    </tr>
    <tr>
-      <td><a href="https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-iccblackpointcompensation.html?lang=es">iccblackpointcompensación</a></td>
+      <td><a href="https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-iccblackpointcompensation.html">iccblackpointcompensación</a></td>
       <td>Booleano</td>
       <td>Verdadero</td>
       <td>Especifica si la compensación del punto negro se realiza durante la corrección de color. Adobe recomienda que esta configuración esté activada.</td>
    </tr>
    <tr>
-      <td><a href="https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-iccdither.html?lang=es">icoditera</a></td>
+      <td><a href="https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-iccdither.html">icoditera</a></td>
       <td>Booleano</td>
       <td>Falso</td>
       <td>Especifica si el tramado se realiza durante la corrección de color.</td>
    </tr>
    <tr>
-      <td><a href="https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-iccrenderintent.html?lang=es">iccrenderIntent</a></td>
+      <td><a href="https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/attributes/r-iccrenderintent.html">iccrenderIntent</a></td>
       <td>Cadena</td>
       <td>relativo</td>
       <td><p>Especifica la intención de procesamiento. Los valores aceptables son: <strong>perceptual, relative, saturation, absolute. </strong><i></i>Adobe recomienda <strong>relativo </strong><i></i> como valor predeterminado.</p> </td>
@@ -1213,16 +1213,16 @@ Después de instalar el paquete de funciones, configure los perfiles de color pr
    </tbody>
    </table>
 
-1. Seleccione **[!UICONTROL Guardar todo]**.
+1. Select **[!UICONTROL Guardar todo]**.
 
-Por ejemplo, podría establecer **[!UICONTROL iccprofilergb]** en `sRGB` y **[!UICONTROL iccprofilecmyk]** en **[!UICONTROL WebCoated]**.
+Por ejemplo, establezca **[!UICONTROL iccprofilergb]** en `sRGB` y **[!UICONTROL iccprofilecmyk]** en **[!UICONTROL WebCoated]**.
 
-Al hacerlo, se haría lo siguiente:
+Al hacerlo, se hace lo siguiente:
 
 * Activa la corrección de color para imágenes RGB y CMYK.
 * Se supone que las imágenes de RGB que no tienen un perfil de color están en el espacio de color *sRGB*.
 * Se supone que las imágenes CMYK que no tienen un perfil de color están en *WebCoated* espacio de color.
-* Representaciones dinámicas que devuelven la salida de RGB, devuélvala en el espacio de color *sRGB.
+* Representaciones dinámicas que devuelven la salida de RGB, devuélvala en el espacio de color *sRGB*.
 * Representaciones dinámicas que devuelven resultados CMYK, devuélvalos en el espacio de color *WebCoated*.
 
 ## Entrega de Assets {#delivering-assets}
@@ -1243,28 +1243,28 @@ Consulte [Entrega de Dynamic Media Assets](/help/assets/delivering-dynamic-media
   </tr>
   <tr>
    <td>Copiar una URL de visor</td>
-   <td><p>El cuadro de diálogo Copiar URL muestra una URL similar a la siguiente (la URL solo es para fines de demostración):</p> <p><code>https://PUBLISHNODE/etc/dam/viewers/s7viewers/html5/BasicZoomViewer.html?asset=/content/dam/path/to/Image.jpg&config=/conf/global/settings/dam/dm/presets/viewer/Zoom_dark&serverUrl=https://IMAGESERVICEPUBLISHNODE/is/image/&contentRoot=%2F</code></p> <p>Donde <code>PUBLISHNODE</code> hace referencia al nodo de publicación normal de Experience Manager y <code>IMAGESERVICEPUBLISHNODE</code> hace referencia a la URL del servicio de imágenes.</p> <p>Consulte también <a href="/help/assets/delivering-dynamic-media-assets.md">Entrega de Dynamic Media Assets</a>.</p> </td>
+   <td><p>El cuadro de diálogo Copiar URL muestra una URL similar a la siguiente (la URL solo es para fines de demostración):</p> <p><code>https://PUBLISHNODE/etc/dam/viewers/s7viewers/html5/BasicZoomViewer.html?asset=/content/dam/path/to/Image.jpg&amp;config=/conf/global/settings/dam/dm/presets/viewer/Zoom_dark&amp;serverUrl=https://IMAGESERVICEPUBLISHNODE/is/image/&amp;contentRoot=%2F</code></p> <p>Donde <code>PUBLISHNODE</code> hace referencia al nodo de publicación normal de Experience Manager y <code>IMAGESERVICEPUBLISHNODE</code> hace referencia a la URL del servicio de imágenes.</p> <p>Consulte también <a href="/help/assets/delivering-dynamic-media-assets.md">Entrega de Dynamic Media Assets</a>.</p> </td>
   </tr>
   <tr>
    <td>Copiar el código incrustado de un visor</td>
    <td><p>El cuadro de diálogo Copiar código incrustado muestra un fragmento de código similar al siguiente (el ejemplo de código es solo para fines de demostración):</p> <p><code class="code">&lt;style type="text/css"&gt;
-       &#x200B;#s7basiczoom_div.s7basiczoomviewer&lbrace;
+       #s7basiczoom_div.s7basiczoomviewer{
        width:100%;
        height:auto;
-       &rbrace;
+       }
        &lt;/style&gt;
        &lt;script
        type="text/javascript" src="https://PUBLISHNODE/etc/dam/viewers/s7viewers/html5/js/BasicZoomViewer.js"&gt;&lt;/script&gt;
        &lt;div id="s7basiczoom_div"&gt;&lt;/div&gt;
        &lt;script type="text/javascript"&gt;
-       var s7basiczoomviewer = new s7viewers.BasicZoomViewer(&lbrace;
+       var s7basiczoomviewer = new s7viewers.BasicZoomViewer({
        "containerId" : "s7basiczoom_div",
-       "params" : &lbrace;
+       "params" : {
        "serverurl" : "https://IMAGESERVICEPUBLISHNODE/is/image/",
        "contenturl" : "https://PUBLISHNODE/",
        "config" : "/conf/global/settings/dam/dm/presets/viewer/Zoom_dark",
-       "asset" : "/content/dam/path/to/Image.jpg" &rbrace;
-       &rbrace;).init();
+       "asset" : "/content/dam/path/to/Image.jpg" }
+       }).init();
        &lt;/script&gt;</code></p> <p>Donde <code>PUBLISHNODE</code> hace referencia al nodo de publicación normal de Experience Manager y <code>IMAGESERVICEPUBLISHNODE</code> hace referencia a la URL del servicio de imágenes.</p> <p>Consulte también <a href="/help/assets/delivering-dynamic-media-assets.md">Entrega de Dynamic Media Assets</a>.</p> </td>
   </tr>
  </tbody>
