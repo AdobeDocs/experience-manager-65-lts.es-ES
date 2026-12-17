@@ -2,6 +2,7 @@
 title: Configuración general de Dynamic Media
 description: Obtenga información sobre cómo administrar la configuración general en Dynamic Media. Puede establecer el nombre del servidor de publicación y del servidor de origen aquí y establecer una opción de sobrescritura de imagen. También hay opciones de carga predeterminadas para el enmascaramiento de enfoque de imágenes y opciones de carga para cómo desea procesar los archivos de PostScript, Adobe Photoshop, PDF y Adobe Illustrator.
 feature: Image Profiles
+contentOwner: Rick Brough
 role: User, Admin
 mini-toc-levels: 4
 solution: Experience Manager, Experience Manager Assets
@@ -22,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: fd86c6733840de58b5a69d6aa612bb4dc9f3d0af
 workflow-type: tm+mt
-source-wordcount: '2530'
+source-wordcount: '2525'
 ht-degree: 0%
 ---
 # Configuración general de Dynamic Media
@@ -33,36 +34,36 @@ La configuración de **[!UICONTROL Configuración general de Dynamic Media]** so
 
 * Está ejecutando Dynamic Media en modo Scene7. Consulte [Habilitar Dynamic Media en modo Scene7](/help/assets/config-dms7.md#enabling-dynamic-media-in-scene-mode).
 * Tiene una *configuración de Dynamic Media* **[!UICONTROL existente]** (en **[!UICONTROL Cloud Services]**). Consulte [Crear una configuración de Dynamic Media en Cloud Services](/help/assets/config-dms7.md#configuring-dynamic-media-cloud-services).
-* Es administrador del sistema de Experience Manager con privilegios de administrador.
+* Es administrador del sistema de Experience Manager con privilegios administrativos.
 
-La Configuración general de Dynamic Media está pensada para que la utilicen programadores y desarrolladores de sitios web con experiencia. Adobe Dynamic Media recomienda que los usuarios que cambien esta configuración de publicación estén familiarizados con Dynamic Media en Adobe Experience Manager y con la tecnología básica de creación de imágenes.
+La Configuración general de Dynamic Media está pensada para que la utilicen desarrolladores de sitios web y equipos de programación experimentados. Adobe Dynamic Media recomienda que los usuarios que cambien esta configuración de publicación estén familiarizados con Dynamic Media en Adobe Experience Manager y con la tecnología básica de creación de imágenes.
 
 Al crear la cuenta, Adobe Dynamic Media proporciona automáticamente los servidores asignados para su empresa. Estos servidores se utilizan para construir cadenas de URL para el sitio web y las aplicaciones. Estas llamadas de URL son específicas de su cuenta de.
 
-La página Configuración de publicación de Dynamic Media establece la configuración predeterminada que determina cómo se envían los recursos desde los servidores de Dynamic Media de Adobe a los sitios web o las aplicaciones. Si no se especifica ninguna configuración, el servidor de Adobe Dynamic Media envía un recurso según una configuración predeterminada que se configuró en la página Configuración de publicación de Dynamic Media.
+La página Configuración de publicación de Dynamic Media establece la configuración predeterminada que determina cómo se envían los recursos desde los servidores de Dynamic Media de Adobe a sitios web o aplicaciones. Si no se especifica ninguna configuración, el servidor de Adobe Dynamic Media envía un recurso según la configuración predeterminada que se configuró en la página Configuración de publicación de Dynamic Media.
 
 Consulte también [Opcional: configuración de Dynamic Media: configuración del modo Scene7](/help/assets/config-dms7.md#optional-setup-and-configuration-of-dynamic-media-scene7-mode-settings) para ver más tareas de configuración opcionales.
 
 >[!NOTE]
 >
->¿Desea actualizar de Dynamic Media Classic a Dynamic Media en Adobe Experience Manager? La página Configuración general y la página [Configuración de publicación](/help/assets/dm-publish-settings.md) de Dynamic Media se han rellenado previamente con los valores tomados de su cuenta de Dynamic Media Classic. Las excepciones son todos los valores enumerados en el área **[!UICONTROL Opciones de carga predeterminadas]** de la página Configuración general. Estos valores ya están en Experience Manager. Como tal, cualquier cambio que realice en **[!UICONTROL Opciones de carga predeterminadas]** en cualquiera de las cinco pestañas, a través de la interfaz de usuario de Experience Manager, se reflejará en Dynamic Media, no en Dynamic Media Classic. El resto de la configuración y los valores de la página Configuración general y la página [Configuración de publicación](/help/assets/dm-publish-settings.md) se mantienen entre Dynamic Media Classic y Dynamic Media en Experience Manager.
+>¿Desea actualizar de Dynamic Media Classic a Dynamic Media en Adobe Experience Manager? La página Configuración general y la página [Configuración de publicación](/help/assets/dm-publish-settings.md) de Dynamic Media se han rellenado previamente con los valores tomados de su cuenta de Dynamic Media Classic. Las excepciones son todos los valores enumerados en el área **[!UICONTROL Opciones de carga predeterminadas]** de la página Configuración general. Estos valores ya están en Experience Manager. De este modo, cualquier cambio que realice en **[!UICONTROL Opciones de carga predeterminadas]** en las cinco fichas de la interfaz de usuario de Experience Manager se reflejará en Dynamic Media, en lugar de en Dynamic Media Classic. El resto de la configuración y los valores de la página Configuración general y la página [Configuración de publicación](/help/assets/dm-publish-settings.md) se mantienen entre Dynamic Media Classic y Dynamic Media en Experience Manager.
 
 **Para establecer la configuración general de Dynamic Media:**
 
 1. En el modo Autor de Experience Manager, seleccione el logotipo de Experience Manager para acceder a la consola de navegación global.
 1. En el carril izquierdo, seleccione el icono Herramientas y, a continuación, vaya a **[!UICONTROL Assets]** > **[!UICONTROL Configuración general de Dynamic Media]**.
-1. En la página Servidor, establezca **[!UICONTROL Nombre del servidor publicado]** y **[!UICONTROL Nombre del servidor de origen]** y, a continuación, utilice las cinco pestañas para configurar las opciones de carga predeterminadas de edición de imágenes y de los archivos Postscript, Photoshop, PDF y Illustrator.
+1. En la página Servidor, establezca **[!UICONTROL Nombre del servidor publicado]** y **[!UICONTROL Nombre del servidor de origen]** y, a continuación, utilice las cinco pestañas para configurar las opciones de carga predeterminadas de edición de imágenes y de los archivos Postscript, Adobe Photoshop, PDF y Adobe Illustrator.
 
    * [Servidor](#server-general-setting)
    * [Cargar a la aplicación](#upload-to-application)
    * Pestaña [Edición de imágenes](#image-editing-tab)
    * Ficha [PostScript](#postscript-tab)
-   * Ficha [Photoshop](#photoshop-tab)
+   * Ficha [Adobe Photoshop](#photoshop-tab)
    * Ficha [PDF](#pdf-tab)
-   * Ficha [Illustrator](#illustrator-tab)
+   * Ficha [Adobe Illustrator](#illustrator-tab)
 
    ![Página de configuración general de Dynamic Media](/help/assets/assets-dm/dm-general-settings.png)
-   *Página de configuración general de Dynamic Media, con la ficha **[!UICONTROL Edición de imágenes]**&#x200B;seleccionada.*<br><br>
+   *Página de configuración general de Dynamic Media, con la ficha **[!UICONTROL Edición de imágenes]**seleccionada.*<br><br>
 
 1. Cuando termine, cerca de la esquina superior derecha de la página, seleccione **[!UICONTROL Guardar]**.
 
@@ -79,7 +80,7 @@ Al crear la cuenta, Adobe Dynamic Media proporciona automáticamente los servido
 
 * **[!UICONTROL Sobrescribir imágenes]**
 
-  Adobe Dynamic Media no permite que dos archivos tengan el mismo nombre. El ID de Dynamic Media de Adobe de cada elemento (el nombre de imagen menos la extensión del nombre de archivo) debe ser único. Debido a esta regla, **[!UICONTROL la carga en la aplicación]** se ha sobrescrito. El efecto exacto de esta opción depende de la opción Sobrescribir imágenes especificada que haya elegido. Estas opciones especifican cómo se cargan las imágenes de reemplazo: si reemplazan las imágenes originales o se convierten en imágenes duplicadas. Se cambió el nombre de las imágenes duplicadas por `-1`. Por ejemplo, `chair.tif` cambió el nombre a `chair-1.tif`. Estas opciones afectan a las imágenes cargadas en una carpeta diferente a la original o a las imágenes con una extensión de nombre de archivo diferente a la original, como JPG, TIF o PNG.
+  Adobe Dynamic Media no permite que dos archivos tengan el mismo nombre. El ID de Dynamic Media de Adobe de cada elemento (el nombre de imagen menos la extensión del nombre de archivo) debe ser único. Debido a esta regla, **[!UICONTROL Cargar a la aplicación]** incluye una opción de sobrescritura. El efecto exacto de esta opción depende de la opción Sobrescribir imágenes especificada que haya elegido. Estas opciones especifican cómo se cargan las imágenes de reemplazo: si reemplazan las imágenes originales o se convierten en imágenes duplicadas. Se cambió el nombre de las imágenes duplicadas por `-1`. Por ejemplo, `chair.tif` cambió el nombre a `chair-1.tif`. Estas opciones afectan a las imágenes cargadas en una carpeta diferente a la original o a las imágenes con una extensión de nombre de archivo diferente a la original, como JPG, TIF o PNG.
 
   >[!NOTE]
   >
@@ -96,7 +97,7 @@ Al crear la cuenta, Adobe Dynamic Media proporciona automáticamente los servido
 
   Controla la conservación de cualquier definición de recorte manual existente.
 
-  Consulte también `preserveCrop` en [UploadPostJob](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-production-api/data-types/r-upload-post-job.html?lang=es) y [ReprocessAssetsJob](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-production-api/data-types/r-reprocess-assets-job.html?lang=es), ambos en la Guía de referencia de visores de Dynamic Media.
+  Consulte también `preserveCrop` en [UploadPostJob](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-production-api/data-types/r-upload-post-job.html) y [ReprocessAssetsJob](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-production-api/data-types/r-reprocess-assets-job.html), ambos en la Guía de referencia de visores de Dynamic Media.
 
 ## Opciones de carga predeterminadas {#default-upload-options}
 
@@ -104,14 +105,14 @@ Al crear la cuenta, Adobe Dynamic Media proporciona automáticamente los servido
 
 Este filtro le permite ajustar un efecto de filtro de enfoque en la imagen final con disminución de resolución. Ayuda a controlar la intensidad del efecto, el radio del efecto (medido en píxeles) y un umbral de contraste que se ignora.
 
-El efecto Máscara de enfoque utiliza las mismas opciones que el filtro Máscara de enfoque de Photoshop. Al contrario de lo que su nombre sugiere, Máscara de enfoque es un filtro de enfoque.
+El efecto Máscara de enfoque utiliza las mismas opciones que el filtro Máscara de enfoque de Adobe Photoshop. La máscara de enfoque es un filtro de enfoque.
 
 | Opciones de máscara de enfoque | Descripción |
 | --- | --- |
 | **[!UICONTROL Importe]** | Requerido.<br>Controla el contraste que se aplica a los píxeles del borde.<br>Considérelo como la intensidad del efecto. La principal diferencia entre los valores de cantidad de Máscara de enfoque en Adobe Dynamic Media y los valores de cantidad en Adobe Photoshop es que Photoshop tiene un intervalo de cantidad del 1 % al 500 %. Mientras que en Adobe Dynamic Media, el intervalo de valores es de `0.0` a `5.0`. Un valor de 5,0 en Adobe Dynamic Media es el equivalente aproximado de 500% en Photoshop; un valor de 0,9 es el equivalente de 90%, y así sucesivamente. |
 | **[!UICONTROL Radio]** | Requerido.<br>Controla el radio del efecto.<br>El intervalo de valores es de `0` a `250`. El efecto se ejecuta en todos los píxeles de una imagen y se irradia desde todos los píxeles en todas las direcciones. El radio se mide en píxeles. Por ejemplo, para obtener un efecto de enfoque similar para una imagen de 2000 x 2000 píxeles e imagen de 500 x 500 píxeles, debe establecer un radio de dos píxeles en la imagen de 2000 x 2000 píxeles. A continuación, defina un valor de radio de un píxel en la imagen de 500 x 500 píxeles. Se utiliza un valor mayor para una imagen que tiene más píxeles. |
-| **[!UICONTROL Umbral]** | Requerido.<br>El umbral es un intervalo de contraste que se omite al aplicar el filtro Máscara de enfoque. Este efecto es importante para que no se introduzca ningún &quot;ruido&quot; en una imagen cuando se utilice este filtro. El intervalo de valores es de `0` a `255`, que es el número de pasos de brillo de una imagen en escala de grises. `0`=negro, `128`=50% gris y `255`=blanco.<br>Un valor de umbral de `12` ignora las ligeras variaciones en el brillo del tono de la piel para evitar agregar ruido, pero agrega contraste al borde de las áreas de contrastes, como cuando las pestañas tocan la piel.<br>Si tiene una foto de la cara de alguien, la máscara de enfoque afecta a las partes de contraste de la imagen. Por ejemplo, donde las pestañas y la piel se juntan para crear una zona obvia de contraste, y la piel lisa en sí misma. Incluso la piel más suave muestra cambios sutiles en los valores de brillo. Si no utiliza un valor de umbral, el filtro acentúa estos cambios sutiles en los píxeles de la piel. A su vez, se crea un efecto ruidoso e indeseable mientras que el contraste en las pestañas aumenta, lo que aumenta la nitidez.<br>Para evitar este problema, se introduce un valor de umbral que indica al filtro que ignore los píxeles que no cambian drásticamente el contraste, como la apariencia suave.<br>En el gráfico de cremallera mostrado anteriormente, observe la textura junto a las cremalleras. El ruido de la imagen se muestra porque los valores de umbral eran demasiado bajos para suprimir el ruido. |
-| **[!UICONTROL Monocromo]** | Seleccione esta opción para resaltar el brillo (intensidad) de la imagen con máscara de enfoque.<br>Anule la selección de esta opción para resaltar cada componente de color por separado. |
+| **[!UICONTROL Umbral]** | Requerido.<br>El umbral es un intervalo de contraste que se omite al aplicar el filtro Máscara de enfoque. Este efecto es importante para que no se introduzca ningún &quot;ruido&quot; en una imagen cuando se utilice este filtro. El intervalo de valores es de `0` a `255`, que es el número de pasos de brillo de una imagen en escala de grises. `0`=negro, `128`=50% gris y `255`=blanco.<br>Un valor de umbral de `12` ignora las ligeras variaciones en el brillo del tono de la piel para evitar agregar ruido, pero agrega contraste al borde de las áreas de contrastes, como cuando las pestañas tocan la piel.<br>Si tienes una foto de la cara de alguien, la máscara de enfoque afecta a las partes contrastadas de la imagen. Por ejemplo, donde las pestañas y la piel se juntan para crear una zona obvia de contraste, y la piel lisa en sí misma. Incluso la piel más suave muestra cambios sutiles en los valores de brillo. Si no utiliza un valor de umbral, el filtro acentúa estos cambios sutiles en los píxeles de la piel. A su vez, se crea un efecto ruidoso e indeseable mientras que el contraste en las pestañas aumenta, lo que aumenta la nitidez.<br>Para evitar este problema, se introduce un valor de umbral que indica al filtro que ignore los píxeles que no cambian drásticamente el contraste, como la apariencia suave.<br>En el gráfico de cremallera mostrado anteriormente, observe la textura junto a las cremalleras. El ruido de la imagen se muestra porque los valores de umbral eran demasiado bajos para suprimir el ruido. |
+| **[!UICONTROL Monocromo]** | Select para resaltar el brillo (intensidad) de la imagen con máscara de enfoque.<br>Anule la selección de esta opción para resaltar cada componente de color por separado. |
 
 Vea también [Enfoque de imágenes en Adobe Dynamic Media y en Image Server](/help/assets/assets/sharpening_images.pdf).
 
@@ -130,7 +131,7 @@ Al cargar archivos de imagen de PostScript (EPS), puede aplicarles formato de va
 | **[!UICONTROL Resolución (píxel/pulgada)]** | Determina la configuración de resolución. Esta configuración determina cuántos píxeles se muestran por pulgada en el archivo. |
 | **[!UICONTROL Espacio de color]** | · **[!UICONTROL Detectar automáticamente]** - Conserva el espacio de color del archivo.<br>· **[!UICONTROL Forzar como RGB]** - Se convierte al espacio de color de RGB.<br>· **[!UICONTROL Forzar como CMYK]** - Se convierte al espacio de color CMYK.<br>· **[!UICONTROL Forzar como escala de grises]** - Se convierte al espacio de color de escala de grises. |
 
-### Pestaña Photoshop {#photoshop-tab}
+### Pestaña Adobe Photoshop {#photoshop-tab}
 
 Puede crear plantillas a partir de archivos de Adobe® Photoshop®, mantener las capas, especificar cómo se asignan los nombres a las capas, extraer texto y especificar cómo se anclan las imágenes en las plantillas.
 
@@ -154,13 +155,13 @@ Puede elegir entre rasterizar los archivos, extraer palabras de búsqueda y vín
 | **[!UICONTROL Resolución (píxel/pulgada)]** | Determina la configuración de resolución. Esta configuración determina cuántos píxeles se muestran por pulgada en el archivo PDF. El valor predeterminado es 150. |
 | **[!UICONTROL Espacio de color]** | · **[!UICONTROL Detectar automáticamente]** - Mantiene el espacio de color del archivo PDF.<br>· **[!UICONTROL Forzar como RGB]** - Convierte al espacio de color RGB.<br>· **[!UICONTROL Forzar como CMYK]** - Convierte al espacio de color CMYK.<br>· **[!UICONTROL Forzar como escala de grises]** - Convierte al espacio de color de escala de grises. |
 
-### Pestaña Illustrator {#illustrator-tab}
+### Pestaña Adobe Illustrator {#illustrator-tab}
 
 Puede rasterizar archivos de Adobe Illustrator®, mantener fondos transparentes, elegir una resolución y elegir un espacio de color.
 
 Puede utilizar archivos de Adobe® Illustrator® (AI) en Adobe Dynamic Media. Adobe Dynamic Media ofrece comandos para configurar estos archivos a medida que se cargan.
 
-Al cargar archivos de imagen de Illustrator (AI), puede aplicarles formato de varias formas. Puede rasterizar los archivos, mantener el fondo transparente, elegir una resolución y elegir un espacio de color. Las opciones para dar formato a los archivos de PostScript y Illustrator están disponibles en la pantalla Cargar, en Opciones de PostScript y Opciones de Illustrator, en el cuadro Opciones del trabajo de carga.
+Al cargar archivos de imagen de Adobe Illustrator (AI), puede aplicarles formato de varias formas. Puede rasterizar los archivos, mantener el fondo transparente, elegir una resolución y elegir un espacio de color. Las opciones para dar formato a los archivos de PostScript y Adobe Illustrator están disponibles en la pantalla Cargar, en Opciones de PostScript y Opciones de Adobe Illustrator, en el cuadro Opciones del trabajo de carga.
 
 
 | Opción Illustrator | Descripción |
