@@ -26,18 +26,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: 4788121f6dab71ae6dcc34b7e552798e945b0b64
 workflow-type: tm+mt
-source-wordcount: '4676'
+source-wordcount: '4611'
 ht-degree: 3%
 ---
-# Titulares de carrusel{#carousel-banners}
+# Titulares de carrusel {#carousel-banners}
 
 Los titulares de carrusel permiten a los especialistas en marketing impulsar la conversión creando fácilmente contenido promocional giratorio interactivo y entregándolo en cualquier pantalla.
 
 Crear y modificar contenido destacado en titulares promocionales puede llevar mucho tiempo, lo que limita la capacidad de publicar rápidamente contenido nuevo o de segmentarlo. Los titulares de carrusel permiten crear o modificar rápidamente titulares giratorios. Puede añadir interactividad, como puntos interactivos que se vinculan a detalles del producto o recursos relacionados, y enviarlos a cualquier pantalla, lo que le permite introducir nuevo contenido promocional en el mercado más rápido.
 
-Los titulares de carrusel se designan mediante un titular con la palabra **[!UICONTROL CAROUSELSET]**
+Un titular con la palabra [!DNL Carousel] designa los titulares de carrusel **[!UICONTROL CAROUSELSET]**
 
 ![chlimage_1-438](assets/chlimage_1-438.png)
 
@@ -61,11 +61,11 @@ Reproducir un tutorial sobre [cómo se crean los titulares del carrusel](https:/
 
 ## Inicio rápido: Banners de carrusel {#quick-start-carousel-banners}
 
-Para ayudarle a ponerse en marcha rápidamente con titulares de carrusel:
+Para configurar los titulares del carrusel rápidamente:
 
 1. [Identificar variables de puntos interactivos y mapas de imagen](#identifying-hotspot-and-image-map-variables) (solo para clientes que usan Experience Manager Assets + Dynamic Media)
 
-   Comience identificando las variables dinámicas utilizadas por la implementación de vista rápida existente para que pueda introducir correctamente los puntos interactivos y los datos del mapa de imagen durante el proceso de creación del banner de carrusel en Adobe Experience Manager Assets.
+   Identifique las variables dinámicas utilizadas por la implementación de vista rápida existente para introducir correctamente los puntos interactivos y los datos de mapa de imagen durante la creación del banner de carrusel en Adobe Experience Manager Assets.
 
    >[!NOTE]
    >
@@ -81,7 +81,7 @@ Para ayudarle a ponerse en marcha rápidamente con titulares de carrusel:
 
 1. [Crear conjuntos de carrusel](#creating-carousel-sets).
 
-   En los conjuntos de carruseles, los usuarios navegan por las imágenes del titular y seleccionan zonas interactivas o mapas de imagen para acceder al contenido relevante.
+   En los conjuntos de carrusel, los usuarios navegan por las imágenes del titular y seleccionan zonas interactivas o mapas de imagen para acceder al contenido relevante.
 
    Para crear un conjunto de carrusel en Assets, seleccione **[!UICONTROL Crear]** y luego **[!UICONTROL Conjuntos de carrusel]**. Agregue recursos a cada diapositiva y seleccione **[!UICONTROL Guardar]**. También puede editar el aspecto y el comportamiento del carrusel directamente en el editor.
 
@@ -93,7 +93,7 @@ Para ayudarle a ponerse en marcha rápidamente con titulares de carrusel:
 
 1. [Publicar titulares de carrusel](#publishing-carousel-banners).
 
-   Publica un conjunto de carrusel como lo haría con cualquier recurso. En Assets, vaya al conjunto de carrusel, selecciónelo y seleccione **[!UICONTROL Publicar]**. La publicación de un conjunto de carrusel activa la URL y la cadena de incrustación.
+   Publique un conjunto de carrusel como lo haría con cualquier recurso. En Assets, vaya al conjunto de carrusel, selecciónelo y seleccione **[!UICONTROL Publicar]**. La publicación de un conjunto de carrusel activa la URL y la cadena de incrustación.
 
 1. Realice una de las siguientes acciones:
 
@@ -101,13 +101,13 @@ Para ayudarle a ponerse en marcha rápidamente con titulares de carrusel:
 
      * [Integrar el titular del carrusel con una vista rápida existente](#integrating-the-carousel-banner-with-an-existing-quickview). Si utiliza un sistema de administración de contenido web de terceros, debe integrar el nuevo banner de carrusel con la implementación de Quickview existente en su sitio web.
 
-   * [Agregar un banner de carrusel al sitio web en Experience Manager](/help/assets/adding-dynamic-media-assets-to-pages.md) Si es cliente de Experience Manager Sites, puede agregar el conjunto de carrusel directamente a la página en Experience Manager mediante el componente de medios interactivos.
+   * [Agregue un banner de carrusel a su sitio web en Experience Manager](/help/assets/adding-dynamic-media-assets-to-pages.md). Si es cliente de Experience Manager Sites, puede agregar el conjunto de carrusel directamente a la página en Experience Manager mediante el componente de medios interactivos.
 
 Para editar conjuntos de carrusel, consulte [edición de conjuntos de carrusel](#editing-carousel-sets). Además, puede ver y editar [propiedades del conjunto de carrusel](manage-assets.md#editing-properties).
 
 ## Identificación de variables de puntos interactivos y mapas de imagen {#identifying-hotspot-and-image-map-variables}
 
-Comience identificando las variables dinámicas utilizadas por la implementación de vista rápida existente para que pueda introducir correctamente los puntos interactivos o los datos del mapa de imagen durante el proceso de creación del conjunto de carrusel en Experience Manager Assets.
+Comience identificando variables dinámicas que la implementación de vista rápida existente utiliza para introducir correctamente puntos interactivos o datos de mapa de imagen durante la creación del conjunto de carrusel en Experience Manager Assets.
 
 Cuando añada puntos interactivos o mapas de imagen a una imagen de titular en Experience Manager Assets, asigne un SKU y variables adicionales opcionales a cada punto interactivo o mapa de imagen. Estas variables se utilizan más adelante para hacer coincidir puntos interactivos o mapas de imagen con contenido de vista rápida.
 
@@ -115,13 +115,13 @@ Cuando añada puntos interactivos o mapas de imagen a una imagen de titular en E
 >
 >Si es cliente de Experience Manager Assets o Media, publica la URL o el código incrustado y, a continuación, lo integra con el sistema de administración de contenido de terceros e identifica manualmente los puntos interactivos y los mapas de imagen.
 
-Es importante identificar correctamente el número y el tipo de variables que se asociarán a los datos de puntos interactivos o mapas de imagen. Cada punto interactivo o mapa de imagen añadido a una imagen de titular debe llevar suficiente información para identificar de forma inequívoca el producto en el sistema back-end existente. Al mismo tiempo, cada punto interactivo o mapa de imagen no debe incluir más datos de los necesarios. El motivo es que esto haría que el proceso de entrada de datos fuera demasiado complejo y la administración continua de puntos interactivos o mapas de imágenes fuera más propensa a errores.
+Es importante identificar el número y el tipo de variables correctamente para asociarlas a los datos de puntos interactivos o mapas de imagen. Cada punto interactivo o mapa de imagen añadido a una imagen de titular debe llevar suficiente información para identificar el producto de forma inequívoca en el sistema back-end existente. Al mismo tiempo, cada punto interactivo o mapa de imagen no debe incluir más datos de los necesarios. Esto hace que el proceso de entrada de datos sea más complejo y la administración continua de puntos interactivos o mapas de imágenes sea más difícil.
 
 Existen diferentes maneras de identificar un conjunto de variables que se utilizarán para los datos de puntos interactivos o mapas de imagen.
 
-A veces basta con consultar con los especialistas de TI responsables de la implementación de Quickview existente. Es probable que sepan cuál es el conjunto mínimo de datos necesario para identificar Quickview en el sistema. Sin embargo, normalmente también es posible analizar simplemente el comportamiento existente del código front-end.
+A veces basta con consultar con el equipo de TI responsable de la implementación de Quickview existente. Saben cuál es el conjunto mínimo de datos necesarios para identificar Quickview en el sistema. Sin embargo, es posible analizar el comportamiento existente del código front-end.
 
-La mayoría de las implementaciones de Quickview utilizan el siguiente paradigma:
+La mayoría de las implementaciones de Quickview utilizan el siguiente modelo:
 
 * El usuario activa un elemento de interfaz de usuario en el sitio web. Por ejemplo, al tocar un botón **[!UICONTROL Quickview]**.
 * El sitio web envía una solicitud Ajax al back-end para cargar los datos o el contenido de Quickview, si es necesario.
@@ -130,7 +130,7 @@ La mayoría de las implementaciones de Quickview utilizan el siguiente paradigma
 
 A continuación, el método consiste en visitar diferentes áreas del sitio web existente donde se ha implementado la función de vista rápida. Almacene en déclencheur la vista rápida y capture la URL de Ajax que envía la página web para cargar los datos o el contenido de la vista rápida.
 
-Normalmente no es necesario utilizar herramientas de depuración especializadas. Los navegadores web modernos cuentan con inspectores web que hacen un trabajo adecuado. A continuación se muestran algunos ejemplos de exploradores web que incluyen inspectores web:
+Normalmente no es necesario utilizar herramientas de depuración especializadas. Los exploradores web modernos cuentan con inspectores web que son suficientes. A continuación se muestran algunos ejemplos de exploradores web que incluyen inspectores web:
 
 * Para ver todas las solicitudes HTTP salientes en Google Chrome, presione F12 (Windows) o Comando-Opción-I (Mac) para abrir el panel Herramientas para desarrolladores y, a continuación, seleccione la pestaña Red.
 * En Firefox, puede activar el complemento Firebug pulsando F12 (Windows) o Comando-Opción-I (Mac) y utilizar su pestaña Red, o bien puede utilizar la herramienta Inspector integrada y su pestaña Red.
@@ -139,7 +139,7 @@ Cuando la monitorización de red está activada en el navegador, almacene en dé
 
 Ahora busque la URL de Ajax de vista rápida en el registro de red y copie la URL grabada para un análisis futuro. Normalmente, cuando se almacena en déclencheur la vista rápida, hay numerosas solicitudes que se envían al servidor. Normalmente, la URL de Ajax de vista rápida es una de las primeras en la lista. Tiene una parte de cadena de consulta o una ruta de acceso compleja y su tipo MIME de respuesta es `text/html`, `text/xml` o `text/javascript`.
 
-Durante este proceso, es importante visitar diferentes áreas del sitio web, con diferentes categorías y tipos de productos. El motivo es que las direcciones URL de Quickview tienen partes que son comunes para una categoría de sitio web determinada, pero que solo cambian si visita una zona diferente del sitio web.
+Durante este proceso, es importante visitar diferentes áreas del sitio web, con diferentes categorías y tipos de productos. Las direcciones URL de vista rápida tienen partes que son comunes para una categoría de sitio web determinada, pero que solo cambian si visita una zona diferente del sitio web.
 
 En el caso más simple, la única parte de la variable en la URL de vista rápida es el SKU del producto. En este caso, el valor SKU es el único fragmento de datos que necesita para añadir puntos interactivos o mapas de imagen a la imagen del titular.
 
@@ -153,10 +153,10 @@ Considere los siguientes ejemplos de direcciones URL de vista rápida y las vari
    <td>SKU único, encontrado en la cadena de consulta.</td>
    <td><p>Las direcciones URL de vista rápida registradas incluyen lo siguiente:</p>
     <ul>
-     <li><p><code>https://server/json?productId=866558&source=100</code></p> </li>
-     <li><p><code>https://server/json?productId=1196184&source=100</code></p> </li>
-     <li><p><code>https://server/json?productId=1081492&source=100</code></p> </li>
-     <li><p><code>https://server/json?productId=1898294&source=100</code></p> </li>
+     <li><p><code>https://server/json?productId=866558&amp;source=100</code></p> </li>
+     <li><p><code>https://server/json?productId=1196184&amp;source=100</code></p> </li>
+     <li><p><code>https://server/json?productId=1081492&amp;source=100</code></p> </li>
+     <li><p><code>https://server/json?productId=1898294&amp;source=100</code></p> </li>
     </ul> <p>La única parte de la variable en la dirección URL es el valor del parámetro de cadena de consulta <code>productId=</code> y es claramente un valor SKU. Por lo tanto, las zonas interactivas o los mapas de imagen solo necesitan campos SKU con valores como <code>866558,</code> <code>1196184,</code> <code>1081492,</code> <code>1898294.</code></p> </td>
   </tr>
   <tr>
@@ -172,9 +172,9 @@ Considere los siguientes ejemplos de direcciones URL de vista rápida y las vari
    <td>SKU e ID de categoría en la cadena de consulta.</td>
    <td><p>Las direcciones URL de vista rápida registradas incluyen lo siguiente:</p>
     <ul>
-     <li><p><code>https://server/quickView/product/?category=1100004&prodId=305466</code></p> </li>
-     <li><p><code>https://server/quickView/product/?category=1100004&prodId=310181</code></p> </li>
-     <li><p><code>https://server/quickView/product/?category=1740148&prodId=308706</code></p> </li>
+     <li><p><code>https://server/quickView/product/?category=1100004&amp;prodId=305466</code></p> </li>
+     <li><p><code>https://server/quickView/product/?category=1100004&amp;prodId=310181</code></p> </li>
+     <li><p><code>https://server/quickView/product/?category=1740148&amp;prodId=308706</code></p> </li>
     </ul> <p>En este caso, la dirección URL consta de dos partes diferentes. El SKU se almacena en el parámetro <code>prodId</code> y el ID de categoría en el parámetro <code>category=</code>.</p> <p>Como tal, las definiciones de mapa de imagen/punto interactivo son pares. Es decir, un valor SKU y una variable adicional llamada <code>categoryId</code>. Los pares resultantes son los siguientes:</p>
     <ul>
      <li><p>El SKU es <strong><code>305466</code></strong> y <code>categoryId</code> es <code>1100004</code>.</p> </li>
@@ -208,24 +208,24 @@ Para cargar titulares de imagen, consulte [Cargar recursos](/help/assets/manage-
 
    * Cerca de la mitad de la página, seleccione **[!UICONTROL Puntee para abrir el Selector de recursos]**.
 
-   Seleccione para seleccionar los recursos que desea incluir en el conjunto de carrusel. Los recursos seleccionados tienen un icono de marca de verificación sobre ellos. Cuando termine, cerca de la esquina superior derecha de la página, seleccione **[!UICONTROL Seleccionar]**.
+   Recursos de Select que desee incluir en el conjunto de carrusel. Los recursos seleccionados tienen un icono de marca de verificación sobre ellos. Cuando termine, cerca de la esquina superior derecha de la página, seleccione **[!UICONTROL Select]**.
 
-   Con el Selector de recursos, puede buscar recursos escribiendo una palabra clave y pulsando o haciendo clic en **[!UICONTROL Retorno]**. También puede aplicar filtros para restringir los resultados de búsqueda. Puede filtrar por ruta, colección, tipo de archivo y etiqueta. Seleccione el filtro y, a continuación, seleccione el icono **[!UICONTROL Filtro]** en la barra de herramientas. Para cambiar la vista, pulse el icono Ver y seleccione **[!UICONTROL Vista de columna]**, **[!UICONTROL Vista de tarjeta]** o **[!UICONTROL Vista de lista]**.
+   Con el Selector de recursos, puede buscar recursos escribiendo una palabra clave y pulsando o haciendo clic en **[!UICONTROL Retorno]**. Para restringir los resultados de búsqueda, aplique filtros. Puede filtrar por ruta, colección, tipo de archivo y etiqueta. Select el filtro y, a continuación, seleccione el icono **[!UICONTROL Filtro]** en la barra de herramientas. Para cambiar la vista, pulse el icono Ver y seleccione **[!UICONTROL Vista de columna]**, **[!UICONTROL Vista de tarjeta]** o **[!UICONTROL Vista de lista]**.
 
    Consulte [Trabajar con selectores](/help/assets/working-with-selectors.md) para obtener más información.
 
-1. Siga agregando diapositivas hasta que haya agregado todas las imágenes por las que desea girar en el conjunto de carrusel.
+1. Continúe añadiendo diapositivas. Añada todas las imágenes por las que desee girar en el conjunto de carrusel.
 1. (Opcional) Realice una de las siguientes acciones:
 
-   * Si es necesario, arrastre la diapositiva para reorganizar las imágenes en la lista establecida.
+   * Si es necesario, arrastre las diapositivas para reordenar las imágenes en la lista de conjuntos.
    * Para eliminar una imagen, selecciónela y, a continuación, seleccione **[!UICONTROL Eliminar diapositiva]** en la barra de herramientas.
 
    * Para aplicar un ajuste preestablecido, cerca de la esquina superior derecha de la página, seleccione la lista desplegable de ajustes preestablecidos y, a continuación, seleccione un ajuste preestablecido para aplicarlo a la vez.
 
-   Para eliminar una diapositiva, selecciónela y, en la barra de herramientas, seleccione **[!UICONTROL Eliminar diapositiva]**. Para mover una diapositiva, seleccione el icono de reordenar y mantenga pulsado y desplácese hasta la ubicación deseada.
+   Para eliminar una diapositiva, selecciónela y, en la barra de herramientas, seleccione **[!UICONTROL Eliminar diapositiva]**. Para mover una diapositiva, seleccione y mantenga pulsado el icono de reordenar y muévalo a la ubicación deseada.
 
 1. Después de agregar las imágenes en las diapositivas, puede agregar un punto interactivo, un mapa de imagen o ambos a la imagen. Ver [Agregar puntos interactivos o mapas de imagen a un titular de imagen](#adding-hotspots-or-image-maps-to-an-image-banner).
-1. Puede cambiar el diseño visual y el comportamiento de los conjuntos de carrusel. Seleccione las pestañas **[!UICONTROL Comportamiento]** y **[!UICONTROL Apariencia]** y ajuste el aspecto del titular del carrusel o el comportamiento de los componentes específicos. Consulte [Administrar ajustes preestablecidos de visor](/help/assets/viewer-presets.md) para obtener más información sobre cómo usar el editor de visor.
+1. Puede cambiar el diseño visual y el comportamiento de los conjuntos de carrusel. Select usa las pestañas **[!UICONTROL Comportamiento]** y **[!UICONTROL Apariencia]** y ajusta el aspecto del banner del carrusel o el comportamiento de los componentes específicos. Consulte [Administrar ajustes preestablecidos de visor](/help/assets/viewer-presets.md) para obtener más información sobre cómo usar el editor de visor.
 
    >[!NOTE]
    >
@@ -241,7 +241,7 @@ Para cargar titulares de imagen, consulte [Cargar recursos](/help/assets/manage-
 
    También puede obtener una vista previa del aspecto del titular del carrusel. Ver [(Opcional) Vista previa de los titulares del carrusel](#optional-previewing-carousel-banners).
 
-1. Seleccione **[!UICONTROL Guardar]** cuando termine.
+1. Select **[!UICONTROL Guardar]** cuando finalice.
 
 ## Adición de puntos interactivos o mapas de imagen a un titular de imagen {#adding-hotspots-or-image-maps-to-an-image-banner}
 
@@ -253,7 +253,7 @@ Ver [Fragmento de experiencia](/help/sites-authoring/experience-fragments.md).
 
 >[!NOTE]
 >
->Las herramientas de uso compartido de medios sociales del titular del carrusel no son compatibles cuando se incrusta el visualizador en un fragmento de experiencia.
+>Las herramientas de uso compartido de medios sociales en los titulares del carrusel no son compatibles cuando se incrusta el visualizador en un fragmento de experiencia.
 >
 >Para solucionar este problema, puede utilizar o crear ajustes preestablecidos de visualizador que no tengan herramientas de uso compartido de medios sociales. Estos ajustes preestablecidos de visualizador le permiten incrustarlo correctamente en los fragmentos de experiencias.
 
@@ -278,8 +278,8 @@ Consulte también [Agregar mapas de imagen](/help/assets/image-maps.md).
 **Para agregar puntos interactivos o mapas de imagen a un titular de imagen:**
 
 1. En Assets, vaya al conjunto de carrusel que desee hacer interactivo.
-1. Seleccione el conjunto de carrusel y seleccione **[!UICONTROL Editar]**. Se abre el Editor del visor de carrusel.
-1. Seleccione la diapositiva que desea convertir en interactiva.
+1. Select el conjunto de carrusel y seleccione **[!UICONTROL Editar]**. Se abre el Editor del visor de carrusel.
+1. Select muestra la diapositiva que desea hacer interactiva.
 1. Cerca de la esquina superior izquierda de la página, seleccione **[!UICONTROL punto interactivo]** o **[!UICONTROL mapa de imagen]**.
 1. Realice una de las acciones siguientes:
 
@@ -288,23 +288,23 @@ Consulte también [Agregar mapas de imagen](/help/assets/image-maps.md).
 
    Si es necesario, arrastre el punto interactivo o el mapa de imagen a una nueva ubicación. Añada más puntos interactivos o mapas de imagen según sea necesario.
 
-   Para eliminar un punto interactivo o un mapa de imagen, seleccione la pestaña **[!UICONTROL Acciones]**. En el encabezado **[!UICONTROL Mapas y zonas interactivas]**, del menú desplegable **[!UICONTROL Tipo seleccionado]**, seleccione el nombre de la zona interactiva o del mapa de imagen que desea eliminar. Seleccione el icono **[!UICONTROL Papelera]** junto al menú y, a continuación, seleccione **[!UICONTROL Eliminar]**.
+   Para eliminar un punto interactivo o un mapa de imagen, seleccione la pestaña **[!UICONTROL Acciones]**. En el encabezado **[!UICONTROL Mapas y zonas interactivas]**, del menú desplegable **[!UICONTROL Tipo seleccionado]**, seleccione el nombre de la zona interactiva o del mapa de imagen que desea eliminar. Select muestra el icono **[!UICONTROL Papelera]** junto al menú y, a continuación, selecciona **[!UICONTROL Eliminar]**.
 
-1. En el campo de texto Nombre, escriba el nombre del punto interactivo o del mapa de imagen. Este nombre también aparece en la lista desplegable **[!UICONTROL Mapas y puntos interactivos]**. Proporcionar un nombre facilita la identificación del punto interactivo o el mapa de imagen si decide cambiarlo en el futuro.
+1. En el campo de texto Nombre, escriba el nombre del punto interactivo o del mapa de imagen. Este nombre también aparece en la lista desplegable **[!UICONTROL Puntos interactivos y mapas]**. Proporcionar un nombre facilita la identificación del punto interactivo o el mapa de imagen. Puede cambiarlo en el futuro si es necesario.
 1. Realice una de las siguientes acciones en la ficha **[!UICONTROL Acciones]**:
 
-   * Seleccione **[!UICONTROL Quickview]**.
+   * Select **[!UICONTROL Quickview]**.
 
-     * Si es cliente de Experience Manager Sites, seleccione el icono Selector de productos (lupa) para abrir la página Seleccionar producto. Seleccione el producto que desea utilizar y, a continuación, seleccione la marca de verificación en la esquina superior derecha de la página para poder volver al editor de banners de carrusel.
+     * Si es cliente de Experience Manager Sites, seleccione el icono Selector de productos (lupa) para abrir la página Producto de Select. Select especifica el producto que desea utilizar y, a continuación, seleccione la marca de verificación en la esquina superior derecha de la página para poder volver al editor de banners de carrusel.
      * Si no es cliente de Experience Manager Sites
 
        * Consulte [Identificar variables de puntos interactivos](#identifying-hotspot-and-image-map-variables) si desea definir estas variables.
        * A continuación, introduzca manualmente el valor SKU. En el campo de texto Valor de SKU, escriba la SKU del producto (unidad de stock), que es un identificador único para cada producto o servicio distinto que ofrece. El valor de SKU introducido rellena automáticamente la parte variable de la plantilla de vista rápida para que el sistema sepa que debe asociar el punto interactivo tocado con la vista rápida de una SKU en particular.
-       * (Opcional) Si hay otras variables dentro de la vista rápida que debe usar para identificar aún más un producto, seleccione **[!UICONTROL Agregar variable genérica]**. En el campo de texto, especifique una variable adicional. Por ejemplo, category=Mens es una variable agregada.
+       * (Opcional) Si hay otras variables dentro de la vista rápida que debe usar para identificar un producto con más detalle, seleccione **[!UICONTROL Agregar variable genérica]**. En el campo de texto, especifique una variable adicional. Por ejemplo, category=Menswear es una variable añadida.
 
        * Consulte [Trabajar con selectores](/help/assets/working-with-selectors.md) para obtener más información.
 
-   * Seleccione **[!UICONTROL Hipervínculo]**.
+   * Select **[!UICONTROL hipervínculo]**.
 
      * Si es cliente de Experience Manager Sites, seleccione el icono Selector de sitio (carpeta) para ir a una dirección URL.
        >[!NOTE]
@@ -317,9 +317,9 @@ Consulte también [Agregar mapas de imagen](/help/assets/image-maps.md).
 
    Consulte [Uso de selectores](/help/assets/working-with-selectors.md) para obtener más información.
 
-   * Seleccione **[!UICONTROL Fragmento de experiencia]**.
+   * Select **[!UICONTROL Fragmento de experiencia]**.
 
-     * Si es cliente de Experience Manager Sites, seleccione el icono Buscar (lupa) para abrir la página Fragmento de experiencia. Seleccione el fragmento de experiencia que desee usar y, a continuación, seleccione **[!UICONTROL Seleccionar]** en la esquina superior derecha de la página para poder volver a la página de administración de puntos interactivos.
+     * Si es cliente de Experience Manager Sites, seleccione el icono Buscar (lupa) para abrir la página Fragmento de experiencia. Select usa el fragmento de experiencia que quieras usar y luego selecciona **[!UICONTROL Select]** en la esquina superior derecha de la página para poder volver a la página de administración de puntos interactivos.
        Ver [Fragmentos de experiencias](/help/sites-authoring/experience-fragments.md).
 
      * Especifique la anchura y altura del fragmento de experiencia tal como aparece en el banner.
@@ -332,7 +332,7 @@ Consulte también [Agregar mapas de imagen](/help/assets/image-maps.md).
 
    ![experience_fragment-carouselbanner](assets/experience_fragment-carouselbanner.png)
 
-   También puede obtener una vista previa del aspecto del titular del carrusel. Consulte [&#x200B; (Opcional) Vista previa de los titulares del carrusel](#optional-previewing-carousel-banners).
+   También puede obtener una vista previa del aspecto del titular del carrusel. Consulte [ (Opcional) Vista previa de los titulares del carrusel](#optional-previewing-carousel-banners).
 
 1. Seleccione **[!UICONTROL Guardar]**.
 1. Publique el conjunto de carrusel. Al publicar, se crea el código incrustado o la dirección URL que puede utilizar en la página del sitio web. Si es cliente de Experience Manager Sites, puede agregar el conjunto de carrusel directamente a la página web.
@@ -361,9 +361,9 @@ Puede realizar varias tareas de edición en los conjuntos de carrusel, como las 
 1. Realice una de las siguientes acciones:
 
    * Pase el ratón sobre un recurso de conjunto de carrusel y luego seleccione **[!UICONTROL Editar]** (icono de lápiz).
-   * Pase el ratón sobre un recurso de conjunto de carrusel, seleccione **[!UICONTROL Seleccionar]** (icono de marca de verificación) y, a continuación, seleccione **[!UICONTROL Editar]** en la barra de herramientas.
+   * Pase el ratón sobre un recurso de conjunto de carrusel, seleccione **[!UICONTROL Select]** (icono de marca de verificación) y, a continuación, seleccione **[!UICONTROL Editar]** en la barra de herramientas.
 
-   * Seleccione un recurso de conjunto de carrusel y, a continuación, en la esquina superior izquierda de la página, seleccione **[!UICONTROL Editar]** (icono de lápiz).
+   * Select es un recurso de conjunto de carrusel. A continuación, en la esquina superior izquierda de la página, seleccione **[!UICONTROL Editar]** (icono de lápiz).
 
 1. Para editar el conjunto de carrusel, realice una de las siguientes acciones:
 
@@ -384,11 +384,11 @@ Puede realizar varias tareas de edición en los conjuntos de carrusel, como las 
 
 ## (Opcional) Previsualizar titulares de carrusel {#optional-previewing-carousel-banners}
 
-Puede usar Vista previa para ver cómo aparece el banner del carrusel para los clientes y probar los puntos interactivos de los banners del carrusel y los mapas de imagen para asegurarse de que se comportan según lo esperado.
+Puede usar Vista previa para ver cómo se muestra el banner del carrusel a los clientes. Para asegurarse de que se comportan según lo esperado, pruebe los puntos interactivos de los titulares del carrusel y los mapas de imagen.
 
 Cuando esté satisfecho con el titular del carrusel, puede publicarlo.
 Ver [Incrustación del visor de vídeo o de imágenes en una página web](/help/assets/embed-code.md).
-Ver [URL de vinculación a su aplicación web](/help/assets/linking-urls-to-yourwebapplication.md). El método de vinculación basado en URL no es posible si el contenido interactivo tiene vínculos con direcciones URL relativas, especialmente vínculos a páginas de Experience Manager Sites.
+Ver [URL de vinculación a su aplicación web](/help/assets/linking-urls-to-yourwebapplication.md). El método de vinculación basado en URL no es posible si el contenido interactivo tiene vínculos con direcciones URL relativas, como vínculos a páginas de Experience Manager Sites.
 Consulte [Agregar Dynamic Media Assets a las páginas](/help/assets/adding-dynamic-media-assets-to-pages.md).
 
 Puede obtener una vista previa de los titulares de carrusel desde el Editor de carrusel (método preferido) o desde la lista **[!UICONTROL Visores]**.
@@ -402,14 +402,14 @@ Puede obtener una vista previa de los titulares de carrusel desde el Editor de c
    ![experience_fragment-carouselbanner-viewerdropdown](assets/experience_fragment-carouselbanner-viewerdropdown.png)
 
 1. Seleccione **[!UICONTROL Vista previa]**.
-1. Seleccione las zonas interactivas o los mapas de imagen de la imagen para poder probar sus acciones asociadas.
+1. Select usa las zonas interactivas o los mapas de imagen de la imagen para poder probar sus acciones asociadas.
 
 **Para obtener una vista previa de los titulares de carrusel de la lista de visores:**
 
 1. En **[!UICONTROL Assets]**, navegue hasta un banner de carrusel existente que haya creado y seleccione para abrirlo.
 1. Cerca de la esquina superior izquierda de la página Vista previa, seleccione el icono Contenido.
 1. En la lista **[!UICONTROL Visualizadores]** del panel situado en la parte izquierda de la página, seleccione el nombre del ajuste preestablecido del visualizador de banners de carrusel que desee utilizar.
-1. Seleccione las zonas interactivas o los mapas de imagen de la imagen para poder probar sus acciones asociadas.
+1. Select usa las zonas interactivas o los mapas de imagen de la imagen para poder probar sus acciones asociadas.
 
 ## Publicar titulares de carrusel {#publishing-carousel-banners}
 
@@ -429,9 +429,9 @@ Después de cargar imágenes de titular para crear un carrusel, añadir zonas in
 
 >[!NOTE]
 >
->Si es cliente de Experience Manager Sites, puede agregar el titular del carrusel directamente a la página arrastrando el componente Medios interactivos a la página. Consulte [Agregar recursos de Dynamic Media a las páginas](/help/assets/adding-dynamic-media-assets-to-pages.md).
+>Si es cliente de Experience Manager Sites, puede agregar el titular del carrusel directamente a la página arrastrando el componente Medios interactivos a la página. Consulte [Agregar Dynamic Media Assets a las páginas](/help/assets/adding-dynamic-media-assets-to-pages.md).
 
-Sin embargo, si es cliente independiente de Experience Manager Assets, puede añadir manualmente el banner de carrusel a la página de aterrizaje del sitio web como se describe en esta sección.
+Sin embargo, si es cliente independiente de Experience Manager Assets, puede agregar manualmente el banner de carrusel a la página de aterrizaje del sitio web como se describe en esta sección.
 
 1. Copie el código incrustado del conjunto de carrusel publicado.
 Ver [Incrustar el vídeo o el Visor de imágenes en una página web](/help/assets/embed-code.md).
@@ -445,7 +445,7 @@ El código incrustado copiado es adaptable, por lo que debe ajustarse automátic
 >
 >Este paso solo se aplica si es cliente independiente de Experience Manager Assets.
 
-El último paso de este proceso es integrar el banner de carrusel con una implementación de Quickview existente en su sitio web. Cada implementación de Quickview es única y se necesita un enfoque específico que implique la asistencia de un profesional de TI front-end.
+El último paso de este proceso es integrar el banner de carrusel con una implementación de Quickview existente en su sitio web. Cada implementación de Quickview es única y se necesita un enfoque específico que implique la asistencia del equipo de TI front-end.
 
 La implementación de Quickview existente normalmente representa una cadena de acciones interrelacionadas que se producen en la página web en el siguiente orden:
 
@@ -457,9 +457,9 @@ La implementación de Quickview existente normalmente representa una cadena de a
 1. De forma opcional, el código front-end convierte los datos de vista rápida cargados en una representación de HTML.
 1. El código front-end muestra un cuadro de diálogo o panel modal y procesa el contenido de HTML en la pantalla para el usuario final.
 
-Estas llamadas no representan llamadas de API públicas independientes a las que la lógica de página web puede llamar desde un paso arbitrario. En su lugar, es una llamada encadenada en la que cada paso siguiente se oculta en la última fase (llamada de retorno) del paso anterior.
+Estas llamadas no representan llamadas de API públicas independientes a las que la lógica de la página web puede llamar desde un paso arbitrario. En su lugar, es una llamada encadenada en la que cada paso siguiente se oculta en la última fase (llamada de retorno) del paso anterior.
 
-Al mismo tiempo que el banner de carrusel reemplaza el paso 1 y parcialmente el paso 2, cuando un usuario toque un punto interactivo o un mapa de imagen dentro del banner de carrusel, el visualizador se encargará de esta interacción. El visor devuelve un evento a la página web que contiene todos los datos de puntos interactivos o mapas de imagen añadidos anteriormente.
+Cuando un usuario toque un punto interactivo o un mapa de imagen dentro del titular del carrusel, el visor se encargará de la interacción y reemplazará los pasos 1 y 2 en parte. El visor devuelve un evento a la página web que contiene todos los datos de puntos interactivos o mapas de imagen añadidos anteriormente.
 
 En un controlador de eventos de este tipo, el código front-end hace lo siguiente:
 
@@ -475,7 +475,7 @@ El proceso de construir la URL de vista rápida es opuesto al proceso utilizado 
 
 Ver [Identificar variables de puntos interactivos y mapas de imagen](#identifying-hotspot-and-image-map-variables).
 
-El último paso para almacenar en déclencheur la URL de vista rápida y activar el panel de vista rápida muy probablemente requiera la asistencia de una persona de TI front-end de su departamento de TI. Tienen los conocimientos necesarios para saber cómo almacenar en déclencheur con precisión la implementación de Quickview desde el paso adecuado, teniendo una URL de Quickview lista para usar.
+El último paso para almacenar en déclencheur la URL de vista rápida y activar el panel de vista rápida requiere la asistencia del equipo de TI front-end de su departamento de TI. Saben cómo almacenar en déclencheur la implementación de Quickview con precisión desde el paso adecuado. Tienen una URL de vista rápida lista para usar.
 
 ## Creación de ventanas emergentes personalizadas con Quickview {#using-quickviews-to-create-custom-pop-ups}
 
