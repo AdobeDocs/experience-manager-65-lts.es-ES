@@ -27,10 +27,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: d74a0ca06e91959f1df22afe233214d51dd18eb0
 workflow-type: tm+mt
-source-wordcount: '429'
-ht-degree: 10%
+source-wordcount: '422'
+ht-degree: 9%
 ---
 # Uso de Dynamic Media {#working-with-dynamic-media}
 
@@ -46,7 +46,7 @@ El software ofrece experiencias de visualización interactivas, como zoom, giro 
 
 ## Qué puede hacer con el software {#what-you-can-do-with-dynamic-media}
 
-El software permite administrar los recursos antes de publicarlos. [Trabajar con recursos digitales](manage-assets.md) explica en detalle cómo usar recursos en general. Los temas generales incluyen cargar, descargar, editar y publicar recursos; ver y editar propiedades y buscar recursos.
+El software permite administrar los recursos antes de publicarlos. [Trabajar con recursos digitales](manage-assets.md) explica cómo trabajar con recursos en general. Los temas generales incluyen carga, descarga, edición y publicación de recursos; visualización y edición de propiedades; y búsqueda de recursos.
 
 Las funciones solo de Dynamic Media incluyen lo siguiente:
 
@@ -59,7 +59,7 @@ Las funciones solo de Dynamic Media incluyen lo siguiente:
 
 * [Conjuntos de giros](spin-sets.md)
 * [Vídeo](video.md)
-* [Entrega de recursos de Dynamic Media](delivering-dynamic-media-assets.md)
+* [Proporcione Dynamic Media Assets](delivering-dynamic-media-assets.md)
 * [Administración de recursos](managing-assets.md)
 * [Creación de ventanas emergentes personalizadas con Quickview](custom-pop-ups.md)
 
@@ -71,7 +71,7 @@ Consulte también [Configuración de Dynamic Media](administering-dynamic-media.
 
 ## Dynamic Media habilitado frente a Dynamic Media deshabilitado {#dynamic-media-on-versus-dynamic-media-off}
 
-Puede comprobar si el software está activado (activado) por las siguientes características:
+Las siguientes características indican si el software está habilitado (activado):
 
 * Las representaciones dinámicas están disponibles al descargar o previsualizar recursos.
 * Hay disponibles conjuntos de imágenes, conjuntos de giros y conjuntos de medios mixtos.
@@ -93,13 +93,13 @@ Los conjuntos de imágenes, los conjuntos de giros y los conjuntos de medios mix
 
 ### Representaciones PTIFF {#ptiff-renditions}
 
-Los recursos habilitados para Dynamic Media incluyen `pyramid.tiffs`.
+Assets habilitado para Dynamic Media incluye `pyramid.tiff`.
 
 ![chlimage_1-360](assets/chlimage_1-360.png)
 
 ### Cambio de vistas de recursos {#asset-views-change}
 
-Con el software habilitado, puede acercar y alejar haciendo clic en los botones `+` y `-`. También puede hacer clic en para ampliar una zona concreta. Revertir le lleva a la versión original y puede hacer que la imagen de pantalla completa haciendo clic en las flechas diagonales. Con el software habilitado, tiene este aspecto:
+Con el software habilitado, puede acercar y alejar haciendo clic en los botones `+` y `-`. También puede hacer clic en para ampliar una zona determinada. Revertir restaura la versión original y puede hacer que la imagen aparezca en pantalla completa haciendo clic en las flechas diagonales. Con el software habilitado, la interfaz aparece de la siguiente manera:
 
 ![chlimage_1-361](assets/chlimage_1-361.png)
 

@@ -22,17 +22,17 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: d74a0ca06e91959f1df22afe233214d51dd18eb0
 workflow-type: tm+mt
-source-wordcount: '206'
+source-wordcount: '195'
 ht-degree: 3%
 ---
-# Activar la protección de vínculos interactivos en Dynamic Media {#activating-hotlink-protection-in-dynamic-media}
+# Configuración de la protección de los vínculos interactivos de Dynamic Media {#activating-hotlink-protection-in-dynamic-media}
 
-La vinculación activa se produce cuando un sitio web de terceros utiliza código HTML para mostrar una imagen del sitio web. Utilizan el ancho de banda cada vez que se solicita la imagen, ya que el explorador del visitante accede a ella directamente desde el servidor. La protección de vínculos interactivos *protection* es un método para evitar que otros sitios web se vinculen directamente a imágenes, CSS o JavaScript en sus páginas web. Este tipo de escudo ayuda a reducir el uso innecesario del ancho de banda en su cuenta de Dynamic Media.
+Los vínculos interactivos se dan cuando un sitio web de terceros utiliza código HTML para mostrar una imagen del sitio web. El ancho de banda se consume cada vez que se solicita la imagen porque el explorador del visitante accede a ella directamente desde el servidor. La protección de vínculos interactivos *protection* es un método para evitar que otros sitios web se vinculen directamente a imágenes, CSS o JavaScript en sus páginas web. Esta configuración ayuda a reducir el uso innecesario del ancho de banda en la cuenta de Dynamic Media.
 
 [Atención al cliente de Experience Manager](https://experienceleague.adobe.com/es?support-solution=Experience+Manager?lang=es#support) puede configurar un filtro de referente en el nivel CDN (red de distribución de contenido) para que el contenido de Dynamic Media solo se ofrezca a los sitios web de su lista de sitios web permitidos para el dominio.
 
 >[!NOTE]
 >
->Esta función requiere que utilice la CDN predeterminada que está integrada en Adobe Experience Manager Dynamic Media. Esta función no admite ninguna otra CDN personalizada. Para activar la protección de vínculos interactivos, un administrador debe crear un ticket de asistencia al cliente de Adobe para solicitar el cambio de configuración a su cuenta de Dynamic Media. La activación de la protección de vínculos interactivos no supone ningún coste adicional.
+>Esta función requiere que utilice la CDN estándar incluida con Adobe Experience Manager Dynamic Media. Esta función no admite ninguna otra CDN personalizada. Para activar la protección de los vínculos interactivos, un administrador debe enviar un ticket a Asistencia al cliente de Adobe para solicitar el cambio de configuración a su cuenta de Dynamic Media. La activación de la protección de los vínculos interactivos no supone ningún coste adicional.

@@ -28,16 +28,16 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: d74a0ca06e91959f1df22afe233214d51dd18eb0
 workflow-type: tm+mt
-source-wordcount: '2299'
-ht-degree: 7%
+source-wordcount: '2285'
+ht-degree: 5%
 ---
 # Conjuntos de imágenes {#image-sets}
 
 Los conjuntos de imágenes proporcionan a los usuarios una experiencia de visualización integrada, en la que pueden ver diferentes vistas de un elemento seleccionando una imagen en miniatura. Los conjuntos de imágenes permiten presentar vistas alternativas de un elemento y el visor ofrece herramientas de zoom para examinar las imágenes de cerca.
 
-Los conjuntos de imágenes se designan mediante un banner con la palabra `IMAGESET`. Además, si se publica el conjunto de imágenes, se muestra la fecha de publicación, indicada por el icono **[!UICONTROL Mundo]**, junto con la fecha de la última modificación, indicada por el icono **[!UICONTROL Lápiz]**.
+Un titular con la palabra `IMAGESET` designa conjuntos de imágenes. Además, si se publica el conjunto de imágenes, la fecha de publicación, indicada por el icono **[!UICONTROL Mundo]**, se muestra en el titular junto con la fecha de la última modificación, indicada por el icono **[!UICONTROL Lápiz]**.
 
 ![Conjunto de imágenes](assets/chlimage_1-339.png)
 
@@ -45,7 +45,7 @@ En el conjunto de imágenes, también puede crear muestras creando un conjunto d
 
 Esta aplicación es útil para cuando desea mostrar un elemento en un color, patrón o acabado diferente. Para crear un conjunto de imágenes con muestras de color, necesita una imagen para cada color, trama o acabado diferente que desee presentar a los usuarios. También necesita una muestra de color, trama o acabado para cada color, trama o acabado.
 
-Por ejemplo, supongamos que desea presentar imágenes de mayúsculas con diferentes listas de colores; las listas son rojas, verdes y azules. En este caso, necesitas tres inyecciones de la misma gorra. Necesitas un tiro con un rojo, uno con un verde, y uno con un pico azul. También necesita una muestra de color rojo, verde y azul. Las muestras de color sirven como miniaturas que los usuarios seleccionan en el Visor de conjuntos de muestras para ver el límite rojo, verde o azul.
+Por ejemplo, supongamos que desea presentar imágenes de mayúsculas con diferentes listas de colores; las listas son rojas, verdes y azules. En este caso, necesitas tres inyecciones de la misma gorra. Necesitas una de pico rojo, una de pico verde, y una de pico azul. También necesita una muestra de color rojo, verde y azul. Las muestras de color sirven como miniaturas que los usuarios seleccionan en el Visor de conjuntos de muestras para ver el límite rojo, verde o azul.
 
 >[!NOTE]
 >
@@ -68,7 +68,7 @@ Consulte también [Limitaciones de Dynamic Media](/help/assets/limitations.md).
 
 1. [Cargue sus imágenes de origen principales para varias vistas](#uploading-assets-in-image-sets).
 
-   Comience por cargar las imágenes de los conjuntos de imágenes. Cuando elija imágenes, recuerde que los clientes pueden aplicar zoom a las imágenes en el Visor de conjuntos de imágenes. Asegúrese de que las imágenes tengan al menos 2000 píxeles en la dimensión más grande para obtener un detalle de zoom óptimo. Dynamic Media puede procesar imágenes de hasta 25 MP (megapíxeles) cada una. Por ejemplo, puede utilizar una imagen de 5000 x 5000 MP o cualquier otra combinación de tamaño de hasta 25 MP.
+   Comience por cargar las imágenes de los conjuntos de imágenes. Cuando elija imágenes, recuerde que los clientes pueden aplicar zoom a las imágenes en el Visor de conjuntos de imágenes. Asegúrese de que las imágenes tengan al menos 2000 píxeles de la dimensión más grande para obtener un detalle de zoom óptimo. Dynamic Media puede procesar imágenes de hasta 25 MP (megapíxeles) cada una. Por ejemplo, utilice una imagen de 5000 x 5000 píxeles o cualquier otra combinación de tamaño de hasta 25 MP.
 
    Consulte [Dynamic Media - Formatos de imagen rasterizada admitidos](/help/assets/assets-formats.md#supported-raster-image-formats-dynamic-media) para obtener una lista de los formatos admitidos por los conjuntos de imágenes.
 
@@ -85,7 +85,7 @@ Consulte también [Limitaciones de Dynamic Media](/help/assets/limitations.md).
    >
    >IPS (Image Production System) crea los conjuntos de lotes como parte de la ingesta de recursos y solo están disponibles en el modo Dynamic Media - Scene7.
 
-   Consulte [Preparar recursos de conjuntos de imágenes para cargar y cargar sus archivos](#uploading-assets-in-image-sets).
+   Consulte [Preparar Assets de conjunto de imágenes para cargar sus archivos](#uploading-assets-in-image-sets).
 
    Consulte [Trabajar con selectores](/help/assets/working-with-selectors.md).
 
@@ -98,19 +98,19 @@ Consulte también [Limitaciones de Dynamic Media](/help/assets/limitations.md).
 1. (Opcional) [Ver un conjunto de imágenes](/help/assets/image-sets.md#viewing-image-sets) creado mediante ajustes preestablecidos de conjunto por lotes.
 1. [Previsualizar conjuntos de imágenes](/help/assets/previewing-assets.md).
 
-   Seleccione el conjunto de imágenes y podrá previsualizarlo. Seleccione los iconos de miniaturas para examinar el conjunto de imágenes en el visor seleccionado. Puede elegir diferentes visores en el menú **[!UICONTROL Visualizadores]**, disponible en el menú desplegable del carril izquierdo.
+   Select el conjunto de imágenes y puede previsualizarlo. Select muestra los iconos de miniaturas para que pueda examinar el conjunto de imágenes en el visor seleccionado. Puede elegir diferentes visores en el menú **[!UICONTROL Visualizadores]**, disponible en el menú desplegable del carril izquierdo.
 
 1. [Publicar un conjunto de imágenes](/help/assets/publishing-dynamicmedia-assets.md).
 
-   La publicación de un conjunto de imágenes activa la URL y el código incrustado. Además, debe [publicar cualquier ajuste preestablecido de visor personalizado](/help/assets/managing-viewer-presets.md) que haya creado. Los ajustes preestablecidos de visualizador listos para usar ya se han publicado.
+   La publicación de un conjunto de imágenes activa la URL y el código incrustado. Además, debe [publicar cualquier ajuste preestablecido de visor personalizado](/help/assets/managing-viewer-presets.md) que haya creado. Los ajustes preestablecidos de visor estándar ya se han publicado.
 
-1. [Vincular direcciones URL a la aplicación web](/help/assets/linking-urls-to-yourwebapplication.md) o [Incrustar el visor de vídeo o de imágenes](/help/assets/embed-code.md).
+1. [Vincular URL a su aplicación web](/help/assets/linking-urls-to-yourwebapplication.md) o [Incrustar el vídeo o Adobe Image Viewer](/help/assets/embed-code.md).
 
    Experience Manager Assets crea llamadas de URL para conjuntos de imágenes y las activa después de publicar los conjuntos de imágenes. Puede copiar estas direcciones URL al previsualizar los recursos. También puede incrustarlos en el sitio web.
 
    Seleccione el conjunto de imágenes y, a continuación, en el menú desplegable del carril izquierdo, seleccione **[!UICONTROL Visualizadores]**.
 
-   Ver [Vincular un conjunto de imágenes a una página web](/help/assets/linking-urls-to-yourwebapplication.md) e [Incrustar el visor de imágenes o vídeos](/help/assets/embed-code.md).
+   Ver [Vincular un conjunto de imágenes a una página web](/help/assets/linking-urls-to-yourwebapplication.md) e [Incrustar el vídeo o Adobe Image Viewer](/help/assets/embed-code.md).
 
 Para editar conjuntos de imágenes, consulte [Editar conjuntos de imágenes](#editing-image-sets). Además, puede ver y editar [propiedades del conjunto de imágenes](/help/assets/manage-assets.md#editing-properties).
 
@@ -118,13 +118,13 @@ Si tiene problemas al crear conjuntos, consulte Imágenes y conjuntos en [Soluci
 
 ## Carga de recursos en conjuntos de imágenes {#uploading-assets-in-image-sets}
 
-Comience por cargar las imágenes de los conjuntos de imágenes. Cuando elija imágenes, recuerde que los clientes pueden aplicar zoom a las imágenes en el Visor de conjuntos de imágenes. Compruebe que las imágenes tengan al menos 2000 píxeles en la dimensión más grande. Los conjuntos de imágenes admiten muchos formatos de archivo de imagen, pero se recomiendan imágenes de TIFF, PNG y EPS sin pérdidas.
+Comience por cargar las imágenes de los conjuntos de imágenes. Cuando elija imágenes, recuerde que los clientes pueden aplicar zoom a las imágenes en el Visor de conjuntos de imágenes. Asegúrese de que las imágenes tengan al menos 2000 píxeles en la dimensión más grande. Los conjuntos de imágenes admiten muchos formatos de archivo de imagen, pero se recomiendan imágenes de TIFF, PNG y EPS sin pérdidas.
 
-Puede cargar imágenes para conjuntos de imágenes del mismo modo que [cargaría cualquier otro recurso en Assets](/help/assets/manage-assets.md#uploading-assets).
+Cargue imágenes para conjuntos de imágenes a medida que [cargue cualquier otro recurso en Assets](/help/assets/manage-assets.md#uploading-assets).
 
 Consulte [Dynamic Media - Formatos de imagen rasterizada admitidos](/help/assets/assets-formats.md#supported-raster-image-formats-dynamic-media) para obtener una lista de los formatos admitidos por los conjuntos de imágenes.
 
-### Preparar recursos del conjunto de imágenes para cargar {#preparing-image-set-assets-for-upload}
+### Preparar Assets de conjunto de imágenes para cargar {#preparing-image-set-assets-for-upload}
 
 Antes de crear conjuntos de imágenes, asegúrese de que las imágenes tengan el tamaño y el formato correctos.
 
@@ -148,13 +148,13 @@ Puede crear conjuntos de imágenes a través de la interfaz de usuario o de la A
 >[!NOTE]
 >
 >También puede crear conjuntos de imágenes automáticamente mediante [ajustes preestablecidos de conjuntos de lotes](/help/assets/config-dms7.md#creating-batch-set-presets-to-auto-generate-image-sets-and-spin-sets).
->**Importante: IPS (Image Production System) crea** conjuntos de lotes como parte de la ingesta de recursos y solo están disponibles en el modo Dynamic Media - Scene7.
+>**Importante:** El IPS (Image Production System) crea conjuntos por lotes como parte de la ingesta de recursos y solo está disponible en el modo Dynamic Media - Scene7.
 
 Al agregar recursos al conjunto, estos se agregan automáticamente en orden alfanumérico. Puede reordenar u ordenar manualmente los recursos una vez añadidos.
 
 >[!NOTE]
 >
->No se admiten conjuntos de imágenes para recursos con &quot;,&quot; (coma) en el nombre del archivo.
+>Los conjuntos de imágenes no son compatibles con los recursos con una coma (,) en sus nombres de archivo.
 
 Al crear un conjunto de imágenes, Adobe recomienda las siguientes prácticas recomendadas y aplica los límites siguientes:
 
@@ -185,9 +185,9 @@ Consulte también [Limitaciones de Dynamic Media](/help/assets/limitations.md).
 
    * Cerca de la mitad de la página Editor de conjuntos de imágenes, seleccione **[!UICONTROL Toque para abrir el Selector de recursos]**.
 
-   Seleccione los recursos que desea incluir en el conjunto de imágenes. Los recursos seleccionados tienen un icono de marca de verificación sobre ellos. Cuando termine, cerca de la esquina superior derecha de la página, seleccione **[!UICONTROL Seleccionar]**.
+   Select muestra los recursos que desea incluir en el conjunto de imágenes. Los recursos seleccionados tienen un icono de marca de verificación sobre ellos. Cuando termine, cerca de la esquina superior derecha de la página, seleccione **[!UICONTROL Select]**.
 
-   Con el Selector de recursos, puede buscar recursos escribiendo una palabra clave y pulsando o haciendo clic en **[!UICONTROL Retorno]**. También puede aplicar filtros para restringir los resultados de búsqueda. Puede filtrar por ruta, colección, tipo de archivo y etiqueta. Seleccione el filtro y, a continuación, seleccione el icono **[!UICONTROL Filtro]** en la barra de herramientas. Para cambiar la vista, pulse el icono Ver y seleccione **[!UICONTROL Vista de columna]**, **[!UICONTROL Vista de tarjeta]** o **[!UICONTROL Vista de lista]**.
+   Con el Selector de recursos, puede buscar recursos escribiendo una palabra clave y pulsando o haciendo clic en **[!UICONTROL Retorno]**. Para restringir los resultados de búsqueda, aplique filtros. Puede filtrar por ruta, colección, tipo de archivo y etiqueta. Select el filtro y, a continuación, seleccione el icono **[!UICONTROL Filtro]** en la barra de herramientas. Para cambiar la vista, pulse el icono Ver y seleccione **[!UICONTROL Vista de columna]**, **[!UICONTROL Vista de tarjeta]** o **[!UICONTROL Vista de lista]**.
 
    Consulte [Trabajar con selectores](/help/assets/working-with-selectors.md).
 
@@ -219,21 +219,21 @@ Puede crear conjuntos de imágenes en la interfaz de usuario o automáticamente 
 
 >[!IMPORTANT]
 >
->IPS [Image Production System] crea los conjuntos de lotes como parte de la ingesta de recursos y solo están disponibles en el modo Dynamic Media - Scene7.)
+>IPS [Image Production System] crea conjuntos por lotes como parte de la ingesta de recursos y solo están disponibles en el modo Dynamic Media - Scene7.
 
-Sin embargo, los conjuntos creados mediante ajustes preestablecidos de conjuntos de lotes, *no* aparecen en la interfaz de usuario. Puede ver estos conjuntos de tres formas diferentes. (Estos métodos están disponibles aunque haya creado los conjuntos de imágenes en la interfaz de usuario).
+Sin embargo, los conjuntos creados mediante ajustes preestablecidos de conjuntos de lotes *no* aparecen en la interfaz de usuario. Puede ver estos conjuntos de tres formas diferentes. (Estos métodos están disponibles aunque haya creado los conjuntos de imágenes en la interfaz de usuario).
 
-* Abra las propiedades de un recurso individual. Las propiedades indican qué conjuntos hacen referencia al recurso seleccionado o de qué es miembro. Seleccione el nombre del conjunto si desea ver el conjunto completo.
+* Abra las propiedades de un recurso individual. Las propiedades indican a qué conjuntos se hace referencia en el recurso seleccionado o de qué miembro. Select especifica el nombre del conjunto si desea ver el conjunto completo.
 
   ![6_5_imageset-assetproperties](assets/6_5_imageset-assetproperties2.png)
 
-* Desde una imagen de miembro de cualquier conjunto. Seleccione el menú **[!UICONTROL Conjuntos]** para mostrar los conjuntos de los que es miembro el recurso.
+* Desde una imagen de miembro de cualquier conjunto. Select usa el menú **[!UICONTROL Conjuntos]** para mostrar los conjuntos de los que es miembro el recurso.
 
   ![6_5_imageset-setspulldownmenu](assets/6_5_imageset-setspulldownmenu.png)
 
 * Desde la búsqueda, puede seleccionar **[!UICONTROL Filter]**, luego expandir **[!UICONTROL Dynamic Media]** y seleccionar **[!UICONTROL Conjuntos]**.
 
-  La búsqueda devuelve conjuntos coincidentes creados manualmente en la interfaz de usuario o creados automáticamente mediante ajustes preestablecidos de conjuntos de lotes. Para los conjuntos automatizados, la búsqueda se realiza utilizando los criterios de búsqueda &quot;Comienza con&quot;, que son diferentes de la búsqueda de Experience Manager, que se basa en el uso de los criterios de búsqueda &quot;Contiene&quot;. Establecer el filtro en **[!UICONTROL Conjuntos]** es la única manera de buscar conjuntos automatizados.
+  La búsqueda devuelve conjuntos coincidentes creados manualmente en la interfaz de usuario o creados automáticamente mediante ajustes preestablecidos de conjuntos de lotes. En los conjuntos automatizados, la búsqueda se realiza utilizando los criterios de búsqueda &quot;Comienza con&quot;, que son diferentes de la búsqueda de Experience Manager, que se basa en el uso de los criterios de búsqueda &quot;Contiene&quot;. Establecer el filtro en **[!UICONTROL Conjuntos]** es la única manera de buscar conjuntos automatizados.
 
   ![chlimage_1-134](assets/chlimage_1-134.png)
 
@@ -256,27 +256,27 @@ Puede realizar varias tareas de edición en conjuntos de imágenes, como las sig
 1. Realice una de las siguientes acciones:
 
    * Pase el ratón sobre un recurso del conjunto de imágenes y seleccione **[!UICONTROL Editar]** (icono de lápiz).
-   * Pase el ratón sobre un recurso de conjunto de imágenes, seleccione **[!UICONTROL Seleccionar]** (icono de marca de verificación) y, a continuación, seleccione **[!UICONTROL Editar]** en la barra de herramientas.
-   * Seleccione en un recurso de conjunto de imágenes y, a continuación, seleccione **[!UICONTROL Editar]** (icono de lápiz) en la barra de herramientas.
+   * Pase el ratón sobre un recurso de conjunto de imágenes, seleccione **[!UICONTROL Select]** (icono de marca de verificación) y, a continuación, seleccione **[!UICONTROL Editar]** en la barra de herramientas.
+   * Use un recurso de conjunto de imágenes para Select y, a continuación, seleccione **[!UICONTROL Editar]** (icono de lápiz) en la barra de herramientas.
 
 1. Para editar las imágenes del conjunto de imágenes, realice una de las siguientes acciones:
 
    * Para reordenar los recursos, arrastre una imagen a una nueva ubicación (seleccione el icono de reordenar para mover los elementos).
    * Para ordenar los elementos en orden ascendente o descendente, seleccione el encabezado de la columna.
-   * Para agregar un recurso o actualizar un recurso existente, seleccione **[!UICONTROL Agregar recurso]**. Vaya a un recurso, selecciónelo y, a continuación, seleccione **[!UICONTROL Seleccionar]** cerca de la esquina superior derecha de la página.
+   * Para agregar un recurso o actualizar un recurso existente, seleccione **[!UICONTROL Agregar recurso]**. Vaya a un recurso, selecciónelo y, a continuación, seleccione **[!UICONTROL Select]** cerca de la esquina superior derecha de la página.
      >[!NOTE]
      >
      >Si elimina la imagen que Experience Manager utiliza para la miniatura reemplazándola por otra imagen, se seguirá mostrando el recurso original.
    * Para eliminar un recurso, selecciónelo y seleccione **[!UICONTROL Eliminar recurso]**.
    * Para aplicar un ajuste preestablecido, cerca de la esquina superior derecha de la página, seleccione **[!UICONTROL Ajuste preestablecido]** y, a continuación, seleccione un ajuste preestablecido de visor.
-   * Para añadir o cambiar una miniatura, seleccione el icono de miniatura situado junto a la derecha del recurso. Vaya a la nueva miniatura o recurso de muestra, selecciónelo y, a continuación, seleccione **[!UICONTROL Seleccionar]**.
+   * Para añadir o cambiar una miniatura, seleccione el icono de miniatura a la derecha del recurso. Vaya a la nueva miniatura o recurso de muestra, selecciónelo y, a continuación, seleccione **[!UICONTROL Select]**.
    * Para eliminar un conjunto de imágenes completo, ve al conjunto de imágenes, selecciónalo y selecciona **[!UICONTROL Eliminar]**.
 
    >[!NOTE]
    >
    >Para editar las imágenes de un conjunto de imágenes, vaya al conjunto, seleccione **[!UICONTROL Definir miembros]** en el carril izquierdo y, a continuación, seleccione el icono Lápiz en un recurso individual para abrir la ventana de edición.
 
-1. Seleccione **[!UICONTROL Guardar]** cuando haya terminado de editar.
+1. Select **[!UICONTROL Guardar]** cuando haya terminado de editar.
 
 ## Previsualización de un conjunto de imágenes {#previewing-image-sets}
 

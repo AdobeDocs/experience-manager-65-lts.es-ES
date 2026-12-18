@@ -25,12 +25,12 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: d74a0ca06e91959f1df22afe233214d51dd18eb0
 workflow-type: tm+mt
-source-wordcount: '385'
+source-wordcount: '387'
 ht-degree: 20%
 ---
-# Incrustar Dynamic Media Video, el visualizador de imágenes o el visualizador dimensional en una página web {#embedding-the-video-or-image-viewer-on-a-web-page}
+# Incrustar Dynamic Media Video, Adobe Image Viewer o el visualizador dimensional en una página web {#embedding-the-video-or-image-viewer-on-a-web-page}
 
 Utilice la función **[!UICONTROL Código incrustado]** cuando desee reproducir el vídeo o ver un recurso incrustado en una página web. El código incrustado se copia en el portapapeles para pegarlo en las páginas web. No se permite la edición del código en el cuadro de diálogo **[!UICONTROL Código incrustado]**.
 
@@ -50,7 +50,7 @@ Ver [Entregar imágenes optimizadas para un sitio adaptable](responsive-site.md)
 >
 >Consulte [Publicar ajustes preestablecidos de imagen](managing-image-presets.md#publishing-image-presets).
 
-**Para incrustar el vídeo, el visor de imágenes o el visor dimensional de Dynamic Media en una página web:**
+**Para incrustar el visualizador de vídeo, Adobe Image Viewer o dimensional de Dynamic Media en una página web:**
 
 1. Vaya al vídeo o recurso de imagen *publicado* cuyo código incrustado desee copiar.
 
@@ -62,14 +62,14 @@ Ver [Entregar imágenes optimizadas para un sitio adaptable](responsive-site.md)
 
    Consulte [Publicar ajustes preestablecidos de imagen](managing-image-presets.md#publishing-image-presets).
 
-1. En el carril izquierdo, seleccione el menú desplegable y seleccione **[!UICONTROL Visualizadores]**.
-1. En el carril izquierdo, seleccione un nombre de ajuste preestablecido de visualizador. El ajuste preestablecido de visualizador se aplica al recurso.
-1. Seleccionar **[!UICONTROL Incrustar]**.
+1. En el panel de navegación de la izquierda, selecciona el menú desplegable y selecciona **[!UICONTROL Visualizadores]**.
+1. En el menú de navegación de la izquierda, seleccione un nombre de ajuste preestablecido de visualizador. El ajuste preestablecido de visualizador se aplica al recurso.
+1. Select **[!UICONTROL Incrustar]**.
 1. En el cuadro de diálogo **[!UICONTROL Código incrustado]**, copie todo el código en el portapapeles y, a continuación, seleccione **[!UICONTROL Cerrar]**.
 1. Pegue el código incrustado en las páginas web.
 
-## Uso de HTTP/2 para entregar los recursos de Dynamic Media {#using-http-to-deliver-your-dynamic-media-assets}
+## Uso de HTTP/2 para publicar Dynamic Media Assets {#using-http-to-deliver-your-dynamic-media-assets}
 
-HTTP/2 es el nuevo protocolo web actualizado que mejora la forma en que los exploradores y servidores se comunican. Proporciona una transferencia de información más rápida y reduce la cantidad de potencia de procesamiento necesaria. La entrega de recursos de Dynamic Media ahora se puede realizar a través de HTTP/2, que proporciona mejores tiempos de respuesta y carga.
+HTTP/2 es el nuevo protocolo web actualizado que mejora la forma en que los exploradores y servidores se comunican. Proporciona una transferencia de información más rápida y reduce la cantidad de potencia de procesamiento necesaria. La entrega de Dynamic Media Assets ahora se puede realizar a través de HTTP/2, que proporciona mejores tiempos de respuesta y carga.
 
 Consulte [Entrega HTTP2 de contenido](http2.md) para obtener información detallada sobre cómo empezar a usar HTTP/2 con su cuenta de Dynamic Media.
