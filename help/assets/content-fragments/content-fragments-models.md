@@ -19,10 +19,10 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: b26ead64f604d9ff783718de0f2103336d519d89
 workflow-type: tm+mt
 source-wordcount: '2348'
-ht-degree: 63%
+ht-degree: 62%
 ---
 # Modelos de fragmento de contenido {#content-fragment-models}
 
@@ -103,7 +103,7 @@ El modelo de fragmento de contenido define de manera efectiva la estructura de l
 
 1. **Eliminación de un campo**
 
-   Seleccione el campo requerido y, a continuación, haga clic en el icono de la papelera. Se le solicitará que confirme la acción.
+   Select el campo requerido y, a continuación, haga clic en el icono de la papelera. Se le solicitará que confirme la acción.
 
    ![quitar](assets/cfm-models-06.png)
 

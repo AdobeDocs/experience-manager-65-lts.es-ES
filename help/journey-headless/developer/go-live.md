@@ -33,10 +33,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: b26ead64f604d9ff783718de0f2103336d519d89
 workflow-type: tm+mt
 source-wordcount: '1909'
-ht-degree: 52%
+ht-degree: 51%
 ---
 # Cómo hacer un lanzamiento con su aplicación sin encabezado {#go-live}
 
@@ -119,7 +119,7 @@ El entorno de desarrollo local se compone de tres áreas principales:
 
 1. El proyecto de AEM: contiene todo el código, la configuración y el contenido personalizados en los que trabajarán los desarrolladores de AEM
 1. El tiempo de ejecución local de AEM: versiones locales de los servicios de publicación y autor de AEM que se utilizan para implementar código del proyecto de AEM.
-1. Tiempo de ejecución de Dispatcher local: una versión local del HTTPD del servidor web Apache que incluye el módulo de Dispatcher.
+1. Tiempo de ejecución de Dispatcher local: versión local del servidor web Apache httpd que incluye el módulo Dispatcher
 
 Una vez configurado el entorno de desarrollo local, puede simular el contenido que se sirve a la aplicación React implementando un servidor de nodos estático localmente.
 

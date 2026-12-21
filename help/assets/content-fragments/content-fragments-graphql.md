@@ -23,10 +23,10 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: b26ead64f604d9ff783718de0f2103336d519d89
 workflow-type: tm+mt
 source-wordcount: '697'
-ht-degree: 72%
+ht-degree: 70%
 ---
 # Entrega de contenido sin encabezado mediante fragmentos de contenido con GraphQL {#headless-content-delivery-using-content-fragments-with-graphQL}
 
@@ -115,7 +115,7 @@ La **[Referencia de fragmento](/help/assets/content-fragments/content-fragments-
 
 * Permite recuperar datos estructurados.
 
-  * Cuando se define como **multifuente**, el fragmento principal puede hacer referencia (recuperar) a varios subfragmentos.
+  * Cuando se define como **multifield**, el fragmento principal puede hacer referencia (recuperar) a varios subfragmentos.
 
 ### Previsualización de JSON {#json-preview}
 

@@ -31,10 +31,10 @@ role_v2:
     internal-label: User
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
     internal-label: Leader
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: b26ead64f604d9ff783718de0f2103336d519d89
 workflow-type: tm+mt
 source-wordcount: '1155'
-ht-degree: 88%
+ht-degree: 86%
 ---
 # Configuración de la integración de traducción {#configure-integration}
 

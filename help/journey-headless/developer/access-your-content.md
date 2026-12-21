@@ -33,10 +33,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: b26ead64f604d9ff783718de0f2103336d519d89
 workflow-type: tm+mt
 source-wordcount: '1352'
-ht-degree: 93%
+ht-degree: 92%
 ---
 # Cómo acceder al contenido a través de las API de entrega de AEM {#access-your-content}
 
@@ -164,7 +164,7 @@ La **Referencia de fragmento**:
 * Hace referencia a otro fragmento, según un modelo de fragmento de contenido específico.
 * Permite crear datos estructurados y luego recuperarlos.
 
-  * Cuando se define como **multifuente**, el fragmento principal puede hacer referencia (recuperar) a varios subfragmentos.
+  * Cuando se define como **multifield**, el fragmento principal puede hacer referencia (recuperar) a varios subfragmentos.
 
 ### Previsualización de JSON {#json-preview}
 
