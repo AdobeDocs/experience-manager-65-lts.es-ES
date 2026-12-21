@@ -21,10 +21,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 6a7f5a315c4fd9951376b7b777b22a7e18d892f5
+source-git-commit: cfe388250f48e750d824318580bf22e070b6f589
 workflow-type: tm+mt
-source-wordcount: '1503'
-ht-degree: 10%
+source-wordcount: '1768'
+ht-degree: 9%
 ---
 # Revisiones de Adobe Experience Manager Forms 6.5 LTS{#aem-form-hotfix}
 
@@ -45,6 +45,29 @@ Este artículo se aplica a AEM Forms 6.5 LTS. Para implementaciones de AEM 6.5 (
     <td><strong>Fecha</strong></td>
     <td><strong>Vínculo de descarga de revisión (vínculo de distribución de software de AEM)</strong></td>
     <td><strong>Problemas solucionados</strong></td>
+  </tr>
+  <tr>
+    <td>
+      <strong>21 de diciembre de 2026</strong><br>
+      <em>Se aplica a:</em> implementaciones OSGi del paquete de servicio 3 de AEM Forms 6.5 LTS<br>
+    </td>
+    <td>
+      <p><strong>AEM Forms en OSGi</strong></p>
+      <ul>
+        <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/AEM-6-5-LTS-SP3-Hotfix-Forms-Add-on/adobe-aemfd-osx-pkg-6.1.298.zip">Revisión para AEM Forms 6.5 LTS SP3 en macOS</a></li>
+        <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/AEM-6-5-LTS-SP3-Hotfix-Forms-Add-on/adobe-aemfd-linux-pkg-6.1.298.zip">Revisión para AEM Forms 6.5 LTS SP3 en Linux</a></li>
+        <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/AEM-6-5-LTS-SP3-Hotfix-Forms-Add-on/adobe-aemfd-win-pkg-6.1.298.zip">Revisión para AEM Forms 6.5 LTS SP3 en Windows</a></li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li><strong>FORMS-30060:</strong> Este hotfix resuelve errores de PDF Generator al convertir archivos PostScript (.ps), .eps y .prn a PDF, debido a un bloqueo en el proceso nativo de conversión.</li>
+        <li><strong>FORMS-25674:</strong> Este hotfix resuelve un problema en el cual al abrir Interactive Communications en la interfaz de usuario del agente se muestra una página en blanco en lugar del contenido de la carta.</li>
+        <li><strong>FORMS-25563:</strong> Este hotfix resuelve problemas en los que las cartas en borrador de comunicaciones interactivas permanecen atascadas mientras se cargan, o muestran los espacios que faltan y los caracteres "x" no deseados después de guardar o abrir la vista previa de impresión.</li>
+      </ul>
+      <p>Este hotfix corrige múltiples vulnerabilidades de seguridad. Consulte el boletín de seguridad de Adobe para obtener más información sobre las correcciones.</p>
+      <p>Se añadirá un enlace al boletín de seguridad de Adobe aplicable cuando esté disponible.</p>
+    </td>
   </tr>
   <tr>
     <td>
