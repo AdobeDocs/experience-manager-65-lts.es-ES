@@ -33,10 +33,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: b26ead64f604d9ff783718de0f2103336d519d89
 workflow-type: tm+mt
 source-wordcount: '1909'
-ht-degree: 52%
+ht-degree: 51%
 ---
 # Cómo hacer un lanzamiento con su aplicación sin encabezado {#go-live}
 
@@ -119,11 +119,11 @@ El entorno de desarrollo local se compone de tres áreas principales:
 
 1. El proyecto de AEM: contiene todo el código, la configuración y el contenido personalizados en los que trabajarán los desarrolladores de AEM
 1. El tiempo de ejecución local de AEM: versiones locales de los servicios de publicación y autor de AEM que se utilizan para implementar código del proyecto de AEM.
-1. Tiempo de ejecución de Dispatcher local: una versión local del HTTPD del servidor web Apache que incluye el módulo de Dispatcher.
+1. Tiempo de ejecución de Dispatcher local: versión local del servidor web Apache httpd que incluye el módulo Dispatcher
 
 Una vez configurado el entorno de desarrollo local, puede simular el contenido que se sirve a la aplicación React implementando un servidor de nodos estático localmente.
 
-Para obtener información más detallada sobre la configuración de un entorno de desarrollo local y todas las dependencias necesarias para la vista previa del contenido, consulte [Documentación de implementación de producción](https://experienceleague.adobe.com/docs/experience-manager-learn/getting-started-with-aem-headless/deployments/overview.html?lang=es).
+Para obtener información más detallada sobre la configuración de un entorno de desarrollo local y todas las dependencias necesarias para la vista previa del contenido, consulte [Documentación de implementación de producción](https://experienceleague.adobe.com/docs/experience-manager-learn/getting-started-with-aem-headless/deployments/overview.html).
 
 ## Preparación de la aplicación sin encabezado de AEM para el lanzamiento {#prepare-your-aem-headless-application-for-golive}
 
@@ -170,11 +170,11 @@ La implementación en producción puede depender de si tiene una instancia de AE
 
 ## Implementación en producción mediante Maven {#deploy-to-production-maven}
 
-Para una implementación *tradicional* (que no es AMS) que use Maven, consulte el [Tutorial de WKND](https://experienceleague.adobe.com/docs/experience-manager-learn/getting-started-wknd-tutorial-develop/project-archetype/project-setup.html?lang=es#build) para obtener una descripción general.
+Para una implementación *tradicional* (que no es AMS) que use Maven, consulte el [Tutorial de WKND](https://experienceleague.adobe.com/docs/experience-manager-learn/getting-started-wknd-tutorial-develop/project-archetype/project-setup.html#build) para obtener una descripción general.
 
 ## Implementación en producción mediante Cloud Manager {#deploy-to-production-cloud-manager}
 
-Si es cliente de AMS que usa Cloud Manager, después de asegurarse de que todo está probado y funciona correctamente, puede insertar las actualizaciones de código en un [repositorio Git centralizado en Cloud Manager](https://experienceleague.adobe.com/docs/experience-manager-cloud-manager/content/managing-code/git-integration.html?lang=es).
+Si es cliente de AMS que usa Cloud Manager, después de asegurarse de que todo está probado y funciona correctamente, puede insertar las actualizaciones de código en un [repositorio Git centralizado en Cloud Manager](https://experienceleague.adobe.com/docs/experience-manager-cloud-manager/content/managing-code/git-integration.html).
 
 Una vez que las actualizaciones se hayan cargado a Cloud Manager, impleméntelas en AEM mediante [la canalización de CD/CI de Cloud Manager](https://experienceleague.adobe.com/docs/experience-manager-cloud-manager/content/using/code-deployment.html?lang=es).
 
@@ -251,7 +251,7 @@ Si necesita este tipo de flexibilidad para su proyecto, continúe con la parte o
 
 * Caché de CDN
 
-  * [Control de una caché de CDN](https://experienceleague.adobe.com/docs/experience-manager-dispatcher/using/dispatcher.html?lang=es#controlling-a-cdn-cache)
+  * [Control de una caché de CDN](https://experienceleague.adobe.com/docs/experience-manager-dispatcher/using/dispatcher.html#controlling-a-cdn-cache)
 
   * Configurando la [reescritura de CDN](/help/sites-deploying/osgi-configuration-settings.md) (*buscar reescritura de CDN*)
 

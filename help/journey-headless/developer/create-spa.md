@@ -23,10 +23,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: b26ead64f604d9ff783718de0f2103336d519d89
 workflow-type: tm+mt
 source-wordcount: '1281'
-ht-degree: 75%
+ht-degree: 68%
 ---
 # Creación de aplicaciones de una sola página (SPA) con AEM {#create-spa}
 
@@ -87,7 +87,7 @@ El Editor de SPA de AEM permite a los desarrolladores de front-end crear SPA que
 
 Al ser más rápido, fluido y más parecido a una aplicación nativa, un SPA se convierte en una experiencia atractiva no solo para el visitante de la página web, sino también para los especialistas en marketing y desarrolladores debido a la naturaleza de cómo funcionan los SPA.
 
-Para obtener una descripción completa de las SPA y por qué las utilizaría, consulte los [recursos adicionales](#additional-resources) para obtener vínculos a más documentación detallada.
+Para obtener una descripción completa de las SPA y de por qué las utilizaría, consulte la sección [recursos adicionales](#additional-resources) para obtener vínculos a documentación más detallada.
 
 ## Cómo AEM gestiona las SPA
 
@@ -98,7 +98,7 @@ El desarrollo de aplicaciones de una sola página en AEM supone que el desarroll
 * **Procesamiento dinámico**: todo el procesamiento debe ser dinámico.
 * **Enrutamiento dinámico**: la SPA es responsable del enrutamiento, y AEM la atiende y recupera en función de esta. Cualquier enrutamiento también debe ser dinámico.
 
-Para obtener una descripción completa de cómo AEM gestiona las SPA, consulte los [recursos adicionales](#additional-resources) para obtener vínculos a más documentación detallada.
+Para obtener una descripción completa de cómo administra AEM los SPA, consulte la sección [recursos adicionales](#additional-resources) para obtener vínculos a documentación más detallada.
 
 ## El editor de SPA de AEM {#aem-spa-editor}
 
@@ -108,7 +108,7 @@ Para permitir la edición de las SPA dentro de AEM, se necesita una asignación 
 
 El soporte de las SPA en AEM introduce una capa delgada de JS que interactúa con el código JS de las SPA cuando se carga en el Editor de páginas con el que se pueden enviar eventos y activar la ubicación de los controles de edición para permitir la edición en contexto. Esta función se basa en el concepto de punto final de API de Servicios de contenido porque el contenido de las SPA debe cargarse mediante Servicios de contenido.
 
-Para obtener una descripción completa del editor de SPA de AEM, consulte el apartado [recursos adicionales](#additional-resources) para obtener los vínculos a documentación más detallada.
+Para obtener una descripción completa del Editor de SPA de AEM, consulte la sección [recursos adicionales](#additional-resources) para obtener vínculos a documentación más detallada.
 
 ## Adaptación de las SPA existentes {#existing-spas}
 
@@ -118,7 +118,7 @@ Además, con tan solo unos pequeños cambios, puede habilitar una determinada ca
 
 El componente RemotePage permite procesar una SPA externa en AEM.
 
-Para obtener una descripción completa de cómo hacer que una SPA externa se pueda editar en AEM, consulte la sección [recursos adicionales](#additional-resources) para obtener vínculos a documentación más detallada.
+Para obtener una descripción completa de cómo hacer que un SPA externo se pueda editar en AEM, consulte la sección [recursos adicionales](#additional-resources) para obtener vínculos a documentación más detallada.
 
 ## Siguientes pasos {#what-is-next}
 
