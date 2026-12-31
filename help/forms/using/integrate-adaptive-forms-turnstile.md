@@ -39,7 +39,7 @@ AEM Forms es compatible con las siguientes soluciones CAPTCHA:
 
 El Turnstile Captcha de Cloudflare es una medida de seguridad que tiene como objetivo proteger los formularios y sitios de bots automatizados, ataques maliciosos, spam y tráfico automatizado no deseado. Presenta una casilla de verificación en el envío del formulario para verificar que son humanos, antes de permitir enviar el formulario.
 
->[!VIDEO](https://video.tv.adobe.com/v/3440943?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/3440940/)
 
 ### Requisitos previos para integrar el entorno de AEM Forms con Turnstile Captcha {#prerequisite}
 
@@ -65,7 +65,7 @@ Para integrar AEM Forms con el servicio de torniquete, realice los siguientes pa
 1. Configure sus servicios en la nube:
    1. En la instancia de autor de AEM, ve a ![tools-1](assets/tools-1.png) > **[!UICONTROL Cloud Services]** y haz clic en **[!UICONTROL Torniquete]**.
       ![Torniquete en Cloud Services](assets/turnstile-in-ui.png)
-   1. Seleccione un contenedor de configuración, creado o actualizado, como se describe en la sección anterior. Haga clic en **[!UICONTROL Crear]**.
+   1. Select es un contenedor de configuración, creado o actualizado, tal como se describe en la sección anterior. Haga clic en **[!UICONTROL Crear]**.
       ![Turnstile de configuración](assets/config-hcaptcha.png)
    1. Especifique **[!UICONTROL Tipo de widget]** como administrado, no interactivo o invisible.
    1. Proporcione otros detalles como **[!UICONTROL Title]**, **[!UICONTROL Name]**.
@@ -83,25 +83,25 @@ Para integrar AEM Forms con el servicio de torniquete, realice los siguientes pa
 
 1. Abra el entorno de AEM Forms.
 1. Vaya a **[!UICONTROL Formularios]** > **[!UICONTROL Formularios y documentos]**.
-1. Seleccione un formulario adaptable y haga clic en **[!UICONTROL Propiedades]**. En **[!UICONTROL Contenedor de configuración]**, seleccione el contenedor de configuración que contiene la configuración de nube que conecta AEM Forms con Turnstile.
+1. Select un formulario adaptable y haga clic en **[!UICONTROL Propiedades]**. En **[!UICONTROL Contenedor de configuración]**, seleccione el contenedor de configuración que contiene la configuración de nube que conecta AEM Forms con Turnstile.
 1. Haga clic en **[!UICONTROL Guardar y cerrar]**.
 
    Si no tiene un contenedor de configuración para configurar el servicio Captcha, consulte la sección [Configurar el torniquete](#steps-to-configure-hcaptcha) para obtener información sobre cómo crear un contenedor de configuración.
 
    ![Seleccionar el contenedor de configuración](assets/captcha-properties.png)
 
-1. Seleccione un formulario adaptable y haga clic en **[!UICONTROL Editar]** para abrir el formulario adaptable en el editor.
+1. Select un formulario adaptable y haga clic en **[!UICONTROL Editar]** para abrir el formulario adaptable en el editor.
 1. Desde el navegador de componentes, arrastre y suelte el componente **[!UICONTROL Captcha]** en el formulario adaptable.
-1. Seleccione el componente **[!UICONTROL Captcha]** y haga clic en el icono de las propiedades ![Properties](assets/configure-icon.svg). Abre el cuadro de diálogo de propiedades. Especifique las siguientes propiedades:
+1. Select usa el componente **[!UICONTROL Captcha]** y el icono ![Properties](assets/configure-icon.svg) de las propiedades de clic. Abre el cuadro de diálogo de propiedades. Especifique las siguientes propiedades:
 
    <!--![Turnstile v2](assets/turnstile-settings-v2.png)-->
    ![Torniquete Cloudfare v1](assets/turnstile-setting-v1.png)
 
    * **[!UICONTROL Título]:** Especifique el título del componente Captcha. puede identificar fácilmente un componente de formulario con su título único, tanto en el formulario como en el editor de reglas.
-   * **[!UICONTROL Ajustes de configuración]:** Seleccione una configuración de nube configurada para el torniquete.
+   * **[!UICONTROL Ajustes de configuración]:** Configuración de Select a Cloud configurada para Turnstile.
    * **[!UICONTROL Mensaje de validación]:** Proporcione un mensaje de validación para validar el captcha al enviar el formulario o en una acción del usuario.
-   * **[!UICONTROL Servicio Captcha]:** Seleccione el servicio CAPTCHA para el envío del formulario, aquí selecciona Turnstile®.
-   * **[!UICONTROL Ajustes de configuración]:** Seleccione la configuración de nube configurada para Turnstile®.
+   * **[!UICONTROL Servicio Captcha]:** Select usa el servicio CAPTCHA para el envío del formulario. Aquí selecciona Turnstile®.
+   * **[!UICONTROL Ajustes de configuración]:** Select configuró su configuración de nube para Turnstile®.
      >[!NOTE]
      >Puede tener varias configuraciones en la nube en su entorno para un propósito similar. Por lo tanto, elija el servicio con cuidado. Si no hay ningún servicio en la lista, consulte [Conectar su entorno de AEM Forms con Turnstile](#connect-your-forms-environment-with-turnstile-service) para aprender a crear un Cloud Service que conecte su entorno de AEM Forms con el servicio de Turnstile.
 

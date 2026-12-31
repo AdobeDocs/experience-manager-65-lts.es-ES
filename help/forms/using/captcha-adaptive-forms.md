@@ -82,9 +82,9 @@ Los usuarios de AEM Forms pueden utilizar el servicio reCAPTCHA de Google para i
 1. Configure el servicio en la nube para reCAPTCHA Enterprise.
 
    1. En la instancia de autor Experience Manager, vaya a ![herramientas-1](assets/tools-1.png) > **[!UICONTROL Cloud Services]**.
-   1. Seleccione **[!UICONTROL reCAPTCHA]**. Se abre la página de configuración. Seleccione el contenedor de configuración creado en el paso anterior y seleccione **[!UICONTROL Crear]**.
-   1. Seleccione la versión como reCAPTCHA Enterprise y especifique el nombre, el ID de proyecto, la clave del sitio y la clave de API (obtenida en los pasos 2 y 3) para el servicio reCAPTCHA Enterprise.
-   1. Seleccione el tipo de clave, el tipo de clave debe ser el mismo que la clave del sitio configurada en el proyecto de Google Cloud, por ejemplo, **Clave de sitio de casilla de verificación** o **Clave de sitio basada en la puntuación**.
+   1. Seleccione **[!UICONTROL reCAPTCHA]**. Se abre la página de configuración. Select el contenedor de configuración creado en el paso anterior y seleccione **[!UICONTROL Crear]**.
+   1. Versión de Select como reCAPTCHA Enterprise y especifique el nombre; el ID del proyecto, la clave del sitio y la clave de la API (obtenida en los pasos 2 y 3) para el servicio reCAPTCHA Enterprise.
+   1. Tipo de clave de Select; el tipo de clave debe ser el mismo que la clave del sitio configurada en el proyecto de Google Cloud, por ejemplo, **Clave de sitio de casilla de verificación** o **Clave de sitio basada en puntuación**.
    1. Especifique una puntuación de umbral en el intervalo de 0 a 1 ([Haga clic para obtener más información sobre la puntuación](https://cloud.google.com/recaptcha-enterprise/docs/interpret-assessment#interpret_scores)). Las puntuaciones superiores o iguales a las puntuaciones de umbral identifican la interacción humana; de lo contrario, se considera interacción de bots.
 
       > Nota:
@@ -93,7 +93,7 @@ Los usuarios de AEM Forms pueden utilizar el servicio reCAPTCHA de Google para i
 
    1. Seleccione **[!UICONTROL Crear]** para crear la configuración del servicio en la nube.
 
-   1. En el cuadro de diálogo Editar componente, especifique el nombre, el ID de proyecto, la clave del sitio, la clave de API (obtenida en los pasos 2 y 3), seleccione el tipo de clave e introduzca la puntuación de umbral. Seleccione **[!UICONTROL Guardar configuración]** y, a continuación, seleccione **[!UICONTROL Aceptar]** para completar la configuración.
+   1. En el cuadro de diálogo Editar componente, especifique el nombre, el ID de proyecto, la clave del sitio, la clave de API (obtenida en los pasos 2 y 3), seleccione el tipo de clave e introduzca la puntuación de umbral. Select **[!UICONTROL Guardar configuración]** y, a continuación, seleccione **[!UICONTROL Aceptar]** para completar la configuración.
 
 Una vez habilitado el servicio empresarial de reCAPTCHA, estará disponible para su uso en formularios adaptables. Ver [el uso de CAPTCHA en los formularios adaptables](#using-reCAPTCHA).
 
@@ -119,8 +119,8 @@ Una vez habilitado el servicio empresarial de reCAPTCHA, estará disponible para
 1. Configure el servicio en la nube para el reCAPTCHA v2.
 
    1. En la instancia de autor de AEM, vaya a ![tools-1](assets/tools-1.png) > **Cloud Services**.
-   1. Selecciona **[!UICONTROL reCAPTCHA]**. Se abre la página de configuración. Seleccione el contenedor de configuración creado en el paso anterior y seleccione **[!UICONTROL Crear]**.
-   1. Seleccione la versión como reCAPTCHA v2, especifique el nombre, la clave del sitio y la clave secreta para el servicio reCAPTCHA (obtenido en el paso 1) y seleccione **[!UICONTROL Crear]** para crear la configuración del servicio en la nube.
+   1. Selecciona **[!UICONTROL reCAPTCHA]**. Se abre la página de configuración. Select el contenedor de configuración creado en el paso anterior y seleccione **[!UICONTROL Crear]**.
+   1. Versión de Select como reCAPTCHA v2, especifique el nombre, la clave del sitio y la clave secreta para el servicio reCAPTCHA (obtenido en el paso 1) y seleccione **[!UICONTROL Crear]** para crear la configuración del servicio en la nube.
    1. En el cuadro de diálogo Editar componente, especifique el sitio y las claves secretas obtenidas en el paso 1. Selecciona **[!UICONTROL Guardar configuración]** y, a continuación, **OK** para completar la configuración.
 
    Una vez configurado el servicio reCAPTCHA, estará disponible para su uso en formularios adaptables. Para obtener más información, consulte [el uso de Captcha en los formularios adaptables](#using-captcha-in-adaptive-forms).
@@ -232,7 +232,7 @@ Para usar reCAPTCHA en formularios adaptables haga lo siguiente:
 
 
    **Si la configuración seleccionada tiene la versión reCAPTCHA v2**:
-   1. Seleccione el tamaño **[!UICONTROL Normal]** o **[!UICONTROL Compacto]** para el widget reCAPTCHA. También puede seleccionar la opción **[!UICONTROL Invisible]** para mostrar el desafío CAPTCHA solamente si hay actividad sospechosa. El distintivo **protegido por reCAPTCHA**, que se muestra a continuación, aparece en los formularios protegidos.
+   1. Select tiene el tamaño **[!UICONTROL Normal]** o **[!UICONTROL Compacto]** para el widget reCAPTCHA. También puede seleccionar la opción **[!UICONTROL Invisible]** para mostrar el desafío CAPTCHA solamente si hay actividad sospechosa. El distintivo **protegido por reCAPTCHA**, que se muestra a continuación, aparece en los formularios protegidos.
 
       ![Distintivo protegido por reCAPTCHA de Google](/help/forms/using/assets/google-recaptcha-v2.png)
 
